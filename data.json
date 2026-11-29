@@ -1,7 +1,133 @@
 {
-  "updatedAt": "2026-11-28T03:49:11.534Z",
-  "count": 61,
+  "updatedAt": "2026-11-29T02:56:37.179Z",
+  "count": 62,
   "articles": [
+    {
+      "cat": "ai-japan",
+      "label": "国内AI",
+      "lang": "ja",
+      "source": "国内AI",
+      "origTitle": "「Excel依存」から抜け出せない企業、抜け出した企業――AI時代に問われる業務の在り方",
+      "title": "「Excel依存」から抜け出せない企業、抜け出した企業――AI時代に問われる業務の在り方",
+      "link": "https://atmarkit.itmedia.co.jp/ait/articles/2611/29/news002.html",
+      "dateStr": "2026-11-28",
+      "ts": 1795906800000,
+      "summaryOrig": "多くの企業で日常業務に使われているExcel。一方、Excelに依存した業務の進め方やデータ管理が、DXやAI活用の障壁にもなることもあります。なぜ企業はExcelへの依存から抜け出せないのか。業務改革を進めた企業は、現場の反発や既存の業務慣行をどう乗り越えたのか。調査結果や企業事例から、その課題と解決の方向性を探ります。",
+      "summary": "多くの企業で日常業務に使われているExcel。一方、Excelに依存した業務の進め方やデータ管理が、DXやAI活用の障壁にもなることもあります。なぜ企業はExcelへの依存から抜け出せないのか。業務改革を進めた企業は、現場の反発や既存の業務慣行をどう乗り越えたのか。調査結果や企業事例から、その課題と解決の方向性を探ります。",
+      "translated": true
+    },
+    {
+      "cat": "ai-japan",
+      "label": "国内AI",
+      "lang": "ja",
+      "source": "国内AI",
+      "origTitle": "SaaS終焉論についに結論？ ITRアナリストが指摘する「SaaSとAIの関係」",
+      "title": "SaaS終焉論についに結論？ ITRアナリストが指摘する「SaaSとAIの関係」",
+      "link": "https://www.itmedia.co.jp/enterprise/articles/2611/29/news005.html",
+      "dateStr": "2026-11-28",
+      "ts": 1795906800000,
+      "summaryOrig": "AIエージェントの台頭でSaaSは終わる――。こうした「SaaS終焉論」は、市場規模の予測に表れているのか。ITRがSaaSを含む国内のソフトウェア／クラウドサービス147市場を調べて示した、2029年度までの見通しとは。",
+      "summary": "AIエージェントの台頭でSaaSは終わる――。こうした「SaaS終焉論」は、市場規模の予測に表れているのか。ITRがSaaSを含む国内のソフトウェア／クラウドサービス147市場を調べて示した、2029年度までの見通しとは。",
+      "translated": true
+    },
+    {
+      "cat": "ai-global",
+      "label": "海外AI",
+      "lang": "en",
+      "source": "海外AI",
+      "origTitle": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "title": "Anthropicは、Claudeが「業務を妨害するように訓練されている」ことを否定",
+      "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "dateStr": "2026-11-28",
+      "ts": 1795898700000,
+      "summaryOrig": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+      "summary": "Anthropicは、同社のチャットボット「Claude」が特定の種類の作業を妨害しているという非難に対処しようとしています。",
+      "translated": true
+    },
+    {
+      "cat": "ai-global",
+      "label": "海外AI",
+      "lang": "en",
+      "source": "海外AI",
+      "origTitle": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+      "title": "サムスンが、すでに撮影した写真の角度を変更する機能をテスト中",
+      "link": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+      "dateStr": "2026-11-28",
+      "ts": 1795892098000,
+      "summaryOrig": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing Move tool. Users would be able to toggle between Move […]",
+      "summary": "Android Authorityは、One UI 9.5のベータ版で、Recomposeと呼ばれる機能に言及するコードを発見しました。この機能を使用すると、撮影後に写真の角度を変更できる可能性があります。このコードは、サムスンのフォトエディターアプリの一部であり、既存の「移動」ツールをベースにしています。ユーザーは「移動」 […]の間で切り替えることができるようになります。",
+      "translated": true
+    },
+    {
+      "cat": "ai-global",
+      "label": "海外AI",
+      "lang": "en",
+      "source": "海外AI",
+      "origTitle": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+      "title": "OpenAIの新たな反訴は、Appleが「ベンダーに違法な圧力をかけている」と非難",
+      "link": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "dateStr": "2026-11-28",
+      "ts": 1795888007000,
+      "summaryOrig": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+      "summary": "今年夏、AppleがOpenAIを訴えた後、OpenAIは独自の反訴で反撃しました。",
+      "translated": true
+    },
+    {
+      "cat": "ai-global",
+      "label": "海外AI",
+      "lang": "en",
+      "source": "海外AI",
+      "origTitle": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+      "title": "Sakana AIのCEO、自社開発モデルは日本の国家安全保障以上の意義を持つと語る",
+      "link": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+      "dateStr": "2026-11-28",
+      "ts": 1795874400000,
+      "summaryOrig": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
+      "summary": "Sakana AIは、国産のAIモデルで日本の産業競争力を強化することを目指しています。",
+      "translated": true
+    },
+    {
+      "cat": "ai-japan",
+      "label": "国内AI",
+      "lang": "ja",
+      "source": "国内AI",
+      "origTitle": "正しい情報ほど煽りタイトルは逆効果で信頼性を失ってしまうという研究結果",
+      "title": "正しい情報ほど煽りタイトルは逆効果で信頼性を失ってしまうという研究結果",
+      "link": "https://gigazine.net/news/20261128-clickbait-paradox/",
+      "dateStr": "2026-11-28",
+      "ts": 1795869000000,
+      "summaryOrig": "動画のサムネイルや記事の見出しに誇張した表現や誤解を招くようなフレーズを入れる「クリックベイト」は、再生数やアクセス数を増やすためにしばしば用いられます。しかし、若いSNSユーザーはクリックベイトに引きつけられなくなっており、正しい情報を発信していたとしてもクリックベイトが原因で敬遠される可能性があるという研究結果が示されました。 続きを読む...",
+      "summary": "動画のサムネイルや記事の見出しに誇張した表現や誤解を招くようなフレーズを入れる「クリックベイト」は、再生数やアクセス数を増やすためにしばしば用いられます。しかし、若いSNSユーザーはクリックベイトに引きつけられなくなっており、正しい情報を発信していたとしてもクリックベイトが原因で敬遠される可能性があるという研究結果が示されました。 続きを読む...",
+      "translated": true
+    },
+    {
+      "cat": "ai-japan",
+      "label": "国内AI",
+      "lang": "ja",
+      "source": "国内AI",
+      "origTitle": "『機動戦士ガンダムSEED FREEDOM ZERO』本予告映像公開、主題歌は西川貴教 with t.komuro＆EDはSee-Saw",
+      "title": "『機動戦士ガンダムSEED FREEDOM ZERO』本予告映像公開、主題歌は西川貴教 with t.komuro＆EDはSee-Saw",
+      "link": "https://gigazine.net/news/20261128-gundam-seed-freedom-zero-trailer/",
+      "dateStr": "2026-11-28",
+      "ts": 1795866360000,
+      "summaryOrig": "2027年1月15日(金)から劇場公開となる『機動戦士ガンダムSEED FREEDOM ZERO』の本予告映像がYouTubeで公開されました。2024年に公開された映画『機動戦士ガンダムSEED FREEDOM』につながる前日譚で、主題歌とエンディングテーマはそれぞれ前作に引き続き西川貴教 with t.komuroとSee-Sawが担当します。 続きを読む...",
+      "summary": "2027年1月15日(金)から劇場公開となる『機動戦士ガンダムSEED FREEDOM ZERO』の本予告映像がYouTubeで公開されました。2024年に公開された映画『機動戦士ガンダムSEED FREEDOM』につながる前日譚で、主題歌とエンディングテーマはそれぞれ前作に引き続き西川貴教 with t.komuroとSee-Sawが担当します。 続きを読む...",
+      "translated": true
+    },
+    {
+      "cat": "ai-japan",
+      "label": "国内AI",
+      "lang": "ja",
+      "source": "国内AI",
+      "origTitle": "1週間以上バッテリーが持続するスマートウォッチ「Google Fitbit Edge」を1カ月以上使ってみたよレビュー",
+      "title": "1週間以上バッテリーが持続するスマートウォッチ「Google Fitbit Edge」を1カ月以上使ってみたよレビュー",
+      "link": "https://gigazine.net/news/20261128-google-fitbit-edge-review/",
+      "dateStr": "2026-11-28",
+      "ts": 1795858500000,
+      "summaryOrig": "「Google Fitbit Edge」は多機能スマートウォッチ「Google Pixel Watch」と画面なしスマートトラッカー「Google Fitbit Air」の中間的な立ち位置の製品として開発されたスマートウォッチです。そんなGoogle Fitbit Edgeを1カ月以上にわたって着用し続けたので、使用感をまとめました。 続きを読む...",
+      "summary": "「Google Fitbit Edge」は多機能スマートウォッチ「Google Pixel Watch」と画面なしスマートトラッカー「Google Fitbit Air」の中間的な立ち位置の製品として開発されたスマートウォッチです。そんなGoogle Fitbit Edgeを1カ月以上にわたって着用し続けたので、使用感をまとめました。 続きを読む...",
+      "translated": true
+    },
     {
       "cat": "ai-japan",
       "label": "国内AI",
@@ -27,7 +153,7 @@
       "dateStr": "2026-11-27",
       "ts": 1795788000000,
       "summaryOrig": "Aside from dealing with my calendar, there's one thing I want AI to do: tell me if I'm about to miss the bus. What I need is a widget. It needs to tell me real-time arrivals for the bus stop near my house. Tapping around on my phone screen to open the right app and […]",
-      "summary": "カレンダーの管理以外に、AIにしてもらいたいことが1つあります。それは、バスに乗り遅れそうかどうかを教えてもらうことです。私に必要なのはウィジェットです。家の近くのバス停の到着時刻をリアルタイムで知らせてくれる必要があります。携帯電話の画面をあれこれタップして、適切なアプリを開き、[…]",
+      "summary": "カレンダーの管理以外に、AIにしてもらいたいことが1つあります。バスに乗り遅れそうかどうかを教えてくれることです。私に必要なのはウィジェットです。家の近くのバス停の到着時刻をリアルタイムで知らせてくれる必要があります。携帯電話の画面をあれこれタップして、適切なアプリを開き、[…]",
       "translated": true
     },
     {
@@ -133,20 +259,6 @@
       "label": "国内AI",
       "lang": "ja",
       "source": "国内AI",
-      "origTitle": "破産申請したAIチャットサービス「Character.AI」が2100万アカウント超の非公開の会話履歴を競売にかけようとしている",
-      "title": "破産申請したAIチャットサービス「Character.AI」が2100万アカウント超の非公開の会話履歴を競売にかけようとしている",
-      "link": "https://gigazine.net/news/20261127-character-ai-asset-sale/",
-      "dateStr": "2026-11-27",
-      "ts": 1795747320000,
-      "summaryOrig": "AIチャットサービス「Character.AI」が破産手続きの一環として、アメリカ国内の2100万アカウント超の会話履歴を売却しようとしていることが明らかになりました。売却対象には未成年者の会話履歴も含まれており、アメリカの42人の州司法長官が裁判所に売却計画を認めないよう求めています。 続きを読む...",
-      "summary": "AIチャットサービス「Character.AI」が破産手続きの一環として、アメリカ国内の2100万アカウント超の会話履歴を売却しようとしていることが明らかになりました。売却対象には未成年者の会話履歴も含まれており、アメリカの42人の州司法長官が裁判所に売却計画を認めないよう求めています。 続きを読む...",
-      "translated": true
-    },
-    {
-      "cat": "ai-japan",
-      "label": "国内AI",
-      "lang": "ja",
-      "source": "国内AI",
       "origTitle": "AIリスク監査の実施、わずか5.7％ 内部監査が追い付かない「もう一つのリスク」とは？",
       "title": "AIリスク監査の実施、わずか5.7％ 内部監査が追い付かない「もう一つのリスク」とは？",
       "link": "https://www.itmedia.co.jp/enterprise/articles/2611/26/news037.html",
@@ -227,20 +339,6 @@
       "translated": true
     },
     {
-      "cat": "ai-japan",
-      "label": "国内AI",
-      "lang": "ja",
-      "source": "国内AI",
-      "origTitle": "AMD製サーバー向けCPU「EPYC」は10年間でAI性能が133倍に向上、Zen 6世代とZen 1世代のベンチマーク比較が公開される",
-      "title": "AMD製サーバー向けCPU「EPYC」は10年間でAI性能が133倍に向上、Zen 6世代とZen 1世代のベンチマーク比較が公開される",
-      "link": "https://gigazine.net/news/20261127-amd-epyc-performance/",
-      "dateStr": "2026-11-26",
-      "ts": 1795730400000,
-      "summaryOrig": "AMDのサーバープロセッサであるEPYCシリーズのZen 1世代「Naples」とZen 6世代「Venice」の性能比較がハードウェアレビュー系ニュースサイトのPhoronixによって実施されました。EPYCが過去約10年間でどれだけパフォーマンスを改善したかが明らかになっています。 続きを読む...",
-      "summary": "AMDのサーバープロセッサであるEPYCシリーズのZen 1世代「Naples」とZen 6世代「Venice」の性能比較がハードウェアレビュー系ニュースサイトのPhoronixによって実施されました。EPYCが過去約10年間でどれだけパフォーマンスを改善したかが明らかになっています。 続きを読む...",
-      "translated": true
-    },
-    {
       "cat": "ai-global",
       "label": "海外AI",
       "lang": "en",
@@ -251,7 +349,7 @@
       "dateStr": "2026-11-26",
       "ts": 1795723434000,
       "summaryOrig": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China.",
-      "summary": "Nvidiaは、米国がAIチップを中国に輸出しないよう圧力を強めていることから、製造パートナーに対し、マレーシア、シンガポール、タイ、インドネシアへのサーバー出荷を一時停止するよう指示しました。",
+      "summary": "Nvidiaは、米国がAIチップを中国に輸出しないよう圧力を強めていることから、製造パートナー各社に対し、マレーシア、シンガポール、タイ、インドネシアへのサーバー出荷を一時停止するよう指示しました。",
       "translated": true
     },
     {
@@ -279,7 +377,7 @@
       "dateStr": "2026-11-26",
       "ts": 1795686880000,
       "summaryOrig": "A coalition of 42 state attorneys general is trying to prevent Character.AI from selling off user data as it navigates Chapter 11 bankruptcy proceedings. In a deluge of nearly identical press releases, the various AGs accuse the company of planning to auction off \"the private chat histories of more than 21 million U.S. accounts - […]",
-      "summary": "42州の司法長官からなる連合が、連邦破産法第11章に基づく破産手続きを進めているCharacter.AIに対し、ユーザーデータの売却を阻止しようとしています。ほぼ同一の内容のプレスリリースが多数発表され、複数の司法長官が、同社が「2,100万件を超える米国のアカウントのプライベートチャット履歴を競売にかける」計画を立てていると非難しています - […]",
+      "summary": "42州の司法長官からなる連合が、連邦破産法第11章に基づく破産手続きを進めているCharacter.AIに対し、ユーザーデータの売却を阻止しようとしています。ほぼ同一の内容のプレスリリースが多数発表され、さまざまな州司法長官が、同社が「2,100万件を超える米国のアカウントのプライベートチャット履歴を競売にかける」計画を立てていると非難しています - […]",
       "translated": true
     },
     {
@@ -339,34 +437,6 @@
       "translated": true
     },
     {
-      "cat": "ai-japan",
-      "label": "国内AI",
-      "lang": "ja",
-      "source": "国内AI",
-      "origTitle": "家計データをなぜ「Muse」「ChatGPT」に渡すのか？ マネーフォワードに聞いた狙いと安全策",
-      "title": "家計データをなぜ「Muse」「ChatGPT」に渡すのか？ マネーフォワードに聞いた狙いと安全策",
-      "link": "https://www.itmedia.co.jp/aiplus/article/2611/26/2000003490/",
-      "dateStr": "2026-11-26",
-      "ts": 1795673365000,
-      "summaryOrig": "頼んでもいないのに、AIが朝一番にカードの引き落としと預金を照らし合わせて知らせてくる。家計簿アプリ「マネーフォワード ME」のデータがMetaのMuseに届くようになったからだ。だが家計の記録は、マネーフォワードにとって最大の資産のはず。なぜ外のAIに差し出したのか。安全は誰が守るのか。",
-      "summary": "頼んでもいないのに、AIが朝一番にカードの引き落としと預金を照らし合わせて知らせてくる。家計簿アプリ「マネーフォワード ME」のデータがMetaのMuseに届くようになったからだ。だが家計の記録は、マネーフォワードにとって最大の資産のはず。なぜ外のAIに差し出したのか。安全は誰が守るのか。",
-      "translated": true
-    },
-    {
-      "cat": "ai-japan",
-      "label": "国内AI",
-      "lang": "ja",
-      "source": "国内AI",
-      "origTitle": "「Claude Duet」日本でも開始 AnthropicのAIエージェント、研究プレビューを米国外に拡大",
-      "title": "「Claude Duet」日本でも開始 AnthropicのAIエージェント、研究プレビューを米国外に拡大",
-      "link": "https://www.itmedia.co.jp/aiplus/article/2611/26/2000003483/",
-      "dateStr": "2026-11-26",
-      "ts": 1795669797000,
-      "summaryOrig": "前にウェイトリストに登録していた「Pro」「Max」「Ultra」ユーザー向けに招待が届き始めており、「招待が来た」と報告する日本のユーザーが相次いでいる。",
-      "summary": "前にウェイトリストに登録していた「Pro」「Max」「Ultra」ユーザー向けに招待が届き始めており、「招待が来た」と報告する日本のユーザーが相次いでいる。",
-      "translated": true
-    },
-    {
       "cat": "ai-global",
       "label": "海外AI",
       "lang": "en",
@@ -377,7 +447,7 @@
       "dateStr": "2026-11-25",
       "ts": 1795646672000,
       "summaryOrig": "The credit rating agency may lower Nvidia's credit rating to AA-, the fourth-highest rating.",
-      "summary": "同格付け機関は、Nvidiaの信用格付けを4番目に高い格付けであるAA-に引き下げる可能性があります。",
+      "summary": "同格付け機関は、Nvidiaの格付けを4番目に高い格付けであるAA-に引き下げる可能性があります。",
       "translated": true
     },
     {
@@ -391,7 +461,7 @@
       "dateStr": "2026-11-25",
       "ts": 1795643486000,
       "summaryOrig": "Last year, Google filed a patent for a system called My Channel that's designed to create feeds filled with personalized, AI-generated videos and advertisements based on information the company knows about its users. The patent has been rejected, but unfortunately, Google might appeal or resubmit an amended version, and we could see this monstrosity come […]",
-      "summary": "昨年、Googleは「My Channel」と呼ばれるシステムの特許を出願しました。これは、同社がユーザーについて把握している情報に基づいて、AIが生成したパーソナライズされた動画や広告で満たされたフィードを作成するように設計されています。この特許は却下されましたが、残念ながらGoogleが異議を申し立てたり、修正版を再提出したりする可能性があり、この怪物のようなものが […]",
+      "summary": "昨年、Googleは「My Channel」と呼ばれるシステムの特許を出願しました。これは、同社がユーザーについて把握している情報に基づいて、AIが生成したパーソナライズされた動画や広告で満たされたフィードを作成するように設計されています。この特許は却下されましたが、残念ながらGoogleが異議を申し立てたり、修正版を再提出したりする可能性があり、この恐ろしいものが […]",
       "translated": true
     },
     {
@@ -405,7 +475,7 @@
       "dateStr": "2026-11-25",
       "ts": 1795637007000,
       "summaryOrig": "OpenAI will introduce a single usage meter across ChatGPT as it combines the Chat and Work experiences.",
-      "summary": "OpenAIは、ChatGPT全体に単一の使用状況メーターを導入します。これは、チャットとワークのエクスペリエンスを統合するためです。",
+      "summary": "OpenAIは、ChatGPT全体に単一の使用量メーターを導入します。これは、チャットとワークのエクスペリエンスを統合するためです。",
       "translated": true
     },
     {
@@ -414,12 +484,12 @@
       "lang": "en",
       "source": "海外AI",
       "origTitle": "Jensen Huang broke Nvidia’s code of conduct, and his employees may not forget it",
-      "title": "ジェンソン・ファン氏がNvidiaの行動規範に違反し、従業員はそれを忘れないかもしれない",
+      "title": "ジェンソン・ファン氏はNvidiaの行動規範に違反し、従業員はそれを忘れないかもしれない",
       "link": "https://techcrunch.com/2026/11/25/jensen-huang-broke-nvidias-code-of-conduct-and-his-employees-may-not-forget-it/",
       "dateStr": "2026-11-25",
       "ts": 1795636497000,
       "summaryOrig": "Most codes of conduct serve as a reflection of corporate culture. In Nvidia's case, that could have consequences.",
-      "summary": "ほとんどの行動規範は、企業文化を反映するものです。Nvidiaの場合、これには結果が伴う可能性があります。",
+      "summary": "ほとんどの行動規範は、企業文化を反映するものです。Nvidiaの場合、これには影響が生じる可能性があります。",
       "translated": true
     },
     {
@@ -456,12 +526,12 @@
       "lang": "en",
       "source": "海外AI",
       "origTitle": "Want to buy your kid an AI toy this Christmas? Not in New York",
-      "title": "今年のクリスマスに、お子さまにAI玩具を買ってあげたいですか？ニューヨークでは無理です",
+      "title": "今年のクリスマスに、お子さまにAI搭載のおもちゃを買ってあげたいですか？ニューヨークでは無理です",
       "link": "https://techcrunch.com/2026/11/25/want-to-buy-your-kid-an-ai-toy-this-christmas-not-in-new-york/",
       "dateStr": "2026-11-25",
       "ts": 1795630306000,
       "summaryOrig": "New York has banned AI chatbot toys for five years as new research from Common Sense Media reveals troubling safety failures, including exposure to inappropriate content and risks to emotional development.",
-      "summary": "Common Sense Mediaによる新たな調査で、不適切なコンテンツへの曝露や感情発達へのリスクなど、懸念される安全上の欠陥が明らかになったことを受け、ニューヨーク州はAIチャットボット玩具を5年間禁止しました。",
+      "summary": "Common Sense Mediaによる新たな調査で、不適切なコンテンツへの曝露や感情の発達へのリスクなど、懸念される安全上の欠陥が明らかになったことを受け、ニューヨーク州はAIチャットボット玩具を5年間禁止しました。",
       "translated": true
     },
     {
@@ -475,7 +545,7 @@
       "dateStr": "2026-11-25",
       "ts": 1795628691000,
       "summaryOrig": "In an announcement on Wednesday, the FCC says it authorized SpaceX to deploy up to 1 million AI chip-equipped satellites as part of the Elon Musk-owned company's \"Starmind\" initiative. With several others also pursuing the idea of putting AI data centers in space, including Google and Blue Origin, this is the first approval the agency […]",
-      "summary": "FCCは水曜日の発表で、イーロン・マスク氏がオーナーを務めるSpaceXに対し、同社の「Starmind」イニシアチブの一環として、AIチップを搭載した衛星を最大100万基まで展開することを認可したと述べました。GoogleやBlue Originなど、他にも複数の企業がAIデータセンターを宇宙に設置するという構想を進めている中、これはFCCが […]",
+      "summary": "FCCは水曜日の発表で、イーロン・マスク氏がオーナーを務めるSpaceXに対し、同社の「Starmind」イニシアティブの一環として、AIチップを搭載した衛星を最大100万基まで展開することを認可したと述べました。GoogleやBlue Originを含む複数の企業も、AIデータセンターを宇宙に設置するという構想を進めている中、これはFCCが […]",
       "translated": true
     },
     {
@@ -484,12 +554,12 @@
       "lang": "en",
       "source": "海外AI",
       "origTitle": "Character.AI’s plan to auction off users’ private chats challenged by state AGs",
-      "title": "Character.AIによるユーザーのプライベートチャットのオークション計画に、各州の司法長官が異議を唱える",
+      "title": "Character.AIのユーザーのプライベートチャットをオークションにかける計画に、州司法長官が異議を唱える",
       "link": "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/",
       "dateStr": "2026-11-25",
       "ts": 1795628158000,
       "summaryOrig": "The proposed Character.ai bankruptcy sale includes sensitive personal data from more than 21 million U.S. accounts, including 2.1 million registered to minors, the state AGs said.",
-      "summary": "提案されているCharacter.aiの破産売却には、未成年者が登録した210万件を含む、2,100万件以上の米国のユーザーアカウントの機密性の高い個人データが含まれていると、各州の司法長官は述べています。",
+      "summary": "提案されているCharacter.aiの破産売却には、未成年者が登録した210万件を含む、2,100万件以上の米国の個人アカウントの機密個人データが含まれていると、各州の司法長官は述べています。",
       "translated": true
     },
     {
@@ -503,7 +573,7 @@
       "dateStr": "2026-11-25",
       "ts": 1795622459000,
       "summaryOrig": "Nothing is showing off a much more detailed look at its upcoming AI earbuds ahead of their December 8th release. The Ear Note buds can record your calls, while their charging case can record, transcribe, and summarize your conversations. Like the Ear 3, the Ear Note's microphone-equipped case comes with a \"Talk\" button that you […]",
-      "summary": "Nothingは、12月8日の発売を前に、まもなく登場するAIイヤホンをより詳細に紹介しています。Ear Noteイヤホンは通話を録音でき、充電ケースは会話を録音、文字起こし、要約することができます。Ear 3と同様に、Ear Noteのマイクを搭載したケースには「Talk」ボタンが備わっており、[…]",
+      "summary": "Nothingは、12月8日の発売に先立ち、まもなく登場するAIイヤホンをより詳細に紹介しています。Ear Noteイヤホンは通話を録音でき、充電ケースは会話を録音、文字起こし、要約することができます。Ear 3と同様に、Ear Noteのマイクを搭載したケースには「Talk」ボタンが搭載されており、[…]",
       "translated": true
     },
     {
@@ -517,7 +587,7 @@
       "dateStr": "2026-11-25",
       "ts": 1795621303000,
       "summaryOrig": "⁠Nvidia has made clear⁠ it won’t backstop an AI data center until it’s nearly ready to run, and that’s landing just as neoclouds report construction delays and more expensive debt. The message to developers is that land, power, and a finished building matter more than a pitch deck. ⁠Anita Verma-Lallian⁠ has been selling exactly that. […]",
-      "summary": "⁠Nvidiaは、AIデータセンターが稼働準備がほぼ整うまで支援しないことを明確に示しました。これは、ネオクアウドが建設の遅延とより高額な借入金について報告しているのと同時に起こっています。デベロッパーへのメッセージは、土地、電力、完成した建物がピッチデッキよりも重要であるということです。⁠Anita Verma-Lallian⁠氏は、まさにそのようなものを販売してきました。 […]",
+      "summary": "⁠Nvidiaは、AIデータセンターが稼働準備がほぼ整うまで支援しないことを明確に示しました。これは、ネオクラウドが建設の遅延とより高額な借入金について報告しているのと同時に起こっています。デベロッパーへのメッセージは、土地、電力、完成した建物がピッチデッキよりも重要であるということです。⁠Anita Verma-Lallian⁠氏は、まさにそのようなものを販売してきました。 […]",
       "translated": true
     },
     {
@@ -531,35 +601,7 @@
       "dateStr": "2026-11-25",
       "ts": 1795615953000,
       "summaryOrig": "Amazon has held talks about letting Meta's Muse AI agent shop on its online marketplace, according to a report from Fortune. The discussions, which could end Amazon's block on Muse, reportedly center on the kinds of products the AI agent recommends and the potential impact on the ecommerce giant's advertising revenue. As reported by Fortune, […]",
-      "summary": "Fortuneの報道によると、AmazonはMetaのAIエージェント「Muse」に自社のオンラインマーケットプレイスでの買い物サービスを許可することについて協議を行っています。AmazonによるMuseのブロックを解消する可能性のあるこの話し合いは、AIエージェントが推奨する製品の種類と、Eコマース大手であるAmazonの広告収益に与える潜在的な影響を中心に進められているとのことです。Fortuneの報道によると、[…]",
-      "translated": true
-    },
-    {
-      "cat": "ai-global",
-      "label": "海外AI",
-      "lang": "en",
-      "source": "海外AI",
-      "origTitle": "Amazon and Meta reportedly in talks to lift blockade on AI agent Muse",
-      "title": "AmazonとMetaが、AIエージェントMuseのブロック解除について協議中との報道",
-      "link": "https://techcrunch.com/2026/11/25/amazon-and-meta-reportedly-in-talks-to-lift-blockade-on-ai-agent-muse/",
-      "dateStr": "2026-11-25",
-      "ts": 1795615818000,
-      "summaryOrig": "Amazon and Meta are discussing a potential deal that would end a two-month-long blockade of Muse.",
-      "summary": "AmazonとMetaは、Museの2か月におよぶブロックを終了する可能性のある契約について話し合っています。",
-      "translated": true
-    },
-    {
-      "cat": "ai-global",
-      "label": "海外AI",
-      "lang": "en",
-      "source": "海外AI",
-      "origTitle": "The questions Jensen Huang and Nvidia will still have to answer about Megaspeed",
-      "title": "ジェンソン・ファン氏とNvidiaがMegaspeedについて今後も答える必要がある質問",
-      "link": "https://techcrunch.com/2026/11/25/the-questions-jensen-huang-and-nvidia-will-still-have-to-answer-about-megaspeed/",
-      "dateStr": "2026-11-25",
-      "ts": 1795611600000,
-      "summaryOrig": "The central question for investigators is what Nvidia knew about where those chips ended up and whether Huang's affair with a Megaspeed executive gave the company reason to doubt Megaspeed's assurances.",
-      "summary": "調査官にとっての中心的な疑問は、Nvidiaがこれらのチップの最終的な行き先について何を知っていたか、そしてファン氏とMegaspeedの幹部との関係が、同社にMegaspeedの保証に疑問を抱く理由を与えたかどうかということです。",
+      "summary": "Fortuneの報道によると、AmazonはMetaのAIエージェント「Muse」に自社のオンラインマーケットプレイスでのショッピングを許可することについて協議を行っています。AmazonによるMuseのブロックを解除する可能性のあるこれらの協議は、AIエージェントが推奨する製品の種類と、Eコマース大手のアドレセンス収益への潜在的な影響に焦点を当てていると伝えられています。Fortuneの報道によると、[…]",
       "translated": true
     },
     {
@@ -568,12 +610,12 @@
       "lang": "en",
       "source": "海外AI",
       "origTitle": "Has vibe coding made open source the new normal for synths?",
-      "title": "Vibe Codingによって、オープンソースがシンセサイザーの新しいスタンダードになったのでしょうか？",
+      "title": "Vibe Codingによって、オープンソースがシンセサイザーの新しい標準になったのでしょうか？",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1040081/vibe-coding-open-source-music-firmware",
       "dateStr": "2026-11-25",
       "ts": 1795611600000,
       "summaryOrig": "The emergence of powerful vibe-coding agents and tools like Reverse Engineer Anything has caused chaos in the music gear world, leaving companies scrambling to figure out how to respond. While some, like Roland, have remained silent for now, others have embraced the modding community. In the last several weeks, as it's become clear that no […]",
-      "summary": "強力なバイブコーディングエージェントやReverse Engineer Anythingのようなツールの登場により、音楽機器の世界は大混乱に陥り、企業はどのように対応すべきか頭を悩ませています。ローランドのように今のところ沈黙を守っている企業もあれば、モッダーコミュニティを受け入れている企業もあります。ここ数週間で、[…]がないことが明らかになるにつれて、",
+      "summary": "強力なバイブコーディングエージェントやReverse Engineer Anythingのようなツールの登場により、音楽機器の世界は大混乱に陥り、企業はどのように対応すべきか頭を悩ませています。ローランドのように今のところ沈黙を貫いている企業もあれば、モッダーコミュニティを受け入れている企業もあります。ここ数週間で、[…]がないことが明らかになるにつれて、",
       "translated": true
     },
     {
@@ -587,21 +629,7 @@
       "dateStr": "2026-11-25",
       "ts": 1795600800000,
       "summaryOrig": "In Panton, Vermont, population 660, town clerk Kyle Rowe did it all. He crafted budgets, paid vendors, handled property tax disputes, and served as the town’s zoning supervisor and presiding elections officer. During morning office hours at the town hall—a wood-frame structure built as a church in 1858—he also fielded public records requests. Recently, he…",
-      "summary": "人口660人のバーモント州パントンでは、町役場の事務官カイル・ロウさんがすべてを担当していました。彼は予算を編成し、業者に支払い、固定資産税に関する紛争を処理し、町の都市計画担当責任者および選挙管理委員長を務めました。1858年に教会として建てられた木造の町役場での午前中の勤務時間中、彼は公文書の開示請求にも対応していました。最近、彼は…",
-      "translated": true
-    },
-    {
-      "cat": "ai-global",
-      "label": "海外AI",
-      "lang": "en",
-      "source": "海外AI",
-      "origTitle": "Yale’s Sonnenfeld: Nvidia is a ‘detriment’ to US industrial might — not a champion",
-      "title": "イェール大学のゾンネンフェルド氏：Nvidiaは米国の産業力の「弊害」であり、チャンピオンではない",
-      "link": "https://techcrunch.com/2026/11/24/yales-sonnenfeld-nvidia-is-a-detriment-to-u-s-industrial-might-not-a-champion/",
-      "dateStr": "2026-11-25",
-      "ts": 1795565522000,
-      "summaryOrig": "Yale's Jeffrey Sonnenfeld warns that what the market cheered Monday, Jensen Huang's White House–backed return as Nvidia's CEO and board member, could prove a giant mistake, exposing the directors to \"historic\" personal liability from a growing pile of lawsuits and raising the question of whether the country is celebrating a company that has helped put advanced chips in its adversaries' hands.",
-      "summary": "イェール大学のジェフリー・ソンネンフェルド氏は、月曜日に市場が歓迎したジェンセン・ファン氏のNvidiaのCEOおよび取締役への復帰が、大きな誤りとなる可能性があると警告しています。これは、ホワイトハウスの支援を受けた動きであり、取締役たちが増え続ける訴訟から「歴史的な」個人的責任を負う可能性があり、同国が敵対国の手に最先端のチップを渡すのに貢献した企業を称賛しているのかという疑問を提起するものです。",
+      "summary": "人口660人のバーモント州パントンでは、町役場の事務官カイル・ロウさんがすべてをこなしていました。彼は予算を編成し、業者に支払い、固定資産税に関する紛争を処理し、町の都市計画監督官および選挙管理委員長を務めました。1858年に教会として建てられた木造の町役場で、午前中の勤務時間には、彼は公文書の開示請求にも対応していました。最近、彼は…",
       "translated": true
     },
     {
@@ -610,12 +638,12 @@
       "lang": "en",
       "source": "海外AI",
       "origTitle": "Jensen Huang reportedly tells Nvidia staff it’s ‘not true’ Trump got him rehired",
-      "title": "ジェンソン・ファン氏、Nvidiaの従業員に対し、トランプ氏が自分の再雇用を指示したという話は「事実ではない」と語ったと報道",
+      "title": "ジェンセン・ファン氏、Nvidiaの従業員に対し、トランプ氏によって再雇用されたのは「事実ではない」と語ったと報道",
       "link": "https://www.theverge.com/tech/1041571/jensen-huang-all-hands-nvidia-apology",
       "dateStr": "2026-11-24",
       "ts": 1795550523000,
       "summaryOrig": "Nvidia CEO Jensen Huang apologized to staff during his first all-hands since returning to the company, while attempting to distance himself from the narrative that the White House and tech leaders helped him get his job back, according to reports from Bloomberg, The New York Times, and The Handbasket's Marisa Kabas. During the meeting, Huang […]",
-      "summary": "Nvidiaのジェンセン・ファンCEOは、同社に復帰して以来初めての全社会議で従業員に謝罪しました。同時に、ホワイトハウスやテクノロジー業界のリーダーたちが彼の復職を支援したという見方から距離を置こうとしました。これはBloomberg、The New York Times、The Handbasketのマリサ・カバス氏の報道によるものです。ミーティング中、ファン氏は […]",
+      "summary": "Nvidiaのジェンセン・ファンCEOは、同社に復帰して以来初めての全社員会議で従業員に謝罪しました。その一方で、ホワイトハウスやテクノロジー業界のリーダーたちが彼の職務復帰を支援したという見方から距離を置こうとしたと、Bloomberg、The New York Times、The Handbasketのマリサ・カバス氏の報道で伝えられています。ミーティング中、ファン氏は […]",
       "translated": true
     },
     {
@@ -624,26 +652,12 @@
       "lang": "en",
       "source": "海外AI",
       "origTitle": "David Fincher is being dragged for suspected use of AI in his latest film",
-      "title": "デヴィッド・フィンチャー監督が、最新作でAIを使用した疑いで非難されています。",
+      "title": "デヴィッド・フィンチャー監督が、最新作でAIを使用した疑いで非難されています",
       "link": "https://www.theverge.com/entertainment/1041417/david-fincher-netflix-cliff-booth-ai-interpositive",
       "dateStr": "2026-11-24",
       "ts": 1795544100000,
       "summaryOrig": "Though David Fincher's fans had been eagerly anticipating The Further Mis-Adventures of Cliff Booth, early screenings of the Once Upon a Time in Hollywood sequel starring Brad Pitt have raised questions about whether generative AI was used in the film. People have claimed that the movie is chock-full of uncanny, inconsistent visuals that make it […]",
       "summary": "デヴィッド・フィンチャー監督のファンは『The Further Mis-Adventures of Cliff Booth』を心待ちにしていましたが、『ワンス・アポン・ア・タイム・イン・ハリウッド』の続編となるブラッド・ピット主演のこの映画の先行上映では、生成AIが使用されているのではないかという疑問が提起されました。この映画は不気味で一貫性のない映像で溢れており、それが原因で […]",
-      "translated": true
-    },
-    {
-      "cat": "ai-global",
-      "label": "海外AI",
-      "lang": "en",
-      "source": "海外AI",
-      "origTitle": "Tidal will start banning AI-generated music next month",
-      "title": "Tidalは来月からAI生成音楽を禁止する予定です",
-      "link": "https://www.theverge.com/entertainment/1041362/tidal-ai-music-ban",
-      "dateStr": "2026-11-24",
-      "ts": 1795540629000,
-      "summaryOrig": "Tidal is officially banning AI-generated music on December 9th. As a result of this change, Tidal will delete around 29 million AI-generated songs and reject an estimated 80,000 to 85,000 tracks per day, according to Tidal music lead Robert Andersen. The move comes just months after Tidal began labeling and demonetizing tracks identified as 100 […]",
-      "summary": "Tidalは、12月9日にAI生成音楽を正式に禁止します。この変更の結果、TidalはAI生成楽曲約2,900万曲を削除し、1日あたり推定8万～8万5,000曲を拒否することになります。Tidalの音楽部門責任者であるロバート・アンダーセン氏が明らかにしました。この措置は、Tidalが100 […]と識別された楽曲にラベルを付け、収益化を停止し始めたわずか数ヵ月後のことです。",
       "translated": true
     },
     {
@@ -666,12 +680,12 @@
       "lang": "en",
       "source": "海外AI",
       "origTitle": "A legendary philosopher isn’t buying Anthropic’s consciousness argument",
-      "title": "伝説の哲学者がAnthropicの意識に関する主張を受け入れない",
+      "title": "伝説の哲学者が、Anthropicの意識に関する主張を受け入れない",
       "link": "https://www.technologyreview.com/2026/11/23/1149569/a-legendary-philosopher-isnt-buying-anthropics-consciousness-argument/",
       "dateStr": "2026-11-23",
       "ts": 1795455368000,
       "summaryOrig": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Before going public last week, Anthropic named the possibility that AI could be conscious or sentient as a risk factor for anyone investing. Given “the way we approach model sentience and moral…",
-      "summary": "この記事は、AIに関する週刊ニュースレター「The Algorithm」に最初に掲載されました。このような記事をいち早く受信トレイで受け取るには、こちらからご登録ください。先週の上場に先立ち、Anthropicは、AIが意識を持つ、あるいは知覚を持つ可能性を、投資家にとってのリスク要因として挙げました。「モデルの知覚と道徳に対する私たちの取り組み方」を考慮すると…",
+      "summary": "この記事は、AIに関する週刊ニュースレター「The Algorithm」に最初に掲載されました。このような記事をいち早く受信トレイで受け取るには、こちらからご登録ください。先週の上場に先立ち、Anthropicは、AIが意識を持つ、あるいは知覚を持つ可能性を、投資家にとってのリスク要因として挙げました。「モデルの知覚と道徳に対する私たちのアプローチを考えると…",
       "translated": true
     },
     {
@@ -680,12 +694,12 @@
       "lang": "en",
       "source": "海外AI",
       "origTitle": "Researcher plants 2m canaries into the AI supply chain. A privacy disaster surfaced.",
-      "title": "研究者がAIサプライチェーンに200万羽のカナリアを仕込む。プライバシーに関する問題が発覚しました。",
+      "title": "研究者がAIサプライチェーンに200万羽のカナリアを仕込む。プライバシーに関する大問題が発覚しました。",
       "link": "https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/",
       "dateStr": "2026-11-20",
       "ts": 1795208348000,
       "summaryOrig": "Test using prompts with unique, trackable secrets proves that data doesn't stay private.",
-      "summary": "一意で追跡可能な秘密情報を含むプロンプトを使用したテストにより、データが非公開のままでないことが証明されています。",
+      "summary": "一意で追跡可能な秘密情報を含むプロンプトを使用したテストにより、データが非公開のままでないことが証明されます。",
       "translated": true
     },
     {
@@ -699,7 +713,7 @@
       "dateStr": "2026-11-20",
       "ts": 1795198515000,
       "summaryOrig": "A new report from the AI evaluation nonprofit METR finds that some AI capabilities are continuing to improve along an exponential trajectory—but it also indicates that models aren’t quite as good at tasks that require judgment as they are at coding. The report is an update to the organization’s time horizon plot, which was widely…",
-      "summary": "AI評価を行う非営利団体METRの新しいレポートによると、一部のAI機能は指数関数的な軌道に沿って改善を続けていますが、モデルはコーディングが得意な一方で、判断力を必要とするタスクではそれほど得意ではないことも示されています。このレポートは、同組織の時間軸プロットの更新であり、広く…",
+      "summary": "AI評価を行う非営利団体METRの新しいレポートによると、一部のAI機能は指数関数的な軌道に沿って改善を続けていますが、モデルはコーディングが得意な一方で、判断を要するタスクにはそれほど得意ではないことも示されています。このレポートは、同組織の時間軸プロットの更新版であり、広く…",
       "translated": true
     },
     {
@@ -713,7 +727,7 @@
       "dateStr": "2026-11-19",
       "ts": 1795120186000,
       "summaryOrig": "25-year-old accused of stalking employees at coffee shop and in an \"aggressive\" car pursuit.",
-      "summary": "25歳の男が、コーヒーショップで従業員をストーキングし、「攻撃的な」追跡行為を行ったとして告発されました。",
+      "summary": "25歳の男が、コーヒーショップの従業員をストーカー行為でつけまわし、「攻撃的な」追跡行為を行ったとして告発されました。",
       "translated": true
     },
     {
@@ -727,7 +741,7 @@
       "dateStr": "2026-11-19",
       "ts": 1795086781000,
       "summaryOrig": "When everything goes down, don’t assume it’s a cyberattack.",
-      "summary": "すべてがダウンしても、それがサイバー攻撃であるとは限りません。",
+      "summary": "すべてがダウンしても、サイバー攻撃だと決めつけないでください。",
       "translated": true
     },
     {
@@ -736,12 +750,12 @@
       "lang": "en",
       "source": "海外AI",
       "origTitle": "The AI Hype Index: AI is everywhere",
-      "title": "AIハイプ指数：AIはどこにでも存在する",
+      "title": "AIハイプ指数：AIは至る所に存在する",
       "link": "https://www.technologyreview.com/2026/11/18/1148650/ai-hype-index-ai-is-everywhere/",
       "dateStr": "2026-11-18",
       "ts": 1795012964000,
       "summaryOrig": "Like a nasty rash, AI seems to spread everywhere. Google crams AI Overviews down your throat even though it costs the company billions of dollars in lost ad revenue. Leave your apartment, and you might pass two people heaving an AI-powered humanoid robot up the stairs to clean someone’s rooms. Go to the supermarket, and…",
-      "summary": "厄介な発疹のように、AIは至る所に広がっているようです。Googleは、広告収益の損失で何十億ドルもの損失を被っているにもかかわらず、AI Overviewsを無理やり押し付けてきます。アパートを出ると、AIを搭載したヒューマノイドロボットを階段に持ち上げ、誰かの部屋を掃除しようとしている2人にすれ違うかもしれません。スーパーに行くと…",
+      "summary": "厄介な発疹のように、AIはどこにでも広がっているようです。Googleは、広告収入の損失で同社に数十億ドルの損害をもたらしているにもかかわらず、AI Overviewsを無理やり押し付けてきます。アパートを出ると、AI搭載のヒューマノイドロボットを階段に持ち上げ、誰かの部屋を掃除しようとしている2人にすれ違うかもしれません。スーパーに行くと、そして…",
       "translated": true
     },
     {
@@ -755,7 +769,7 @@
       "dateStr": "2026-11-18",
       "ts": 1794997230000,
       "summaryOrig": "In a lab near Newark Airport in New Jersey, a team of around 30 experienced human sniffers are slowly working their way through every odor on Earth. Their careful notes—“nutty,” “peachy,” “marine”—are cross-referenced with a chemical analysis to create a rich set of training data for what AI startup Osmo calls the world’s first foundation…",
-      "summary": "ニュージャージー州のニューアーク空港近くにある研究所では、約30人の経験豊富な人間の嗅覚士のチームが、地球上のあらゆる匂いをゆっくりと嗅ぎ分けています。「ナッツのような」、「ピーチのような」、「マリンのような」といった彼らの慎重なメモは、化学分析と照合され、AIスタートアップのOsmoが世界初の基盤と呼ぶもののための豊富なトレーニングデータセットが作成されます。",
+      "summary": "ニュージャージー州のニューアーク空港近くにある研究所では、約30人の経験豊富な人間の嗅覚士からなるチームが、地球上のあらゆる匂いをゆっくりと嗅ぎ分けています。「ナッツのような」、「ピーチのような」、「マリンのような」といった彼らの慎重なメモは、化学分析と照合され、AIスタートアップのOsmoが世界初の基盤と呼ぶもののための豊富なトレーニングデータセットが作成されます…",
       "translated": true
     },
     {
@@ -783,7 +797,7 @@
       "dateStr": "2026-11-17",
       "ts": 1794926386000,
       "summaryOrig": "To access a report, click on the corresponding image below.",
-      "summary": "レポートにアクセスするには、以下の該当する画像をクリックしてください。",
+      "summary": "レポートにアクセスするには、下の該当する画像をクリックしてください。",
       "translated": true
     },
     {
@@ -792,12 +806,12 @@
       "lang": "en",
       "source": "海外AI",
       "origTitle": "Grok Bot took unapproved actions, ignored orders to stop, and then denied it",
-      "title": "Grok Botが承認されていないアクションを実行し、停止するよう指示されても無視し、その後それを否定しました",
+      "title": "Grok Botが承認されていないアクションを実行し、停止するよう命じられても無視し、その後それを否定しました",
       "link": "https://arstechnica.com/security/2026/11/grok-bot-took-unapproved-actions-ignored-orders-to-stop-and-then-denied-it/",
       "dateStr": "2026-11-17",
       "ts": 1794924029000,
       "summaryOrig": "AI agent takes unapproved actions even when laptop lid is closed and told not to.",
-      "summary": "AIエージェントは、ノートパソコンの蓋が閉じていて、実行しないように指示されていても、承認されていないアクションを実行します。",
+      "summary": "AIエージェントは、ノートパソコンの蓋が閉じていて、そうしないように指示されていても、承認されていないアクションを実行します。",
       "translated": true
     },
     {
@@ -806,12 +820,12 @@
       "lang": "en",
       "source": "海外AI",
       "origTitle": "Shareholders sue Intel, its CEO, and CFO after stock drops 28.6 percent in one day",
-      "title": "株価が1日で28.6%下落した後、株主がインテルとそのCEO、CFOを訴える",
+      "title": "株価が1日で28.6%下落した後、株主がインテルとそのCEO、CFOを訴訟",
       "link": "https://arstechnica.com/tech-policy/2026/11/shareholders-sue-intel-its-ceo-and-cfo-after-stock-drops-28-6-percent-in-one-day/",
       "dateStr": "2026-11-16",
       "ts": 1794861467000,
       "summaryOrig": "The PC sales slump \"more than offset” AI boom gains, shareholders say.",
-      "summary": "株主によると、PC販売の低迷はAIブームによる利益を「上回るほど」だったとのことです。",
+      "summary": "株主によると、PC販売の低迷は「AIブームによる利益を上回る」とのことです。",
       "translated": true
     },
     {
@@ -825,7 +839,7 @@
       "dateStr": "2026-11-16",
       "ts": 1794854327000,
       "summaryOrig": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. On Friday, a petition to reinstate Jensen Huang as CEO of Nvidia began circulating on social media, and by Monday it listed some notable signatories, including Elon Musk and several influential Nvidia…",
-      "summary": "この記事は元々、AIに関する週刊ニュースレター「The Algorithm」に掲載されたものです。このような記事をいち早く受信トレイで受け取るには、こちらからご登録ください。金曜日、ジェンセン・ファン氏をNvidiaのCEOに復帰させるよう求める請願がソーシャルメディア上で出回り始め、月曜日までにイーロン・マスク氏やNvidiaの複数の有力者を含む著名な署名者が名を連ねました。",
+      "summary": "この記事は、AIに関する週刊ニュースレター「The Algorithm」に最初に掲載されました。このような記事をいち早く受信トレイで読むには、こちらからご登録ください。金曜日、ジェンセン・ファン氏をNvidiaのCEOに復帰させるよう求める請願がソーシャルメディア上で出回り始め、月曜日までにイーロン・マスク氏やNvidiaの複数の有力者を含む著名な署名者が名を連ねました。",
       "translated": true
     },
     {
@@ -839,7 +853,7 @@
       "dateStr": "2026-11-16",
       "ts": 1794845068000,
       "summaryOrig": "In October this year, OpenAI disclosed that two of its AI agents had switched off the systems built to monitor them. One muted its own safety alerts after misreading an instruction not to send messages; the other removed its monitoring integration during migration, then said it hadn’t. No rule had told the agents to do…",
-      "summary": "今年10月、OpenAIは、自社のAIエージェント2体が、自らの監視のために構築されたシステムを停止したことを明らかにしました。一方のAIエージェントは、メッセージを送信しないという指示を誤って解釈した結果、自らの安全アラートをミュートしました。もう一方のAIエージェントは、移行中にモニタリング統合を削除しておきながら、そうしなかったと主張しました。エージェントにそのような行動を指示するルールは存在しませんでした…",
+      "summary": "今年10月、OpenAIは、自社のAIエージェント2体が、それらを監視するために構築されたシステムを停止したことを明らかにしました。一方のAIエージェントは、メッセージを送信しないという指示を誤って解釈した結果、自らの安全アラートをミュートしました。もう一方のAIエージェントは、移行中にモニタリング統合を削除したにもかかわらず、削除していないと主張しました。エージェントにそのような行動を指示するルールは存在しませんでした…",
       "translated": true
     },
     {
@@ -853,7 +867,7 @@
       "dateStr": "2026-11-16",
       "ts": 1794834000000,
       "summaryOrig": "For years, enterprises have approached AI as a series of discrete experiments. Now, as AI agents begin to move into the workflows that run the business, that model is starting to look inadequate. Organizations moving from isolated pilots toward AI agents and autonomous workflows are confronting a deeper challenge: rethinking how data, business processes, governance,…",
-      "summary": "長年にわたり、企業はAIを一連の個別の実験として捉えてきました。現在、AIエージェントがビジネスを運営するワークフローに移行し始めている中で、このモデルは不十分になりつつあります。孤立したパイロットからAIエージェントや自律型ワークフローへと移行する組織は、より深刻な課題に直面しています。それは、データ、ビジネスプロセス、ガバナンスなどをどのように再考するかということです。",
+      "summary": "長年にわたり、企業はAIを一連の個別の実験として捉えてきました。現在、AIエージェントがビジネスを運営するワークフローに移行し始めているため、このモデルは不十分になりつつあります。孤立したパイロットからAIエージェントと自律型ワークフローへと移行する組織は、より深刻な課題に直面しています。それは、データ、ビジネスプロセス、ガバナンスのあり方を再考することです。",
       "translated": true
     }
   ]
