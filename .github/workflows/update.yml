@@ -1,9 +1,10 @@
 name: Update AI Digest 
 
 on:
-  # 毎日 日本時間 朝7時（UTC 22時）に実行
+  # 毎日 日本時間 朝6時37分（UTC 21:37）に実行
+  # 毎時0分はGitHub全体の混雑で数時間〜十数時間遅延するため、半端な分に設定
   schedule:
-    - cron: '0 22 * * *'
+    - cron: '37 21 * * *'
   # 手動実行も可能（Actionsタブの Run workflow ボタン）
   workflow_dispatch:
 
