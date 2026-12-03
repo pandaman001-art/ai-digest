@@ -271,14 +271,23 @@ async function gtranslate(text) {
 // 各サイトが検索エンジン向けに公開している短い説明文（1〜2文）のみを取得する。
 // ── メイン ──────────────────────────────────
 (async () => {
+  // サイト上に表示するための実行結果の記録
+  const report = { sources: [], problems: [] };
+
   let articles = [];
   for (const src of SOURCES) {
     try {
       const items = await fetchSource(src);
       console.log(src.label + '(' + src.key + '): ' + items.length + '件取得');
       articles = articles.concat(items);
+      report.sources.push({ key: src.key, label: src.label, count: items.length });
+      if (items.length === 0) {
+        report.problems.push(src.label + '(' + src.key + ') から記事が1件も取れませんでした');
+      }
     } catch (e) {
       console.error(src.label + '(' + src.key + ') 取得失敗: ' + e.message);
+      report.sources.push({ key: src.key, label: src.label, count: 0, error: e.message });
+      report.problems.push(src.label + '(' + src.key + ') の取得に失敗: ' + e.message);
     }
     await sleep(500);
   }
@@ -318,15 +327,62 @@ async function gtranslate(text) {
   const stillEnglish = articles.filter(a => a.lang !== 'ja' && !a.translated).length;
   console.log('英語のまま残った記事: ' + stillEnglish + '件');
 
+  // 翻訳の問題を記録
+  report.translation = {
+    google: translateStats.google,
+    mymemory: translateStats.mymemory,
+    failed: translateStats.failed,
+    untranslated: stillEnglish,
+  };
+  if (stillEnglish > 0) {
+    report.problems.push('海外記事 ' + stillEnglish + '件が翻訳できず英語のままです'
+      + '（翻訳APIの上限や遮断の可能性）');
+  }
+  if (articles.length === 0) {
+    report.problems.push('記事を1件も取得できませんでした');
+  }
+
+  // 全滅したときに空のdata.jsonで上書きすると、サイトから記事が消えてしまう。
+  // その場合は前回の記事を残したまま、エラーだけを記録する。
+  if (articles.length === 0) {
+    let prev = null;
+    try { prev = JSON.parse(fs.readFileSync('data.json', 'utf8')); } catch (_) {}
+    if (prev && Array.isArray(prev.articles) && prev.articles.length > 0) {
+      console.error('今回は0件のため、前回の ' + prev.articles.length + '件を維持します');
+      report.problems.push('今回の更新は全て失敗したため、前回取得分を表示しています');
+      prev.report = report;
+      prev.failedAt = new Date().toISOString();
+      fs.writeFileSync('data.json', JSON.stringify(prev, null, 2), 'utf8');
+      console.log('エラー内容のみ data.json に記録しました');
+      return;
+    }
+  }
+
   const payload = {
     updatedAt: new Date().toISOString(),
     count: articles.length,
     articles,
+    report,
   };
   fs.writeFileSync('data.json', JSON.stringify(payload, null, 2), 'utf8');
   console.log('data.json を保存しました（' + articles.length + '件）');
 })().then(
   // 保存が終わったら明示的に終了する（通信が残っていてもジョブを止めない）
   () => process.exit(0),
-  (e) => { console.error('致命的エラー:', e); process.exit(1); },
+  (e) => {
+    console.error('致命的エラー:', e);
+    // 途中で落ちた場合も、既存のdata.jsonにエラーを書き足してサイトに表示させる
+    try {
+      let prev = { updatedAt: null, count: 0, articles: [] };
+      try { prev = JSON.parse(fs.readFileSync('data.json', 'utf8')); } catch (_) {}
+      prev.report = prev.report || { sources: [], problems: [] };
+      prev.report.problems = ['更新処理が途中で停止しました: ' + (e && e.message ? e.message : String(e))];
+      prev.report.failedAt = new Date().toISOString();
+      fs.writeFileSync('data.json', JSON.stringify(prev, null, 2), 'utf8');
+      console.error('エラー内容を data.json に記録しました');
+    } catch (e2) {
+      console.error('エラー記録にも失敗:', e2.message);
+    }
+    process.exit(1);
+  },
 );
