@@ -172,7 +172,8 @@ fetch('data.json?t=' + Date.now())
     // 2) 収集は成功してもPagesのデプロイだけ失敗すると、サイトが黙って古いままになる
     if (d && (Date.now() - d.getTime()) > 30 * 60 * 60 * 1000) {
       issues.push('データが ' + Math.floor((Date.now() - d.getTime()) / 3600000) +
-        ' 時間前のままです（Actionsタブで「pages build and deployment」の失敗を確認してください）');
+        ' 時間前のままです。GitHubのActionsタブで、収集（Update AI Digest）が起動しているか、' +
+        '公開（pages build and deployment）が失敗していないかを確認してください');
     }
 
     if (issues.length) showIssues(issues);
