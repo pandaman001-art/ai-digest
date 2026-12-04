@@ -20,7 +20,16 @@ header h1 { font-size:18px; margin:0 0 8px; }
 .filters button { background:var(--card); color:var(--muted); border:1px solid #2a3140;
   border-radius:999px; padding:6px 12px; font-size:13px; cursor:pointer; }
 .filters button.active { color:var(--fg); border-color:var(--accent); }
-.updated { color:var(--muted); font-size:12px; margin:6px 0 0; }
+.updated { color:var(--muted); font-size:12px; margin:0; }
+.bar { display:flex; align-items:center; gap:10px; margin:6px 0 0; }
+.bar .updated { flex:1; min-width:0; }
+#run-btn { flex:none; background:var(--card); color:var(--accent);
+  border:1px solid #2a3140; border-radius:999px; padding:6px 12px;
+  font-size:12px; cursor:pointer; }
+#run-btn:disabled { color:var(--muted); cursor:default; }
+#run-status { margin:6px 0 0; font-size:12px; color:var(--accent); }
+#run-status:empty { display:none; }
+#run-status.err { color:#ff8a80; }
 #issue-box { margin:8px 0 0; padding:8px 10px; border-radius:8px; font-size:12px;
   line-height:1.6; background:#3a2a10; color:#ffb454; border:1px solid #5a4218; }
 #issue-box ul { margin:4px 0 0; padding-left:18px; }
@@ -63,7 +72,11 @@ main { padding:12px 16px 60px; max-width:720px; margin:0 auto; }
     <button data-cat="ai-japan">国内AI</button>
     <button data-cat="ai-global">海外AI</button>
   </div>
-  <p class="updated" id="updated">読み込み中…</p>
+  <div class="bar">
+    <p class="updated" id="updated">読み込み中…</p>
+    <button id="run-btn" title="最新ニュースを取得します">↻ 今すぐ更新</button>
+  </div>
+  <p id="run-status"></p>
 </header>
 
 <main id="list">
@@ -154,6 +167,7 @@ fetch('data.json?t=' + Date.now())
   .then(data => {
     allArticles = data.articles || [];
     render();
+    window.__lastUpdatedAt = data.updatedAt || '';
     const d = data.updatedAt ? new Date(data.updatedAt) : null;
     updatedEl.textContent = '最終更新: ' +
       (d ? d.toLocaleString('ja-JP') : '—') + ' ／ ' + allArticles.length + '件';
@@ -194,6 +208,104 @@ function showIssues(list){
     ).join('') + '</ul>';
   document.querySelector('header').appendChild(box);
 }
+
+/* ── 「今すぐ更新」ボタン ──────────────────────
+   GitHub Actions を起動するにはトークンが必要だが、このページは公開されているため
+   コードには絶対に埋め込まない。利用者の端末の localStorage にだけ保存する。
+   トークン未設定の場合は、代わりに Actions のページを開く。            */
+const REPO = 'pandaman001-art/ai-digest';
+const WORKFLOW = 'update.yml';
+const ACTIONS_URL = 'https://github.com/' + REPO + '/actions/workflows/' + WORKFLOW;
+const TOKEN_KEY = 'aidigest-gh-token';
+
+const runBtn = document.getElementById('run-btn');
+const runStatus = document.getElementById('run-status');
+
+function setStatus(msg, isErr){
+  runStatus.textContent = msg || '';
+  runStatus.className = isErr ? 'err' : '';
+}
+
+function ghHeaders(token){
+  return { 'Authorization': 'Bearer ' + token,
+           'Accept': 'application/vnd.github+json',
+           'X-GitHub-Api-Version': '2022-11-28' };
+}
+
+function askToken(){
+  const msg = 'GitHubのトークンを貼り付けると、このボタンで更新できるようになります。\n' +
+    '（端末内にのみ保存。未入力ならActionsページを開きます）';
+  const t = (window.prompt(msg, '') || '').trim();
+  if (!t) { window.open(ACTIONS_URL, '_blank', 'noopener'); return null; }
+  localStorage.setItem(TOKEN_KEY, t);
+  return t;
+}
+
+async function waitForRun(token, since){
+  // 起動した実行を特定し、完了するまで待つ
+  for (let i = 0; i < 80; i++) {            // 最大約13分
+    await new Promise(r => setTimeout(r, 10000));
+    const res = await fetch('https://api.github.com/repos/' + REPO +
+      '/actions/runs?per_page=5', { headers: ghHeaders(token) });
+    if (!res.ok) continue;
+    const runs = (await res.json()).workflow_runs || [];
+    const run = runs.find(r => r.name === 'Update AI Digest' &&
+      new Date(r.created_at).getTime() >= since - 60000);
+    if (!run) { setStatus('更新を待っています…'); continue; }
+    if (run.status !== 'completed') { setStatus('収集中… しばらくお待ちください'); continue; }
+    if (run.conclusion !== 'success') throw new Error('収集が失敗しました（' + run.conclusion + '）');
+    return true;
+  }
+  throw new Error('時間内に終わりませんでした');
+}
+
+async function waitForPublish(before){
+  // 収集後、公開（Pages）に反映されるまで data.json を見張る
+  for (let i = 0; i < 30; i++) {            // 最大約5分
+    await new Promise(r => setTimeout(r, 10000));
+    setStatus('公開への反映を待っています…');
+    try {
+      const res = await fetch('data.json?t=' + Date.now());
+      if (!res.ok) continue;
+      const d = await res.json();
+      if (d.updatedAt && d.updatedAt !== before) return d;
+    } catch (_) {}
+  }
+  return null;
+}
+
+runBtn.addEventListener('click', async () => {
+  let token = localStorage.getItem(TOKEN_KEY);
+  if (!token) { token = askToken(); if (!token) return; }
+
+  const before = (window.__lastUpdatedAt || '');
+  runBtn.disabled = true;
+  setStatus('更新を開始しています…');
+  const since = Date.now();
+
+  try {
+    const res = await fetch('https://api.github.com/repos/' + REPO +
+      '/actions/workflows/' + WORKFLOW + '/dispatches',
+      { method:'POST', headers: ghHeaders(token),
+        body: JSON.stringify({ ref: 'main' }) });
+
+    if (res.status === 401 || res.status === 403) {
+      localStorage.removeItem(TOKEN_KEY);
+      throw new Error('トークンが無効か権限不足です。もう一度押して入れ直してください');
+    }
+    if (res.status !== 204) throw new Error('起動できませんでした（HTTP ' + res.status + '）');
+
+    await waitForRun(token, since);
+    setStatus('収集が完了しました。公開への反映を待っています…');
+    const fresh = await waitForPublish(before);
+    if (fresh) { setStatus('更新しました'); location.reload(); }
+    else setStatus('収集は成功しましたが反映が遅れています。少し後に再読み込みしてください');
+  } catch (e) {
+    setStatus(e.message, true);
+  } finally {
+    runBtn.disabled = false;
+  }
+});
 
 // 想定外のJSエラーも画面に出す（黙って白紙になるのを防ぐ）
 window.addEventListener('error', e => {
