@@ -1,7 +1,105 @@
 {
-  "updatedAt": "2026-12-05T18:24:25.389Z",
+  "updatedAt": "2026-12-06T02:42:03.121Z",
   "count": 69,
   "articles": [
+    {
+      "cat": "ai-japan",
+      "label": "国内AI",
+      "lang": "ja",
+      "source": "国内AI",
+      "origTitle": "eBayがAIチャットボット搭載おもちゃの販売を禁止すると発表",
+      "title": "eBayがAIチャットボット搭載おもちゃの販売を禁止すると発表",
+      "link": "https://gigazine.net/news/20261206-ebay-removes-ai-chatbot-toys/",
+      "dateStr": "2026-12-06",
+      "ts": 1796515200000,
+      "summaryOrig": "世界最大級のオンラインマーケットプレイスであるeBayが、子どもを対象としたAIチャットボット搭載玩具の出品を禁止すると発表しました。 続きを読む...",
+      "summary": "世界最大級のオンラインマーケットプレイスであるeBayが、子どもを対象としたAIチャットボット搭載玩具の出品を禁止すると発表しました。 続きを読む...",
+      "translated": true
+    },
+    {
+      "cat": "ai-global",
+      "label": "海外AI",
+      "lang": "en",
+      "source": "海外AI",
+      "origTitle": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+      "title": "ブルックリンのアートスペースが、Palantirのホリデーパーティーの開催後に反発を受ける",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+      "dateStr": "2026-12-05",
+      "ts": 1796510807000,
+      "summaryOrig": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works. And it was forced to cancel its Press Play literary arts festival, and a security guard […]",
+      "summary": "ブルックリンのレッドフックにある非営利の芸術施設Pioneer Worksは、Palantirのホリデーパーティーを開催したことで激しい反発に直面し、謝罪を余儀なくされました。DJ Haramのような常駐アーティストを含む数十人のアーティストが、Pioneer Worksを批判しています。そして、Pioneer Worksは文学芸術祭「Press Play」を中止せざるを得なくなり、警備員が […]",
+      "translated": true
+    },
+    {
+      "cat": "ai-japan",
+      "label": "国内AI",
+      "lang": "ja",
+      "source": "国内AI",
+      "origTitle": "AnthropicとOpenAIが共同声明 AIによる暗号の弱点発見は「差し迫った脅威ではない」としつつ自社のPQC移行を前倒し",
+      "title": "AnthropicとOpenAIが共同声明 AIによる暗号の弱点発見は「差し迫った脅威ではない」としつつ自社のPQC移行を前倒し",
+      "link": "https://www.itmedia.co.jp/news/article/2612/06/2000003749/",
+      "dateStr": "2026-12-05",
+      "ts": 1796510545000,
+      "summaryOrig": "AnthropicとOpenAIは、未公開AIモデルのテスト中に暗号技術の一部に弱点を発見し、米政府に報告していたとする共同声明を発表した。NISTの耐量子暗号（PQC）標準には影響しないとしつつ、NSAの手順に沿った早期移行を呼び掛け、自社システムの移行も2027年上半期に前倒しするとしている。",
+      "summary": "AnthropicとOpenAIは、未公開AIモデルのテスト中に暗号技術の一部に弱点を発見し、米政府に報告していたとする共同声明を発表した。NISTの耐量子暗号（PQC）標準には影響しないとしつつ、NSAの手順に沿った早期移行を呼び掛け、自社システムの移行も2027年上半期に前倒しするとしている。",
+      "translated": true
+    },
+    {
+      "cat": "ai-global",
+      "label": "海外AI",
+      "lang": "en",
+      "source": "海外AI",
+      "origTitle": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "title": "OpenAIとAnthropicは、新たに発見された暗号化の脆弱性が「差し迫った脅威ではない」と述べています",
+      "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "dateStr": "2026-12-05",
+      "ts": 1796502160000,
+      "summaryOrig": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+      "summary": "OpenAIとAnthropicは、連邦保安機関で警鐘を鳴らしたと思われる最近の研究について議論する共同声明を発表しました。",
+      "translated": true
+    },
+    {
+      "cat": "ai-japan",
+      "label": "国内AI",
+      "lang": "ja",
+      "source": "国内AI",
+      "origTitle": "AnthropicとOpenAIが未公開のAIモデルで「既存の暗号技術の弱点」を発見したと共同声明、耐量子暗号への移行を2027年前半に前倒し",
+      "title": "AnthropicとOpenAIが未公開のAIモデルで「既存の暗号技術の弱点」を発見したと共同声明、耐量子暗号への移行を2027年前半に前倒し",
+      "link": "https://gigazine.net/news/20261206-anthropic-openai-statement-on-cryptography/",
+      "dateStr": "2026-12-05",
+      "ts": 1796500800000,
+      "summaryOrig": "AnthropicとOpenAIが2026年12月5日に共同声明を発表し、未公開のAIモデルのテストを通じて、インターネットの安全性を支える暗号技術の一部に弱点を発見したことを明らかにしました。両社は自社システムの耐量子暗号(ポスト量子暗号、PQC)への移行完了時期を2027年前半に前倒しするとともに、AIモデルによる暗号技術への攻撃を防ぐための安全対策を強化しています。 続きを読む...",
+      "summary": "AnthropicとOpenAIが2026年12月5日に共同声明を発表し、未公開のAIモデルのテストを通じて、インターネットの安全性を支える暗号技術の一部に弱点を発見したことを明らかにしました。両社は自社システムの耐量子暗号(ポスト量子暗号、PQC)への移行完了時期を2027年前半に前倒しするとともに、AIモデルによる暗号技術への攻撃を防ぐための安全対策を強化しています。 続きを読む...",
+      "translated": true
+    },
+    {
+      "cat": "ai-global",
+      "label": "海外AI",
+      "lang": "en",
+      "source": "海外AI",
+      "origTitle": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+      "title": "OpenAIとAnthropicがインターネット暗号化技術の「脆弱性」を発見",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+      "dateStr": "2026-12-05",
+      "ts": 1796500172000,
+      "summaryOrig": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the \"frontier SI companies\" referred to […]",
+      "summary": "OpenAIとAnthropicは共同声明を発表し、インターネットセキュリティの基盤となる暗号技術に弱点があることをそれぞれが独自に特定したと述べました。これらの欠陥は、現在の暗号化システムの数学的基礎に組み込まれています。両社は、これらの脆弱性を直ちに米国政府に開示したと述べ、 […]で言及されている「最先端のSI企業」であることを認めています。",
+      "translated": true
+    },
+    {
+      "cat": "ai-global",
+      "label": "海外AI",
+      "lang": "en",
+      "source": "海外AI",
+      "origTitle": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "title": "YouTubeが「完全AI生成」楽曲のサブスクリプションからの支払い停止を発表",
+      "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "dateStr": "2026-12-05",
+      "ts": 1796496663000,
+      "summaryOrig": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+      "summary": "YouTubeは、AI生成音楽の削除や完全な収益化停止には踏み切っていません。",
+      "translated": true
+    },
     {
       "cat": "ai-global",
       "label": "海外AI",
@@ -22,12 +120,12 @@
       "lang": "en",
       "source": "海外AI",
       "origTitle": "How to train your robot, with Odyssey CEO Oliver Cameron",
-      "title": "OdysseyのCEO、オリバー・キャメロン氏によるロボットの訓練方法",
+      "title": "OdysseyのCEOオリバー・キャメロン氏に学ぶ、ロボットの訓練方法",
       "link": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
       "dateStr": "2026-12-05",
       "ts": 1796482800000,
       "summaryOrig": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on self-driving […]",
-      "summary": "今日はDecoderの楽しいエピソードをお届けします。AWS re:Inventカンファレンスでオリバー・キャメロン氏と行ったライブ収録です。彼は、現実世界でロボットやその他の機械装置を制御できる「ワールドモデル」と呼ばれるものを構築しているAI企業、OdysseyのCEOです。Oliverさんは、自動運転 […] に何年も取り組んできました。",
+      "summary": "今日はDecoderの楽しいエピソードをお届けします。AWS re:Inventカンファレンスでオリバー・キャメロン氏と行ったライブ収録です。彼は、現実世界でロボットやその他の機械装置を制御できる、いわゆるワールドモデルを構築しているAI企業、OdysseyのCEOです。Oliverさんは、自動運転 […] に何年も取り組んできました。",
       "translated": true
     },
     {
@@ -50,7 +148,7 @@
       "lang": "en",
       "source": "海外AI",
       "origTitle": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-      "title": "SECへの新たな申告で、Nvidiaはファン氏の調査が続く中、自社の経営陣を非難",
+      "title": "SECへの新規申請で、Nvidiaが自社の経営陣を非難。Huang氏に対する調査は継続中",
       "link": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
       "dateStr": "2026-12-05",
       "ts": 1796434148000,
@@ -69,7 +167,7 @@
       "dateStr": "2026-12-05",
       "ts": 1796429687000,
       "summaryOrig": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
-      "summary": "同四半期の収益は停滞していたと伝えられているが、同社によると、2つの新しいフロンティアモデルで請求の問題が発生しており、広告収益は改善している可能性があるという。",
+      "summary": "同四半期の収益は停滞していると報じられていますが、同社によると、2つの新しいフロンティアモデルで請求の問題が発生しており、広告収益は改善している可能性があるとのことです。",
       "translated": true
     },
     {
@@ -92,12 +190,12 @@
       "lang": "en",
       "source": "海外AI",
       "origTitle": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
-      "title": "TSMCがアリゾナ工場に1,000億ドルを追加投資。理由は誰もがチップを欲しているから",
+      "title": "TSMCがアリゾナ州の工場に1,000億ドルを追加投資。理由は誰もがチップを欲しているから",
       "link": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
       "dateStr": "2026-12-04",
       "ts": 1796422055000,
       "summaryOrig": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
-      "summary": "チップが欲しいですか？TSMCは、アリゾナ州の新しいチップ工場にさらに1,000億ドルを投じる予定です。",
+      "summary": "チップが欲しいですか？TSMCは、アリゾナ州の新しいチップ工場にさらに1,000億ドルを投資する予定です。",
       "translated": true
     },
     {
@@ -139,7 +237,7 @@
       "dateStr": "2026-12-04",
       "ts": 1796418162000,
       "summaryOrig": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
-      "summary": "OpenAIがラボで実施している独立評価者受け入れのパイロットプログラムは、すでに苦情が寄せられています。",
+      "summary": "OpenAIがラボで実施している独立評価者の受け入れに関するパイロットプログラムは、すでに苦情が寄せられています。",
       "translated": true
     },
     {
@@ -153,7 +251,7 @@
       "dateStr": "2026-12-04",
       "ts": 1796410335000,
       "summaryOrig": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
-      "summary": "ジェンセン・ファン氏は、チップの密輸に関する報道を封じるためにキャピトルヒルを訪れましたが、その結果は逆のものとなりました。",
+      "summary": "ジェンセン・ファン氏は、チップの密輸に関する報道を封じ込めるためにキャピトルヒルを訪れましたが、その結果は逆のものとなりました。",
       "translated": true
     },
     {
@@ -162,12 +260,12 @@
       "lang": "en",
       "source": "海外AI",
       "origTitle": "Trump is flip-flopping on Jensen Huang — or is he?",
-      "title": "トランプ氏はジェンセン・ファン氏について態度をコロコロ変えているのか？それとも違うのか？",
+      "title": "トランプ氏はジェンソン・ファン氏について態度をコロコロ変えているのか？それとも違うのか？",
       "link": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
       "dateStr": "2026-12-04",
       "ts": 1796409903000,
       "summaryOrig": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been \"nothing criminal, certainly.\" Just one day earlier, Trump told The New York Times that \"Republicans should […]",
-      "summary": "ドナルド・トランプ大統領は、窮地に立たされているNvidiaのジェンセン・ファンCEOを支持しています。少なくとも今のところは。金曜日の朝、上院銀行委員会での2日間にわたるフアン氏への厳しい追及の後、トランプ氏は記者団に対し、公聴会から「明らかに犯罪的なことは何もなかった」という印象を持ったと述べました。そのわずか1日前、トランプ氏はニューヨーク・タイムズに対し、「共和党は […] すべきだ」と語っていました。",
+      "summary": "ドナルド・トランプ大統領は、窮地に立たされているNvidiaのジェンセン・ファンCEOを支持しています。少なくとも今のところは。金曜日の朝、上院銀行委員会での2日間にわたるフアン氏への厳しい追及の後、トランプ氏は記者団に対し、公聴会から「明らかに犯罪的なことは何もなかった」という印象を持ったと述べました。そのわずか1日前、トランプ氏はニューヨーク・タイムズに対し、「共和党は […]」と語っていました。",
       "translated": true
     },
     {
@@ -190,7 +288,7 @@
       "lang": "en",
       "source": "海外AI",
       "origTitle": "DoorDash systems were hacked using ‘automated AI tools’",
-      "title": "DoorDashのシステムが「自動化されたAIツール」を使用してハッキングされました",
+      "title": "DoorDashのシステムが「自動化されたAIツール」を使用してハッキングされた",
       "link": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
       "dateStr": "2026-12-04",
       "ts": 1796392654000,
@@ -218,12 +316,12 @@
       "lang": "en",
       "source": "海外AI",
       "origTitle": "The biggest obstacle to runaway AI is paying for compute",
-      "title": "AIの急激な発展を妨げる最大の障害は、コンピューティングコストです。",
+      "title": "AIの急激な発展を妨げる最大の障害は、計算コストです。",
       "link": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
       "dateStr": "2026-12-04",
       "ts": 1796389200000,
       "summaryOrig": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
-      "summary": "AIエージェントが制御不能な形で拡散するのを妨げているのは、意外にもごくありふれた障害かもしれません。それは、生き残るために必要な計算能力を見つけて、その対価を支払うことです。",
+      "summary": "AIエージェントが制御不能なほど拡散するのを妨げているのは、意外にもごくありふれた障害かもしれません。それは、エージェントが生き残るために必要なコンピューティングパワーを見つけて、その対価を支払うことです。",
       "translated": true
     },
     {
@@ -246,12 +344,12 @@
       "lang": "en",
       "source": "海外AI",
       "origTitle": "AI video can now reframe reality, making it harder than ever to tell what’s real",
-      "title": "AIビデオは今や現実を再構成できるようになり、何が本物かを判断することがかつてないほど困難になっています。",
+      "title": "AIビデオは今や現実を再構成することができ、何が現実なのかを見分けることがこれまで以上に困難になっています。",
       "link": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
       "dateStr": "2026-12-04",
       "ts": 1796385600000,
       "summaryOrig": "AI-generated video isn't real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake camera angles? In 2026, that's not a hypothetical idea. The latest video tools can use actual footage shot in the real world to anchor the video they create, […]",
-      "summary": "AIが生成した動画は本物ではありません。しかし、実際の映像から始まり、実在の人物が登場するものの、偽のカメラアングルでそれらを描写する動画について、あなたはどう感じるでしょうか？2026年には、それは仮定の話ではありません。最新の動画ツールは、現実世界で撮影された実際の映像を使用して、作成する動画を基盤とすることができます。 […]",
+      "summary": "AIが生成した動画は本物ではありません。しかし、実際の映像で始まり、実在の人物が登場するものの、偽のカメラアングルでそれらを描写する動画について、どのように感じるでしょうか？2026年には、それは仮説上のアイデアではありません。最新の動画ツールは、現実世界で撮影された実際の映像を使用して、作成する動画を基盤とすることができます。 […]",
       "translated": true
     },
     {
@@ -413,34 +511,6 @@
       "label": "国内AI",
       "lang": "ja",
       "source": "国内AI",
-      "origTitle": "自宅のPCでAIに「Slay the Spire」を1380万回プレイさせたところ最高難度で勝率90％に到達",
-      "title": "自宅のPCでAIに「Slay the Spire」を1380万回プレイさせたところ最高難度で勝率90％に到達",
-      "link": "https://gigazine.net/news/20261204-ai-play-slay-the-spire/",
-      "dateStr": "2026-12-04",
-      "ts": 1796362800000,
-      "summaryOrig": "ローグライクカードゲーム「Slay the Spire」を攻略するAI「Amber Eye」が個人開発者によって開発されました。開発者は自宅のPCで約1カ月にわたってAIに1380万回ものゲームをプレイさせた結果、最高難度で隠しボスまで撃破する勝率が90％に達したと報告しています。 続きを読む...",
-      "summary": "ローグライクカードゲーム「Slay the Spire」を攻略するAI「Amber Eye」が個人開発者によって開発されました。開発者は自宅のPCで約1カ月にわたってAIに1380万回ものゲームをプレイさせた結果、最高難度で隠しボスまで撃破する勝率が90％に達したと報告しています。 続きを読む...",
-      "translated": true
-    },
-    {
-      "cat": "ai-japan",
-      "label": "国内AI",
-      "lang": "ja",
-      "source": "国内AI",
-      "origTitle": "OpenAIがAIの安全性測定方法を解説",
-      "title": "OpenAIがAIの安全性測定方法を解説",
-      "link": "https://gigazine.net/news/20261204-measure-alignment/",
-      "dateStr": "2026-12-04",
-      "ts": 1796362200000,
-      "summaryOrig": "AIの振る舞いや目標を、人間の意図や安全性に沿うように調整することを「アライメント」と呼びます。このアライメントについて、OpenAIが社内で実施しているアライメントの効果の測定方法を解説しています。 続きを読む...",
-      "summary": "AIの振る舞いや目標を、人間の意図や安全性に沿うように調整することを「アライメント」と呼びます。このアライメントについて、OpenAIが社内で実施しているアライメントの効果の測定方法を解説しています。 続きを読む...",
-      "translated": true
-    },
-    {
-      "cat": "ai-japan",
-      "label": "国内AI",
-      "lang": "ja",
-      "source": "国内AI",
       "origTitle": "AWSとOpenAIが協力してFDEを展開へ",
       "title": "AWSとOpenAIが協力してFDEを展開へ",
       "link": "https://www.itmedia.co.jp/news/article/2612/04/2000003712/",
@@ -559,21 +629,7 @@
       "dateStr": "2026-12-04",
       "ts": 1796344552000,
       "summaryOrig": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
-      "summary": "両党の上院議員が、Nvidiaのジェンセン・ファンCEOの信頼性を疑問視し、中国へのチップの密輸、トランプ氏との関係、元Megaspeed幹部との不倫について追及しました。",
-      "translated": true
-    },
-    {
-      "cat": "ai-japan",
-      "label": "国内AI",
-      "lang": "ja",
-      "source": "国内AI",
-      "origTitle": "Cloudflare、耐量子暗号への完全移行を2027年に前倒し 政府勧告とAIによる暗号研究の進展受け",
-      "title": "Cloudflare、耐量子暗号への完全移行を2027年に前倒し 政府勧告とAIによる暗号研究の進展受け",
-      "link": "https://www.itmedia.co.jp/news/article/2612/04/2000003711/",
-      "dateStr": "2026-12-04",
-      "ts": 1796344476000,
-      "summaryOrig": "Cloudflareは、全製品と社内インフラの耐量子暗号（PQC）への完全移行を従来計画より2年早い2027年末までに完了させると発表した。AIによる暗号研究の進展や米政府機関の共同声明を受けた措置だ。2027年初めには耐量子証明書「MTC」の無償発行を開始し、移行に伴うアップグレードも追加料金なしで提供する。",
-      "summary": "Cloudflareは、全製品と社内インフラの耐量子暗号（PQC）への完全移行を従来計画より2年早い2027年末までに完了させると発表した。AIによる暗号研究の進展や米政府機関の共同声明を受けた措置だ。2027年初めには耐量子証明書「MTC」の無償発行を開始し、移行に伴うアップグレードも追加料金なしで提供する。",
+      "summary": "両党の上院議員が、Nvidiaのジェンセン・ファンCEOの信頼性を疑問視し、中国へのチップの密輸、トランプ氏との関係、元Megaspeed幹部との不倫関係について追及しました。",
       "translated": true
     },
     {
@@ -582,12 +638,12 @@
       "lang": "en",
       "source": "海外AI",
       "origTitle": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
-      "title": "ウォーレン議員、ジェンソン・ファン氏が議会に嘘をついたとして起訴されるべきだと主張",
+      "title": "ウォーレン議員、ジェンセン・ファン氏が議会に嘘をついたとして起訴されるべきだと主張",
       "link": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
       "dateStr": "2026-12-04",
       "ts": 1796343252000,
       "summaryOrig": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
-      "summary": "上院銀行委員会の民主党筆頭議員は、フアン氏を刑事訴追の可能性も含めて司法省に照会することについて同僚議員と話し合うと述べた。",
+      "summary": "上院銀行委員会の民主党筆頭議員は、フー氏を刑事訴追の可能性も含めて司法省に照会することについて、同僚議員と話し合うと述べました。",
       "translated": true
     },
     {
@@ -596,12 +652,12 @@
       "lang": "en",
       "source": "海外AI",
       "origTitle": "Silicon Valley, is this your king?",
-      "title": "シリコンバレー、これがあなたの王様ですか？",
+      "title": "シリコンバレー、これが君の王様か？",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
       "dateStr": "2026-12-03",
       "ts": 1796339700000,
       "summaryOrig": "You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had negotiated supply chain deals no one else possibly could. And what I saw in the Senate Banking […]",
-      "summary": "ご存知のように、多くのAI推進者から、ジェンソン・ファン氏は欠かせない天才であり、NvidiaどころかAI業界全体が彼なしでは成り立たないこと、彼が非常に有能であり、他の誰にもできないサプライチェーン契約を交渉してきたと聞かされてきました。そして、私が上院銀行委員会で見たのは […]",
+      "summary": "ご存知のように、多くのAI推進者から、ジェンセン・ファン氏は欠かせない天才であり、Nvidiaどころか、AI業界全体が彼なしでは成り立たないこと、彼が非常に有能であり、他の誰にもできないようなサプライチェーンの契約を交渉してきたと聞きました。そして、私が上院銀行委員会で見たのは […]",
       "translated": true
     },
     {
@@ -610,12 +666,12 @@
       "lang": "en",
       "source": "海外AI",
       "origTitle": "Rumors of the encryption AI apocalypse keep coming",
-      "title": "暗号化AIによる終末論の噂が絶えない",
+      "title": "暗号化AIの黙示録に関する噂が絶えない",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
       "dateStr": "2026-12-03",
       "ts": 1796338754000,
       "summaryOrig": "The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare CEO Matthew Prince wrote on X. \"hearing … it's probably over for [Bitcoin],\" read a popular X post. More advanced encryption standards are needed \"as soon as possible,\" declared a group of some of the world's most powerful tech companies. Rumors […]",
-      "summary": "警告は深刻なものになっています。「これを無視しないでください。これを過小評価してはなりません」と、CloudflareのCEOであるマシュー・プリンス氏はXに投稿しました。「…[ビットコイン]はもう終わりかもしれない」という内容のXの投稿が話題になっています。世界で最も強力なテクノロジー企業の一部からなるグループは、「できるだけ早く」より高度な暗号化規格が必要であると宣言しました。噂によると […]",
+      "summary": "警告は深刻なものになっています。「これを無視しないでください。これを過小評価してはなりません」と、CloudflareのCEOであるマシュー・プリンス氏はXに投稿しました。「…[ビットコイン]はもう終わりかもしれない」という人気のXの投稿がありました。世界で最も強力なテクノロジー企業の一部からなるグループは、「できるだけ早く」より高度な暗号化規格が必要であると宣言しました。噂によると […]",
       "translated": true
     },
     {
@@ -679,41 +735,13 @@
       "label": "海外AI",
       "lang": "en",
       "source": "海外AI",
-      "origTitle": "The most important indicator in AI hasn’t turned red yet",
-      "title": "AIにおける最も重要な指標はまだ赤色になっていません",
-      "link": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
-      "dateStr": "2026-12-03",
-      "ts": 1796327995000,
-      "summaryOrig": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
-      "summary": "Nvidiaの状況をコンピューティング市場が評価する中、注目を集めているGPUレンタル価格は安定しています。",
-      "translated": true
-    },
-    {
-      "cat": "ai-global",
-      "label": "海外AI",
-      "lang": "en",
-      "source": "海外AI",
-      "origTitle": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
-      "title": "Nvidiaのジェンセン・ファンCEOが、チップの密輸についてサプライチェーンの「漏洩」を非難",
-      "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
-      "dateStr": "2026-12-03",
-      "ts": 1796327531000,
-      "summaryOrig": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.",
-      "summary": "Nvidiaのジェンセン・ファンCEOは木曜日の上院公聴会で、顧客がチップを売却した場合、同社がチップを確実に追跡することはできないと証言しました。",
-      "translated": true
-    },
-    {
-      "cat": "ai-global",
-      "label": "海外AI",
-      "lang": "en",
-      "source": "海外AI",
       "origTitle": "NSA advises immediate transition to quantum-safe crypto. What you should know.",
       "title": "NSAは、量子耐性暗号への即時移行を推奨しています。知っておくべきこと。",
       "link": "https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/",
       "dateStr": "2026-12-03",
       "ts": 1796326082000,
       "summaryOrig": "Something is definitely afoot, but the NSA's vagueness makes it hard to know what.",
-      "summary": "何かが起こっているのは確かですが、NSAの曖昧な表現から、それが何であるかを把握するのは困難です。",
+      "summary": "何かが起こっていることは確かですが、NSAの曖昧な表現からその内容を把握することは困難です。",
       "translated": true
     },
     {
@@ -727,35 +755,7 @@
       "dateStr": "2026-12-03",
       "ts": 1796320800000,
       "summaryOrig": "Google is announcing a new experimental AI game-making tool called Pillowfort that's designed for \"co-creation with AI,\" according to a blog post. Pillowfort powered by the Gemini 4 model family, and lets people build, iterate on, and publish 2D and 3D games. Google says that studios including Ustwo (which is separate from Monument Valley developer […]",
-      "summary": "Googleは、ブログ記事によると、「AIとの共同制作」を目的としたPillowfortと呼ばれる新しい実験的なAIゲーム制作ツールを発表しました。PillowfortはGemini 4モデルファミリーを搭載しており、ユーザーは2Dおよび3Dゲームを構築、反復、公開できます。Googleによると、Ustwo（Monument Valleyの開発者とは別のスタジオ）を含むスタジオが […]",
-      "translated": true
-    },
-    {
-      "cat": "ai-global",
-      "label": "海外AI",
-      "lang": "en",
-      "source": "海外AI",
-      "origTitle": "My AI shopping agent failed me on Black Friday",
-      "title": "ブラックフライデーにAIショッピングエージェントが私を裏切った",
-      "link": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
-      "dateStr": "2026-12-03",
-      "ts": 1796319772000,
-      "summaryOrig": "Leading up to the holiday shopping season, tech companies have introduced consumer-facing bots that can read a person's email, browse the web, and supposedly make purchases on their behalf. The promise is that AI could search for items, go through the checkout process on retailers' sites, and autonomously complete purchases once a human user approves […]",
-      "summary": "ホリデーショッピングシーズンに向けて、テック企業は消費者を対象としたボットを導入しました。このボットは、個人のメールを読み取ったり、ウェブを閲覧したり、そしておそらくはその代理で買い物をしたりすることができます。AIが商品を検索し、小売業者のサイトでチェックアウト手続きを行い、人間のユーザーが承認すれば自律的に購入を完了できるということが約束されています […]",
-      "translated": true
-    },
-    {
-      "cat": "ai-global",
-      "label": "海外AI",
-      "lang": "en",
-      "source": "海外AI",
-      "origTitle": "LinkedIn still has a ton of AI posts",
-      "title": "LinkedInには依然としてAIに関する投稿が多数あります",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase",
-      "dateStr": "2026-12-03",
-      "ts": 1796319005000,
-      "summaryOrig": "The AI content detection company GPTZero says its results show the percentage of LinkedIn posts it detected as written entirely with AI jumped from about 30 percent in March to 42 percent in July, reports Bloomberg. That's despite a policy announced in May to limit the visibility of AI slop posts, comments, and responses on […]",
-      "summary": "AIコンテンツ検出企業GPTZeroは、完全にAIで書かれたと検出したLinkedInの投稿の割合が、3月の約30パーセントから7月には42パーセントに急増したことを示す結果が得られたと述べていると、ブルームバーグが報じています。これは、5月に発表された、[…]におけるAIによる低品質な投稿、コメント、および返信の表示を制限するポリシーにもかかわらずのことです。",
+      "summary": "Googleは、ブログ記事によると、「AIとの共同制作」を目的とした、Pillowfortと呼ばれる新しい実験的なAIゲーム制作ツールを発表しました。PillowfortはGemini 4モデルファミリーを搭載しており、ユーザーは2Dおよび3Dゲームを構築、反復、公開することができます。Googleによると、Ustwo（『Monument Valley』の開発元とは別の会社 […]",
       "translated": true
     },
     {
@@ -769,7 +769,7 @@
       "dateStr": "2026-12-03",
       "ts": 1796306400000,
       "summaryOrig": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine displays operational controls where users intuitively expect to find them. That kind of frictionless experience starts at the blueprint…",
-      "summary": "優れたデザインの黄金律は、最も洗練されたソリューションはほとんど目立たないということです。よく設計された交通システムは、利用者に難解な標識を解読させることなく、目的地に導きます。よく考えられた設計の機械は、ユーザーが直感的に見つけられる場所に操作コントロールを表示します。そのようなスムーズな体験は、設計図から始まります…",
+      "summary": "優れたデザインの黄金律は、最も洗練されたソリューションはほとんど目立たないということ。よく設計された交通システムは、利用者に難解な標識を解読させることなく、目的地に導きます。綿密に設計された機械は、ユーザーが直感的に見つけられる場所に操作コントロールを表示します。そのようなスムーズな体験は、設計図から始まります…",
       "translated": true
     },
     {
@@ -783,7 +783,7 @@
       "dateStr": "2026-12-03",
       "ts": 1796306400000,
       "summaryOrig": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line between AI assistance and AI autonomy. Consider,…",
-      "summary": "AIシステムにどの程度の権限を付与するかを決定するには、まず、人間が関与することで実際に結果が改善されるかどうかを検討してください。Gartnerは、2029年までにAIが一般的なカスタマーサービスの問題の80%を解決すると予測しています。そのため、より多くの企業が、AIアシスタンスとAI自律性の境界線をどこに引くかを検討しています。考えてみてください…。",
+      "summary": "AIシステムにどの程度の権限を付与するかを決定するには、まず、人間が関与することで実際に結果が改善されるかどうかを検討してください。Gartnerは、2029年までにAIが一般的なカスタマーサービスの問題の80%を解決すると予測しています。そのため、より多くの企業がAIアシスタンスとAIの自律性の境界線をどこに引くかを検討しています。考えてみてください。",
       "translated": true
     },
     {
@@ -792,12 +792,12 @@
       "lang": "en",
       "source": "海外AI",
       "origTitle": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
-      "title": "誇張はさておき、Anthropicの暗号化に関する論文が実際に意味することをご紹介します。",
+      "title": "誇張はさておき、Anthropicの暗号化に関する論文が実際に意味することとは。",
       "link": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
       "dateStr": "2026-12-01",
       "ts": 1796152628000,
       "summaryOrig": "New algorithm is wildly impractical. Here's why it matters anyway.",
-      "summary": "新しいアルゴリズムは非常に実用的ではありません。それでも重要な理由を説明します。",
+      "summary": "新しいアルゴリズムは、非常に実用的ではありません。それでも重要な理由を説明します。",
       "translated": true
     },
     {
@@ -811,7 +811,7 @@
       "dateStr": "2026-12-01",
       "ts": 1796137200000,
       "summaryOrig": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management. But today’s workloads are far more ambiguous and probabilistic in nature. Agentic AI, advanced robotics, and molecular simulations, for instance, are inherently ",
-      "summary": "数十年にわたり、従来のバイナリコンピューティングが現代のデジタル技術の基盤を形成してきました。この決定論的でルールベースのシステムは、非常に正確で予測可能であり、数学的論理、スプレッドシート、データベース管理に最適です。しかし、今日のワークロードははるかに曖昧で、確率的な性質を持っています。たとえば、エージェント型AI、高度なロボティクス、分子シミュレーションなどは、本質的に",
+      "summary": "数十年にわたり、従来のバイナリコンピューティングが現代のデジタル技術の基盤を形成してきました。この決定論的でルールベースのシステムは、非常に正確で予測可能であり、数学的論理、スプレッドシート、データベース管理に最適です。しかし、今日のワークロードははるかに曖昧で、確率的な性質を持っています。たとえば、エージェント型AI、先進的なロボティクス、分子シミュレーションなどは、本質的に",
       "translated": true
     },
     {
@@ -834,12 +834,12 @@
       "lang": "en",
       "source": "海外AI",
       "origTitle": "Raising the stakes for enterprise networks with AI modernization",
-      "title": "AIのモダナイゼーションにより、エンタープライズネットワークの重要性が高まる",
+      "title": "AIのモダナイゼーションによるエンタープライズネットワークの重要性の高まり",
       "link": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
       "dateStr": "2026-12-01",
       "ts": 1796126400000,
       "summaryOrig": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load. Tasks conducted by AI agents generate an estimated 450% more network traffic than the same tasks done by human workers. As…",
-      "summary": "エンタープライズネットワークは深刻な負荷にさらされています。企業が人工知能の導入を急ぐ中、このテクノロジーは急速にネットワークに対する最大の需要源となりつつあります。現在、エージェント型AIが負荷を増大させています。AIエージェントが実行するタスクは、同じタスクを人間が実行した場合と比較して、推定450%多いネットワークトラフィックを発生させます。なぜなら…",
+      "summary": "エンタープライズネットワークは深刻な負荷にさらされています。企業が人工知能の導入を急ぐ中、このテクノロジーは急速にネットワークにおける最大の需要源となりつつあります。現在、エージェント型AIが負荷をさらに増やしています。AIエージェントが実行するタスクは、同じタスクを人間が実行した場合と比較して、推定450%多いネットワークトラフィックを生成します。なぜなら…",
       "translated": true
     },
     {
@@ -848,12 +848,12 @@
       "lang": "en",
       "source": "海外AI",
       "origTitle": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
-      "title": "Anthropicの衝撃的な暗号技術のブレークスルーは、実はそれほど問題ない",
+      "title": "Anthropicの衝撃的な暗号技術のブレークスルーは、実はそれほど問題がない",
       "link": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
       "dateStr": "2026-12-01",
       "ts": 1796120716000,
       "summaryOrig": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers. The news, which comes after days of speculation among AI and security researchers about a “bombshell” breakthrough in encryption, will come as something of a relief to those who…",
-      "summary": "Anthropicは、量子コンピュータ上で実行される攻撃からデータを保護するために設計されたアルゴリズムに潜在的な影響を及ぼす可能性のある暗号化の形態における新たな画期的な進歩を発表しました。このニュースは、AIおよびセキュリティ研究者の間で暗号化における「衝撃的な」ブレークスルーに関する憶測が何日も続いた後に発表されたもので、…の方々にとっては幾分安心できるものとなるでしょう。",
+      "summary": "Anthropicは、量子コンピュータ上で実行される攻撃からデータを保護するために設計されたアルゴリズムに潜在的な影響を及ぼす可能性のある暗号技術における新たな画期的な成果を発表しました。このニュースは、AIおよびセキュリティ研究者の間で暗号化における「衝撃的な」ブレークスルーについて何日にもわたって憶測が飛び交った後に発表されたもので、…の方々にとっては幾分安心できるものとなるでしょう。",
       "translated": true
     },
     {
@@ -876,7 +876,7 @@
       "lang": "en",
       "source": "海外AI",
       "origTitle": "Amazon takes another shot at productivity software, this time with AI agents",
-      "title": "AmazonがAIエージェントを活用して、再び生産性ソフトウェアに挑戦",
+      "title": "AmazonがAIエージェントを搭載した生産性向上ソフトウェアに再び挑戦",
       "link": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
       "dateStr": "2026-11-30",
       "ts": 1796069616000,
@@ -895,7 +895,7 @@
       "dateStr": "2026-11-30",
       "ts": 1796062747000,
       "summaryOrig": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. At a conference in the UK’s Houses of Parliament last week, Timothy Gowers, a mathematician at the University of Cambridge who won the Fields Medal (the most prestigious prize in math) in…",
-      "summary": "この記事は、AIに関する週刊ニュースレター「The Algorithm」に最初に掲載されました。このような記事をいち早く受信トレイで受け取るには、こちらからご登録ください。先週、英国議会で行われた会議で、フィールズ賞（数学界で最も権威ある賞）を受賞したケンブリッジ大学の数学者ティモシー・ガワーズ氏は…",
+      "summary": "この記事は、AIに関する週刊ニュースレター「The Algorithm」に最初に掲載されました。このような記事を最初に受信トレイで受け取るには、こちらからご登録ください。先週、英国議会で行われた会議で、フィールズ賞（数学における最も権威ある賞）を受賞したケンブリッジ大学の数学者ティモシー・ガワーズ氏は…",
       "translated": true
     },
     {
@@ -909,7 +909,7 @@
       "dateStr": "2026-11-30",
       "ts": 1796056830000,
       "summaryOrig": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. A frontier lab is rumored to be sitting on a mathematical breakthrough that makes factoring large numbers far easier than previously thought. If true, this could have…",
-      "summary": "MITテクノロジーレビューが解説：複雑で混沌とした科学技術の世界を当誌のライターが解きほぐし、これから起こることを理解するお手伝いをします。このシリーズのその他の記事はこちらからお読みいただけます。ある最先端の研究所が、大きな数の因数分解をこれまで考えられていたよりもはるかに容易にする数学的ブレークスルーを達成したという噂が流れています。これが事実であれば、次のようなことが起こりうるでしょう…",
+      "summary": "MITテクノロジーレビューが解説：当誌のライターが、科学技術の複雑で混沌とした世界を解きほぐし、これから起こることを理解するお手伝いをします。このシリーズのその他の記事はこちらからお読みいただけます。ある最先端の研究所が、大きな数の因数分解をこれまで考えられていたよりもはるかに容易にする数学的ブレークスルーを達成したという噂が流れています。これが事実であれば、次のようなことが起こりうるでしょう…",
       "translated": true
     },
     {
@@ -923,7 +923,7 @@
       "dateStr": "2026-11-30",
       "ts": 1796043600000,
       "summaryOrig": "Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. Their bet is giving robots a sense of touch. A robot can recognize a drinking glass in a split second, but knowing how to grip it firmly without…",
-      "summary": "チューリッヒを拠点とするスタートアップEnact Intelligenceは、AIのパイオニアであるヤン・ルカン氏、MistralのCEOであるアーサー・メンシュ氏、Hugging Faceの共同創業者であるトーマス・ウルフ氏の支援を受け、先日3,000万ドルのプレシードラウンドを完了しました。彼らの狙いは、ロボットに触覚を与えることです。ロボットは瞬時にコップを認識できますが、割らずにしっかりと握る方法を知ることは…",
+      "summary": "チューリッヒを拠点とするスタートアップEnact Intelligenceは先日、AIのパイオニアであるヤン・ルカン氏、MistralのCEOアーサー・メンシュ氏、Hugging Faceの共同創業者トーマス・ウルフ氏の支援を受け、3,000万ドルのプレシードラウンドを完了しました。彼らの狙いは、ロボットに触覚を与えることです。ロボットは瞬時にコップを認識できますが、割らずにしっかりと握る方法を知ることは…",
       "translated": true
     },
     {
@@ -965,7 +965,7 @@
       "dateStr": "2026-11-24",
       "ts": 1795523405000,
       "summaryOrig": "The Cairn AI framework is proving to be a boon for defenders and attackers.",
-      "summary": "Cairn AIフレームワークは、防御者にとっても攻撃者にとっても有益であることが証明されています。",
+      "summary": "Cairn AIフレームワークは、防御者と攻撃者の双方にとって有益であることが証明されています。",
       "translated": true
     }
   ],
