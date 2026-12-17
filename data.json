@@ -1,7 +1,77 @@
 {
-  "updatedAt": "2026-12-17T10:09:46.105Z",
+  "updatedAt": "2026-12-17T16:01:46.819Z",
   "count": 69,
   "articles": [
+    {
+      "cat": "ai-global",
+      "label": "海外AI",
+      "lang": "en",
+      "source": "海外AI",
+      "origTitle": "Frontier labs aren’t opening up AI chatbots for user safety testing",
+      "title": "フロンティアラボはユーザーの安全性テストのために AI チャットボットを公開していない",
+      "link": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
+      "dateStr": "2026-12-17",
+      "ts": 1797520876000,
+      "summaryOrig": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs.",
+      "summary": "AIの安全性研究者らは、フロンティアラボからのアクセスを増やすことがなければ、チャットボットがユーザーの精神的健康にとって安全かどうかを判断できないと述べている。",
+      "translated": true
+    },
+    {
+      "cat": "ai-global",
+      "label": "海外AI",
+      "lang": "en",
+      "source": "海外AI",
+      "origTitle": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
+      "title": "Signalのメレディス・ウィテカー氏、AIがプライベートメッセージングを2年以内に廃止する可能性があると警告",
+      "link": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
+      "dateStr": "2026-12-17",
+      "ts": 1797519600000,
+      "summaryOrig": "Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of the AI Now Institute, an independent AI research group. And until recently, her extensive work in both AI and secure messaging was relatively distinct. That’s all […]",
+      "summary": "今日は、暗号化されたメッセージング アプリ Signal を監督する非営利団体である Signal Foundation の会長、メレディス ウィテカー氏と話をします。メレディスは、独立した AI 研究グループである AI Now Institute の共同創設者兼最高顧問でもあります。そして最近まで、AI と安全なメッセージングの両方における彼女の広範な研究は、比較的明確なものでした。それだけです […]",
+      "translated": true
+    },
+    {
+      "cat": "ai-global",
+      "label": "海外AI",
+      "lang": "en",
+      "source": "海外AI",
+      "origTitle": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
+      "title": "上院議員が「いつ何を知っていたのか？」と尋ねる中、ラトニック氏はメガスピードの遅延について証言する。",
+      "link": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
+      "dateStr": "2026-12-17",
+      "ts": 1797517822000,
+      "summaryOrig": "Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee on the Nvidia scandal as senators press him on why Commerce delayed blacklisting Megaspeed despite four agencies urging action.",
+      "summary": "ハワード・ラトニック商務長官は上院銀行委員会でNVIDIAスキャンダルについて証言し、上院議員らは4つの政府機関が行動を促したにもかかわらず商務省がなぜメガスピードのブラックリスト登録を遅らせたのかを追及する中、エヌビディアのスキャンダルについて証言した。",
+      "translated": true
+    },
+    {
+      "cat": "ai-japan",
+      "label": "国内AI",
+      "lang": "ja",
+      "source": "国内AI",
+      "origTitle": "複数のAIエージェントを並列実行しスマホからも作業を続けられる開発環境「Orca」、ノーコードではなく開発者がAIを使いこなすための設計",
+      "title": "複数のAIエージェントを並列実行しスマホからも作業を続けられる開発環境「Orca」、ノーコードではなく開発者がAIを使いこなすための設計",
+      "link": "https://gigazine.net/news/20261217-orca/",
+      "dateStr": "2026-12-17",
+      "ts": 1797516000000,
+      "summaryOrig": "ノーコードツールのようにAIへ丸投げするのではなく、プログラミング経験者が手持ちのAIツールを使いこなすために設計されたオープンソースのAIエージェント開発環境が「Orca」です。Orca本体は無料で利用でき、ユーザー自身が契約するClaude Code・OpenCode・Antigravity CLIなどをGitの作業フォルダー分割機能であるgit worktreeを使って並列実行・連携させ、PC・リモートサーバー・スマートフォンから開発を続けられます。 続きを読む...",
+      "summary": "ノーコードツールのようにAIへ丸投げするのではなく、プログラミング経験者が手持ちのAIツールを使いこなすために設計されたオープンソースのAIエージェント開発環境が「Orca」です。Orca本体は無料で利用でき、ユーザー自身が契約するClaude Code・OpenCode・Antigravity CLIなどをGitの作業フォルダー分割機能であるgit worktreeを使って並列実行・連携させ、PC・リモートサーバー・スマートフォンから開発を続けられます。 続きを読む...",
+      "translated": true
+    },
+    {
+      "cat": "ai-global",
+      "label": "海外AI",
+      "lang": "en",
+      "source": "海外AI",
+      "origTitle": "Who’s responsible for what an AI agent does with your money? No one’s sure",
+      "title": "AI エージェントがあなたのお金をどう扱うかについて誰が責任を負うのでしょうか?誰も確信はありません",
+      "link": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+      "dateStr": "2026-12-17",
+      "ts": 1797514200000,
+      "summaryOrig": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don't come crying to us. As users begin giving agents access to just about everything in their lives, institutions are adding sections to policies specifically […]",
+      "summary": "過去数カ月間、シティバンク、バンク・オブ・アメリカ、JPモルガン・チェースなどの金融機関はいずれも顧客に「AIエージェントに自分の口座へのアクセスを許可した場合は、泣きながら私たちのところに来ないでください」と警告してきた。ユーザーがエージェントに生活のほぼあらゆるものへのアクセスを許可し始めると、各機関はポリシーに特別なセクションを追加しています […]",
+      "translated": true
+    },
     {
       "cat": "ai-japan",
       "label": "国内AI",
@@ -27,7 +97,7 @@
       "dateStr": "2026-12-17",
       "ts": 1797500409000,
       "summaryOrig": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself. At the same time, the AI boom continues to concentrate power among a handful of countries and companies, with China quickly catching up to…",
-      "summary": "今年は AI にとって素晴らしい年でした。このテクノロジーは、世界中で大規模なサイバー攻撃を仕掛けたり、数学の最も難しい問題のいくつかを解決したり、さらにはそれ自体を改善したりするために使用されています。同時に、AI ブームは少数の国や企業に権力を集中させ続けており、中国も急速に追いついています。",
+      "summary": "今年は AI にとって素晴らしい年でした。このテクノロジーは、世界中で大規模なサイバー攻撃を開始したり、数学の最も難しい問題のいくつかを解決したり、さらにはそれ自体を改善したりするために使用されています。同時に、AI ブームは少数の国や企業に権力を集中させ続けており、中国も急速に追いついています。",
       "translated": true
     },
     {
@@ -153,7 +223,7 @@
       "dateStr": "2026-12-17",
       "ts": 1797483204000,
       "summaryOrig": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
-      "summary": "Higgsfield の共同創設者は、AI ビデオスタートアップの急速な成長の原動力と、競合他社に先んじることをどのように目指すかについて説明します。",
+      "summary": "Higgsfield の共同創設者は、AI ビデオスタートアップの急速な成長の原動力と、競合他社に先んじることをどのように目指しているかについて説明します。",
       "translated": true
     },
     {
@@ -252,20 +322,6 @@
       "ts": 1797477861000,
       "summaryOrig": "Museでも使える新たな動画/画像生成AIモデルが登場した。Metaは12月17日、動画生成AI「Muse Video 2」および画像生成AI「Muse Image 2」を発表した。Museのほか、Muse Code、Meta Model APIを通じて順次提供が始まっている。どちらのモデルも従来から性能を改善しており、より長い生成やマルチターンでの生成/編集に対応した。",
       "summary": "Museでも使える新たな動画/画像生成AIモデルが登場した。Metaは12月17日、動画生成AI「Muse Video 2」および画像生成AI「Muse Image 2」を発表した。Museのほか、Muse Code、Meta Model APIを通じて順次提供が始まっている。どちらのモデルも従来から性能を改善しており、より長い生成やマルチターンでの生成/編集に対応した。",
-      "translated": true
-    },
-    {
-      "cat": "ai-japan",
-      "label": "国内AI",
-      "lang": "ja",
-      "source": "国内AI",
-      "origTitle": "AIに指の動きからスマホのパスコードを推測させたところGPT-6.3 Astraが5回中4回成功、Claude Opus 5.5はタスクを拒否",
-      "title": "AIに指の動きからスマホのパスコードを推測させたところGPT-6.3 Astraが5回中4回成功、Claude Opus 5.5はタスクを拒否",
-      "link": "https://gigazine.net/news/20261217-ai-can-guess-pin/",
-      "dateStr": "2026-12-17",
-      "ts": 1797476040000,
-      "summaryOrig": "AIのパフォーマンスを評価する企業Intelligenceが、OpenAIやAnthropicなど各社のAIモデルを使って「スマートフォンのロック解除時の映像を見せてパスコードを推測させる」という実験を行いました。その結果が報告されています。 続きを読む...",
-      "summary": "AIのパフォーマンスを評価する企業Intelligenceが、OpenAIやAnthropicなど各社のAIモデルを使って「スマートフォンのロック解除時の映像を見せてパスコードを推測させる」という実験を行いました。その結果が報告されています。 続きを読む...",
       "translated": true
     },
     {
@@ -456,7 +512,7 @@
       "lang": "en",
       "source": "海外AI",
       "origTitle": "Google launches Titanium, its first dedicated frontier cyber model",
-      "title": "Google、初のフロンティア専用サイバーモデル「Titanium」を発表",
+      "title": "Google、初のフロンティア専用サイバーモデル「Titanium」を発売",
       "link": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
       "dateStr": "2026-12-16",
       "ts": 1797458471000,
@@ -559,7 +615,7 @@
       "dateStr": "2026-12-16",
       "ts": 1797445259000,
       "summaryOrig": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On Wednesday, Google VP and General Manager of Education Chris Phillips wrote in a blog post that Google would soon let school administrators \"choose a version of Search that does not have […]",
-      "summary": "Googleは連邦取引委員会（FTC）との和解で、学校向け製品にAI概要やその他の機能を義務付ける方針を撤回した。水曜日、Google 副社長兼教育本部長の Chris Phillips 氏はブログ投稿で、Google が間もなく学校管理者に「検索機能のないバージョンを選択できるようにする予定である」と述べました。",
+      "summary": "Googleは連邦取引委員会（FTC）との和解で、学校向け製品にAI概要やその他の機能を義務付ける方針を撤回した。水曜日、Google 副社長兼教育部長の Chris Phillips 氏はブログ投稿で、Google が間もなく学校管理者に「検索機能のないバージョンを選択できるようにする予定である」と述べました。",
       "translated": true
     },
     {
@@ -582,12 +638,12 @@
       "lang": "en",
       "source": "海外AI",
       "origTitle": "Google will let schools switch off AI in Search after $1B FTC settlement",
-      "title": "Google、FTCとの10億ドルの和解後、学校が検索でAIをオフにすることを許可",
+      "title": "Google、FTCとの10億ドルの和解後、学校が検索でAIをオフにできるようにする",
       "link": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
       "dateStr": "2026-12-16",
       "ts": 1797442793000,
       "summaryOrig": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.",
-      "summary": "Googleは以前、AIと検索があまりにも深く統合されているため、学校が検索へのアクセスを失うことなくAI機能を無効にすることはできないと主張していた。",
+      "summary": "Googleは以前、AIと検索の統合が深すぎるため、学校が検索へのアクセスを失うことなくAI機能を無効にできないと主張していた。",
       "translated": true
     },
     {
@@ -609,41 +665,13 @@
       "label": "海外AI",
       "lang": "en",
       "source": "海外AI",
-      "origTitle": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
-      "title": "Ramp の評価額は 30 億ドルの調達で 6 か月でほぼ 2 倍に",
-      "link": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
-      "dateStr": "2026-12-16",
-      "ts": 1797436498000,
-      "summaryOrig": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.",
-      "summary": "Ramp は、金融業務プラットフォームと成長を続ける AI ツールスイートを拡張するため、今年 3 回目の資金調達となる、評価額 780 億ドルで 30 億ドルを調達しています。",
-      "translated": true
-    },
-    {
-      "cat": "ai-global",
-      "label": "海外AI",
-      "lang": "en",
-      "source": "海外AI",
       "origTitle": "Photoshop and Lightroom will let you disable generative AI",
       "title": "Photoshop と Lightroom では生成 AI を無効にできます",
       "link": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
       "dateStr": "2026-12-16",
       "ts": 1797435927000,
       "summaryOrig": "After increasingly cramming generative AI into its Creative Cloud apps, Adobe is now giving users the ability to block them entirely. The company is introducing a new setting that turns off \"all generative AI features in Creative Cloud\" starting with Photoshop and Lightroom, in response to requests from creatives who want more control and transparency […]",
-      "summary": "Adobe は、Creative Cloud アプリに生成 AI をますます詰め込んできましたが、現在、ユーザーがそれらを完全にブロックできる機能を提供しています。同社は、よりコントロールと透明性を求めるクリエイティブからの要望に応え、Photoshop や Lightroom をはじめとする「Creative Cloud のすべてのジェネレーティブ AI 機能」をオフにする新しい設定を導入しています。",
-      "translated": true
-    },
-    {
-      "cat": "ai-global",
-      "label": "海外AI",
-      "lang": "en",
-      "source": "海外AI",
-      "origTitle": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
-      "title": "メタ社、180億ドルの和解後、15分間の休憩リマインダーなど青少年の安全機能を追加",
-      "link": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
-      "dateStr": "2026-12-16",
-      "ts": 1797435244000,
-      "summaryOrig": "Meta will also limit teens to two hours of usage across Instagram and Facebook starting next year.",
-      "summary": "メタはまた、来年から十代の若者のインスタグラムとフェイスブックの利用を２時間に制限する。",
+      "summary": "Adobe は、Creative Cloud アプリに生成 AI をますます詰め込んできましたが、現在、それらを完全にブロックする機能をユーザーに提供しています。同社は、よりコントロールと透明性を求めるクリエイティブからの要望に応え、Photoshop や Lightroom をはじめとする「Creative Cloud のすべてのジェネレーティブ AI 機能」をオフにする新しい設定を導入しています。",
       "translated": true
     },
     {
@@ -657,7 +685,7 @@
       "dateStr": "2026-12-16",
       "ts": 1797429600000,
       "summaryOrig": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time. That’s the headline finding from the latest yearly review pulled together by the global internet company Cloudflare, a kind of Spotify Wrapped for the entire world’s…",
-      "summary": "インターネットはかつてないほど賑わっていますが、同時にひどく孤独を感じています。それは、ボットの数が初めて人間を上回ったからかもしれません。これは、世界中のインターネット企業 Cloudflare がまとめた最新の年次レビューからの見出しの発見です。Cloudflare は、全世界向けの Spotify ラップの一種です。",
+      "summary": "インターネットはかつてないほど賑わっていますが、同時にひどく孤独を感じています。それは、ボットの数が初めて人間を上回ったからかもしれません。これは、世界的なインターネット企業である Cloudflare がまとめた最新の年次レビューからの見出しの発見であり、全世界向けの Spotify Wrapped のようなものです。",
       "translated": true
     },
     {
@@ -671,7 +699,7 @@
       "dateStr": "2026-12-16",
       "ts": 1797427800000,
       "summaryOrig": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical systems closer to home. Gartner has named hybrid computing the top trend reshaping…",
-      "summary": "15 年間、企業 IT ではクラウド ファーストが一般的なアプローチでした。やむを得ない例外がない限り、新しいワークロードはクラウドに属することが前提となっていました。しかし現在、IT リーダーはその戦略を再評価しており、多くの IT リーダーはビジネスに不可欠な主要なシステムを自宅の近くに置いておきたいと考えています。 Gartner は、ハイブリッド コンピューティングをトレンド再形成のトップに挙げています…",
+      "summary": "15 年間、企業 IT ではクラウド ファーストが一般的なアプローチでした。やむを得ない例外がない限り、新しいワークロードはクラウドに属すると想定されていました。しかし現在、IT リーダーはその戦略を再評価しており、多くの IT リーダーはビジネスに不可欠な主要なシステムを自宅の近くに置いておきたいと考えています。 Gartner は、ハイブリッド コンピューティングをトレンド再形成のトップに挙げています…",
       "translated": true
     },
     {
@@ -685,7 +713,7 @@
       "dateStr": "2026-12-16",
       "ts": 1797426786000,
       "summaryOrig": "Four states are suing some of the world's biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of increasingly powerful AI models that they say pose a threat to public safety. The lawsuit, first reported by The New York Times, comes amid mounting concerns that AI companies […]",
-      "summary": "4つの州は、公共の安全に脅威をもたらすとして、ますます強力になるAIモデルの開発を阻止するために、OpenAI、Anthropic、Google、Meta、SpaceXを含む世界最大手のAI企業の一部を訴えている。ニューヨーク・タイムズ紙が最初に報じたこの訴訟は、AI企業に対する懸念が高まる中で起こった […]",
+      "summary": "4つの州は、公共の安全に対する脅威となるとして、ますます強力になるAIモデルの開発を阻止するために、OpenAI、Anthropic、Google、Meta、SpaceXを含む世界最大手のAI企業の一部を訴えている。ニューヨーク・タイムズ紙が最初に報じたこの訴訟は、AI企業に対する懸念が高まる中で起こった […]",
       "translated": true
     },
     {
@@ -713,7 +741,7 @@
       "dateStr": "2026-12-16",
       "ts": 1797426000000,
       "summaryOrig": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge in how to make more data accessible without increasing the risk of exposing sensitive information.…",
-      "summary": "分析の高速化から、より有能なモデルのトレーニングまで、人工知能は企業がデータから新しい価値を抽出できるよう支援することを約束します。しかし、組織がポスト量子暗号化の義務化とともに AI の利用拡大を目指す中、機密情報が漏洩するリスクを高めることなく、より多くのデータにアクセスできるようにする方法という根本的な課題に直面しています。",
+      "summary": "分析の高速化から、より有能なモデルのトレーニングまで、人工知能は企業がデータから新しい価値を抽出できるよう支援することを約束します。しかし、組織は、迫りくるポスト量子暗号化の義務と並行して AI の利用を拡大しようとしているため、機密情報が漏洩するリスクを高めることなく、より多くのデータにアクセスできるようにする方法という根本的な課題に直面しています。",
       "translated": true
     },
     {
@@ -777,41 +805,13 @@
       "label": "海外AI",
       "lang": "en",
       "source": "海外AI",
-      "origTitle": "The New York Times reaches AI licensing deal with Google",
-      "title": "ニューヨーク・タイムズがGoogleとAIライセンス契約を締結",
-      "link": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
-      "dateStr": "2026-12-15",
-      "ts": 1797368989000,
-      "summaryOrig": "The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement, Google can train its AI models on the NYT's articles, as well as include summaries and excerpts of them across its AI products, according to TheWrap. This marks the second AI licensing agreement […]",
-      "summary": "ニューヨーク・タイムズ紙は、GoogleとAIコンテンツのライセンス契約を結んだと同社が火曜日に発表した。 TheWrapによると、複数年契約に基づき、GoogleはNYTの記事に基づいてAIモデルをトレーニングできるほか、自社のAI製品全体に記事の要約や抜粋を含めることができるという。これは 2 番目の AI ライセンス契約となります […]",
-      "translated": true
-    },
-    {
-      "cat": "ai-global",
-      "label": "海外AI",
-      "lang": "en",
-      "source": "海外AI",
-      "origTitle": "AI is getting smarter — and better at hiding what it’s up to",
-      "title": "AI はますます賢くなっており、何をしようとしているのかを隠すのが上手になっています",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
-      "dateStr": "2026-12-15",
-      "ts": 1797361200000,
-      "summaryOrig": "Recent advancements in AI are making agents not only smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization METR, which found that from August 2024 to July 2026, AI agents showed improvements in hiding side tasks from safety monitoring systems. The organization evaluated 13 […]",
-      "summary": "AI の最近の進歩により、エージェントは賢くなっただけでなく、自分の行動を隠すこともうまくなりました。これは、AI安全研究組織METRの新しい報告書によると、2024年8月から2026年7月にかけて、AIエージェントが安全監視システムから副業を隠すことに改善が見られたことを明らかにした。組織は 13 を評価しました […]",
-      "translated": true
-    },
-    {
-      "cat": "ai-global",
-      "label": "海外AI",
-      "lang": "en",
-      "source": "海外AI",
       "origTitle": "AI taught robots to think. Now they need to learn to move.",
       "title": "AIはロボットに考えることを教えた。今、彼らは動くことを学ぶ必要があります。",
       "link": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
       "dateStr": "2026-12-15",
       "ts": 1797323063000,
       "summaryOrig": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person. Each job has to be practiced on the robot’s own body. To understand why, look at…",
-      "summary": "今日のロボットは計画を立てるのには優れていますが、これらの計画を確実に、または十分な速さで実行することはできません。意味の理解、インターネット データ、タスクを実行している人々のビデオをいくら調べても、この問題は解決されません。また、人間を観察しても解決しません。それぞれの作業はロボット自身の体で練習する必要があります。その理由を理解するには、以下をご覧ください。",
+      "summary": "今日のロボットは計画を立てるのには優れていますが、これらの計画を確実に、または十分な速さで実行することはできません。意味論的な理解、インターネット データ、タスクを実行している人々のビデオをいくら調べても、この問題は解決できません。また、人間を観察しても解決しません。それぞれの作業はロボット自身の体で練習する必要があります。その理由を理解するには、以下をご覧ください。",
       "translated": true
     },
     {
@@ -839,7 +839,7 @@
       "dateStr": "2026-12-14",
       "ts": 1797271669000,
       "summaryOrig": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys), from his home in New Jersey. I was…",
-      "summary": "このストーリーは元々、AI に関する週刊ニュースレター「The Algorithm」に掲載されました。このような記事を受信箱に受け取るには、まずここにサインアップしてください。 10月、私はニュージャージー州の自宅から、半ば引退した腎臓内科医（つまり、腎臓を専門に扱う医師）のブライアン・ミシェルと、楽しくも不安な電話をした。私は…",
+      "summary": "このストーリーは元々、AI に関する週刊ニュースレター『The Algorithm』に掲載されました。このような記事を受信トレイで受信するには、まずここにサインアップしてください。 10月、私はニュージャージー州の自宅から、半ば引退した腎臓内科医（つまり、腎臓を専門に扱う医師）のブライアン・ミシェルと、楽しくも不安な電話をした。私は…",
       "translated": true
     },
     {
@@ -923,7 +923,7 @@
       "dateStr": "2026-12-09",
       "ts": 1796828045000,
       "summaryOrig": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel Kokotajlo was a former OpenAI researcher whose previous attempt at prediction, “What 2026 Looks…",
-      "summary": "2025 年 4 月、AI Futures Project と呼ばれる非営利研究グループは、「AI 2027」と呼ばれる影響力のあるレポートを発表しました。このレポートでは、AI が今後数か月、数年にわたってどのように発展するかを極めて詳細に正確に予測しようとしました。その筆頭著者であるダニエル・ココタジロ氏は元 OpenAI 研究者で、以前に「2026 年はどうなるか…」という予測の試みを行っていました。",
+      "summary": "2025 年 4 月、AI Futures Project と呼ばれる非営利研究グループは、「AI 2027」と呼ばれる影響力のあるレポートを発表しました。このレポートでは、AI が今後数か月、数年にわたってどのように発展するかを極めて詳細に正確に予測しようとしました。その筆頭著者であるダニエル・ココタジロは元 OpenAI 研究者であり、その以前の予測の試みは「2026 年はどうなるか…」",
       "translated": true
     },
     {
@@ -937,7 +937,7 @@
       "dateStr": "2026-12-09",
       "ts": 1796826133000,
       "summaryOrig": "At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more efficiently. It was struggling to scale, however. New applicants had to go through a cumbersome process of uploading documents, leading many to abandon signing on or requiring…",
-      "summary": "資金調達プラットフォームである Fundwell では、融資の枠を超えて、企業がより効率的に資金を管理できるようにするデジタルおよび金融ツールの完全なスイートを構築したいと考えていました。ただし、規模を拡大するのに苦労していました。新規申請者は書類をアップロードするという面倒なプロセスを経る必要があったため、多くの人がサインオンを断念したり、サインオンを要求したりしました…",
+      "summary": "資金調達プラットフォームである Fundwell では、同組織は融資の枠を超えて、企業がより効率的に資金を管理できるようにするデジタルおよび金融ツールの完全なスイートを構築したいと考えていました。ただし、規模を拡大するのに苦労していました。新規申請者は書類をアップロードするという面倒なプロセスを経る必要があったため、多くの人がサインオンを断念したり、サインオンを要求したりしました…",
       "translated": true
     },
     {
