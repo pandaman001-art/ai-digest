@@ -1,20 +1,286 @@
 {
-  "updatedAt": "2026-12-16T19:39:10.441Z",
-  "count": 69,
+  "updatedAt": "2026-12-17T01:54:59.884Z",
+  "count": 68,
   "articles": [
+    {
+      "cat": "ai-japan",
+      "label": "国内AI",
+      "lang": "ja",
+      "source": "国内AI",
+      "origTitle": "Claude Code、音声会話が可能に。APIキーなどを隠す「配信モード」も",
+      "title": "Claude Code、音声会話が可能に。APIキーなどを隠す「配信モード」も",
+      "link": "https://pc.watch.impress.co.jp/docs/news/2165515.html",
+      "dateStr": "2026-12-17",
+      "ts": 1797471185000,
+      "summaryOrig": "キーボードを叩かずに、しゃべりながらコーディングを任せられるようになった。Anthropicは12月15日(米国時間)、Claude Codeで音声会話をベータ提供開始したほか、Claudeデスクトップアプリで画面上の機密情報を隠す「配信モード」をベータ提供開始した。",
+      "summary": "キーボードを叩かずに、しゃべりながらコーディングを任せられるようになった。Anthropicは12月15日(米国時間)、Claude Codeで音声会話をベータ提供開始したほか、Claudeデスクトップアプリで画面上の機密情報を隠す「配信モード」をベータ提供開始した。",
+      "translated": true
+    },
+    {
+      "cat": "ai-japan",
+      "label": "国内AI",
+      "lang": "ja",
+      "source": "国内AI",
+      "origTitle": "4つの州の司法長官がAlphabet・Anthropic・Google・OpenAI・Meta・SpaceX・Alibaba・DeepSeek・Moonshot AI・Z.aiを相手に訴訟を提起、最先端AIを規制するための法律は既に存在すると主張",
+      "title": "4つの州の司法長官がAlphabet・Anthropic・Google・OpenAI・Meta・SpaceX・Alibaba・DeepSeek・Moonshot AI・Z.aiを相手に訴訟を提起、最先端AIを規制するための法律は既に存在すると主張",
+      "link": "https://gigazine.net/news/20261217-state-ags-say-not-need-new-laws-frontier-ai/",
+      "dateStr": "2026-12-17",
+      "ts": 1797471180000,
+      "summaryOrig": "2026年12月16日(水)、超党派の州司法長官グループがアメリカのAlphabet・Anthropic・Google・OpenAI・Meta・SpaceXといった大手AI企業と、中国のAlibaba・DeepSeek・Moonshot AI・Z.aiといったAI企業を相手取り訴訟を起こしました。 続きを読む...",
+      "summary": "2026年12月16日(水)、超党派の州司法長官グループがアメリカのAlphabet・Anthropic・Google・OpenAI・Meta・SpaceXといった大手AI企業と、中国のAlibaba・DeepSeek・Moonshot AI・Z.aiといったAI企業を相手取り訴訟を起こしました。 続きを読む...",
+      "translated": true
+    },
+    {
+      "cat": "ai-japan",
+      "label": "国内AI",
+      "lang": "ja",
+      "source": "国内AI",
+      "origTitle": "Meta、「Muse Video 2」「Muse Image 2」公開 音声付き動画を最大30秒生成、長編動画の制作にも対応",
+      "title": "Meta、「Muse Video 2」「Muse Image 2」公開 音声付き動画を最大30秒生成、長編動画の制作にも対応",
+      "link": "https://www.itmedia.co.jp/news/article/2612/17/2000004107/",
+      "dateStr": "2026-12-17",
+      "ts": 1797470439000,
+      "summaryOrig": "Metaは、動画生成AI「Muse Video 2」と画像生成AI「Muse Image 2」を発表し、エージェント「Muse」やAPIなどで提供を開始した。Video 2は4?30秒の音声付き動画を生成でき、人物や画風の一貫性を保った長編制作にも対応する。API料金は動画が1秒0.08ドル、画像は1枚0.01ドル。",
+      "summary": "Metaは、動画生成AI「Muse Video 2」と画像生成AI「Muse Image 2」を発表し、エージェント「Muse」やAPIなどで提供を開始した。Video 2は4?30秒の音声付き動画を生成でき、人物や画風の一貫性を保った長編制作にも対応する。API料金は動画が1秒0.08ドル、画像は1枚0.01ドル。",
+      "translated": true
+    },
+    {
+      "cat": "ai-japan",
+      "label": "国内AI",
+      "lang": "ja",
+      "source": "国内AI",
+      "origTitle": "【本日みつけたお買い得品】10GbE+5GbEを備える5ベイNASキットが約1万3千円引き",
+      "title": "【本日みつけたお買い得品】10GbE+5GbEを備える5ベイNASキットが約1万3千円引き",
+      "link": "https://pc.watch.impress.co.jp/docs/news/todays_sales/2165499.html",
+      "dateStr": "2026-12-17",
+      "ts": 1797470183000,
+      "summaryOrig": "Amazonにおいて、MINISFORUMのNASキット「N5 Air NAS」が直近価格から1万3,691円引きで、12万3,197円にて購入可能だ。",
+      "summary": "Amazonにおいて、MINISFORUMのNASキット「N5 Air NAS」が直近価格から1万3,691円引きで、12万3,197円にて購入可能だ。",
+      "translated": true
+    },
+    {
+      "cat": "ai-global",
+      "label": "海外AI",
+      "lang": "en",
+      "source": "海外AI",
+      "origTitle": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+      "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+      "link": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+      "dateStr": "2026-12-17",
+      "ts": 1797469762000,
+      "summaryOrig": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
+      "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
+      "translated": false
+    },
+    {
+      "cat": "ai-global",
+      "label": "海外AI",
+      "lang": "en",
+      "source": "海外AI",
+      "origTitle": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+      "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+      "dateStr": "2026-12-17",
+      "ts": 1797466918000,
+      "summaryOrig": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
+      "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
+      "translated": false
+    },
+    {
+      "cat": "ai-japan",
+      "label": "国内AI",
+      "lang": "ja",
+      "source": "国内AI",
+      "origTitle": "Google、「Gemini Live Duplex 1」発表 話しながら聞き、見て反応する全二重AIモデル",
+      "title": "Google、「Gemini Live Duplex 1」発表 話しながら聞き、見て反応する全二重AIモデル",
+      "link": "https://www.itmedia.co.jp/news/article/2612/17/2000004104/",
+      "dateStr": "2026-12-17",
+      "ts": 1797465930000,
+      "summaryOrig": "Googleは、リアルタイム音声・映像対話モデル「Gemini Live 1」と、同社初の全二重モデル「Gemini Live Duplex 1」を発表した。Duplex 1は話しながら聞き、映像も見て反応でき、第三者評価で1位を獲得。Live 1は同日からGeminiアプリで提供し、Duplex 1はAPIのβ版で公開する。",
+      "summary": "Googleは、リアルタイム音声・映像対話モデル「Gemini Live 1」と、同社初の全二重モデル「Gemini Live Duplex 1」を発表した。Duplex 1は話しながら聞き、映像も見て反応でき、第三者評価で1位を獲得。Live 1は同日からGeminiアプリで提供し、Duplex 1はAPIのβ版で公開する。",
+      "translated": true
+    },
+    {
+      "cat": "ai-japan",
+      "label": "国内AI",
+      "lang": "ja",
+      "source": "国内AI",
+      "origTitle": "【期間限定最大77％オフ】動画の高画質化や背景透過に役立つDigiartyのAIツールを格安ゲット＆ハズレなしスロットを毎日回せるクリスマスキャンペーン開催中【Nintendo Switch 2当選チャンス有り】",
+      "title": "【期間限定最大77％オフ】動画の高画質化や背景透過に役立つDigiartyのAIツールを格安ゲット＆ハズレなしスロットを毎日回せるクリスマスキャンペーン開催中【Nintendo Switch 2当選チャンス有り】",
+      "link": "https://gigazine.net/news/20261217-digiarty-christmas-ai-aiarty-videoproc/",
+      "dateStr": "2026-12-17",
+      "ts": 1797465600000,
+      "summaryOrig": "高機能で動画・画像編集などのクリエイティブ作業に役立つ多機能AIツールが格安でゲットできる上に、ハズレなしで「Nintendo Switch 2」がもらえるチャンス付きのスロットを毎日回せる「Digiarty×Gigazine クリスマスキャンペーン」が、2026年12月28日(月)までの期間限定で開催されています。動画や画像を高画質化する「Aiarty Video Enhancer」「Aiarty Image Enhancer」、簡単に背景透過画像を作成できる「Aiarty Image Matting」、動画のダウンロードや編集ができる「VideoProc Converter AI」などのAIツールを最大77％オフで購入できるほか、買い切りソフトを購入すると別ソフトの年間無料ライセンスが付いてくるなど、お得感満点の見逃せないキャンペーンとなっています。 続きを読む...",
+      "summary": "高機能で動画・画像編集などのクリエイティブ作業に役立つ多機能AIツールが格安でゲットできる上に、ハズレなしで「Nintendo Switch 2」がもらえるチャンス付きのスロットを毎日回せる「Digiarty×Gigazine クリスマスキャンペーン」が、2026年12月28日(月)までの期間限定で開催されています。動画や画像を高画質化する「Aiarty Video Enhancer」「Aiarty Image Enhancer」、簡単に背景透過画像を作成できる「Aiarty Image Matting」、動画のダウンロードや編集ができる「VideoProc Converter AI」などのAIツールを最大77％オフで購入できるほか、買い切りソフトを購入すると別ソフトの年間無料ライセンスが付いてくるなど、お得感満点の見逃せないキャンペーンとなっています。 続きを読む...",
+      "translated": true
+    },
+    {
+      "cat": "ai-japan",
+      "label": "国内AI",
+      "lang": "ja",
+      "source": "国内AI",
+      "origTitle": "“ハードのおまけ”がAI攻撃の標的になる、製造業は自社ソフトをどう守るべきか",
+      "title": "“ハードのおまけ”がAI攻撃の標的になる、製造業は自社ソフトをどう守るべきか",
+      "link": "https://monoist.itmedia.co.jp/mn/articles/2612/17/news039.html",
+      "dateStr": "2026-12-16",
+      "ts": 1797462000000,
+      "summaryOrig": "AIの進化により、製造業の製品に組み込まれたソフトウェアが短時間で解析／悪用される危険性が高まっている。仏タレス ソフトウェア収益化部門 バイスプレジデント兼ゼネラルマネジャーのダミアン・ブロット氏と、タレスDISジャパン ソフトウェアマネタイゼーション事業本部長の山下進一氏に、「Sentinel Envelope Plus」による保護策や収益化戦略を聞いた。",
+      "summary": "AIの進化により、製造業の製品に組み込まれたソフトウェアが短時間で解析／悪用される危険性が高まっている。仏タレス ソフトウェア収益化部門 バイスプレジデント兼ゼネラルマネジャーのダミアン・ブロット氏と、タレスDISジャパン ソフトウェアマネタイゼーション事業本部長の山下進一氏に、「Sentinel Envelope Plus」による保護策や収益化戦略を聞いた。",
+      "translated": true
+    },
+    {
+      "cat": "ai-japan",
+      "label": "国内AI",
+      "lang": "ja",
+      "source": "国内AI",
+      "origTitle": "スパコンの物理計算では間に合わない「目先の豪雨」をAIで予測 ウェザーニューズの開発者が語る、精度向上の難しさと工夫",
+      "title": "スパコンの物理計算では間に合わない「目先の豪雨」をAIで予測 ウェザーニューズの開発者が語る、精度向上の難しさと工夫",
+      "link": "https://www.itmedia.co.jp/aiplus/article/2612/17/2000003930/",
+      "dateStr": "2026-12-16",
+      "ts": 1797462000000,
+      "summaryOrig": "スパコンでも難しい“目先”の気象予測。その壁に、AIで突破口が開きつつある。物理モデルが使えない領域で、AIはなぜ降雨を予測できるのか。実現には何が難しく、どんな工夫をしたのか。開発を担当した同社予報センターの藤野純平氏に聞いた。",
+      "summary": "スパコンでも難しい“目先”の気象予測。その壁に、AIで突破口が開きつつある。物理モデルが使えない領域で、AIはなぜ降雨を予測できるのか。実現には何が難しく、どんな工夫をしたのか。開発を担当した同社予報センターの藤野純平氏に聞いた。",
+      "translated": true
+    },
+    {
+      "cat": "ai-japan",
+      "label": "国内AI",
+      "lang": "ja",
+      "source": "国内AI",
+      "origTitle": "大企業を襲う「AI疲れ」 生成AIで時短したはずが約4割は「逆に負担増」の泥臭い実態",
+      "title": "大企業を襲う「AI疲れ」 生成AIで時短したはずが約4割は「逆に負担増」の泥臭い実態",
+      "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/17/news024.html",
+      "dateStr": "2026-12-16",
+      "ts": 1797461100000,
+      "summaryOrig": "テックタッチが「AI疲れ」に関する調査結果を発表した。業務で生成AIを日常的に利用する大手企業の従業員の約7割が業務時間の短縮を感じる一方、約4割が負担が増加したと回答した。",
+      "summary": "テックタッチが「AI疲れ」に関する調査結果を発表した。業務で生成AIを日常的に利用する大手企業の従業員の約7割が業務時間の短縮を感じる一方、約4割が負担が増加したと回答した。",
+      "translated": true
+    },
+    {
+      "cat": "ai-global",
+      "label": "海外AI",
+      "lang": "en",
+      "source": "海外AI",
+      "origTitle": "Google launches Titanium, its first dedicated frontier cyber model",
+      "title": "Google launches Titanium, its first dedicated frontier cyber model",
+      "link": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+      "dateStr": "2026-12-16",
+      "ts": 1797458471000,
+      "summaryOrig": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
+      "summary": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
+      "translated": false
+    },
+    {
+      "cat": "ai-japan",
+      "label": "国内AI",
+      "lang": "ja",
+      "source": "国内AI",
+      "origTitle": "なぜ、三井不動産は「半導体開発」施設を開くのか 都内の新プロジェクト、その狙いは？",
+      "title": "なぜ、三井不動産は「半導体開発」施設を開くのか 都内の新プロジェクト、その狙いは？",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/17/news044.html",
+      "dateStr": "2026-12-16",
+      "ts": 1797458400000,
+      "summaryOrig": "三井不動産と東北大学が、東京都内に半導体の開発施設を開く。半導体関連機器を40台以上設置し、クリーンルームなども備える。都内に拠点を構える狙いとは。",
+      "summary": "三井不動産と東北大学が、東京都内に半導体の開発施設を開く。半導体関連機器を40台以上設置し、クリーンルームなども備える。都内に拠点を構える狙いとは。",
+      "translated": true
+    },
+    {
+      "cat": "ai-japan",
+      "label": "国内AI",
+      "lang": "ja",
+      "source": "国内AI",
+      "origTitle": "DeNA「AIにオールイン」してどうなった？ 消えた職種の壁、それでも残るのは……【デザイン責任者に聞く】",
+      "title": "DeNA「AIにオールイン」してどうなった？ 消えた職種の壁、それでも残るのは……【デザイン責任者に聞く】",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/17/news009.html",
+      "dateStr": "2026-12-16",
+      "ts": 1797458400000,
+      "summaryOrig": "「AIにオールイン」を掲げるDeNAでは、プロジェクトの作業の95％をAIが担うケースも生まれ、営業・開発・デザインの境界線が急速に溶けている。自律型AI「Devin」の全社導入を進めるなか、互いの領域が重なり合う現場で企業はどう組織を編成すべきか。デザイン統括部の久田歩統括部長に、職種を超えた先に残る「思考の癖」の違いと、全社で共有すべき「型」の作り方を聞いた。",
+      "summary": "「AIにオールイン」を掲げるDeNAでは、プロジェクトの作業の95％をAIが担うケースも生まれ、営業・開発・デザインの境界線が急速に溶けている。自律型AI「Devin」の全社導入を進めるなか、互いの領域が重なり合う現場で企業はどう組織を編成すべきか。デザイン統括部の久田歩統括部長に、職種を超えた先に残る「思考の癖」の違いと、全社で共有すべき「型」の作り方を聞いた。",
+      "translated": true
+    },
+    {
+      "cat": "ai-japan",
+      "label": "国内AI",
+      "lang": "ja",
+      "source": "国内AI",
+      "origTitle": "Google、サイバー防御特化の「Gemini Titanium」発表 48時間で100件超の未知の脆弱性を発見",
+      "title": "Google、サイバー防御特化の「Gemini Titanium」発表 48時間で100件超の未知の脆弱性を発見",
+      "link": "https://www.itmedia.co.jp/news/article/2612/17/2000004100/",
+      "dateStr": "2026-12-16",
+      "ts": 1797457496000,
+      "summaryOrig": "Googleは、サイバー防御特化型AIモデル「Gemini Titanium」を発表した。脆弱性の発見や検証、修正パッチ生成に加え、マルウェア解析などにも対応する。先行テストでは48時間で100件超のゼロデイ脆弱性を発見した。悪用防止のため提供先は審査済みの組織に限定する。",
+      "summary": "Googleは、サイバー防御特化型AIモデル「Gemini Titanium」を発表した。脆弱性の発見や検証、修正パッチ生成に加え、マルウェア解析などにも対応する。先行テストでは48時間で100件超のゼロデイ脆弱性を発見した。悪用防止のため提供先は審査済みの組織に限定する。",
+      "translated": true
+    },
+    {
+      "cat": "ai-japan",
+      "label": "国内AI",
+      "lang": "ja",
+      "source": "国内AI",
+      "origTitle": "NVIDIAのGeForceとAMDのRadeonの間でVRAMの直接共有ができる「VRAMShare」",
+      "title": "NVIDIAのGeForceとAMDのRadeonの間でVRAMの直接共有ができる「VRAMShare」",
+      "link": "https://gigazine.net/news/20261217-vramshare/",
+      "dateStr": "2026-12-16",
+      "ts": 1797454800000,
+      "summaryOrig": "VRAMShareはNVIDIAおよびAMDのGPU間でVRAMを直接共有できるようにするソフトウェアです。CUDA P2P接続が利用できない環境下で異なる世代のNVIDIAカード間、NVIDIAカードとAMD Radeonカード間、もしくはIntel Core CPU搭載PCに組み込まれた任意の2枚のカードの連携を強化します。llama.cpp・PyTorch・vLLMといった主要なAIフレームワークと互換性があり、システムRAMを経由するよりも高速なデータ転送を実現します。 続きを読む...",
+      "summary": "VRAMShareはNVIDIAおよびAMDのGPU間でVRAMを直接共有できるようにするソフトウェアです。CUDA P2P接続が利用できない環境下で異なる世代のNVIDIAカード間、NVIDIAカードとAMD Radeonカード間、もしくはIntel Core CPU搭載PCに組み込まれた任意の2枚のカードの連携を強化します。llama.cpp・PyTorch・vLLMといった主要なAIフレームワークと互換性があり、システムRAMを経由するよりも高速なデータ転送を実現します。 続きを読む...",
+      "translated": true
+    },
+    {
+      "cat": "ai-global",
+      "label": "海外AI",
+      "lang": "en",
+      "source": "海外AI",
+      "origTitle": "State AGs say they don’t need new laws to rein in frontier AI",
+      "title": "State AGs say they don’t need new laws to rein in frontier AI",
+      "link": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+      "dateStr": "2026-12-16",
+      "ts": 1797454134000,
+      "summaryOrig": "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
+      "summary": "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
+      "translated": false
+    },
+    {
+      "cat": "ai-global",
+      "label": "海外AI",
+      "lang": "en",
+      "source": "海外AI",
+      "origTitle": "The unfolding Jensen Huang scandal: a timeline",
+      "title": "The unfolding Jensen Huang scandal: a timeline",
+      "link": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+      "dateStr": "2026-12-16",
+      "ts": 1797453600000,
+      "summaryOrig": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
+      "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
+      "translated": false
+    },
+    {
+      "cat": "ai-global",
+      "label": "海外AI",
+      "lang": "en",
+      "source": "海外AI",
+      "origTitle": "Muse arrives on Meta AI glasses in the US",
+      "title": "Muse arrives on Meta AI glasses in the US",
+      "link": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+      "dateStr": "2026-12-16",
+      "ts": 1797453487000,
+      "summaryOrig": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word.",
+      "summary": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word.",
+      "translated": false
+    },
     {
       "cat": "ai-global",
       "label": "海外AI",
       "lang": "en",
       "source": "海外AI",
       "origTitle": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
-      "title": "エージェントの安全に焦点を当てたサイバーセキュリティスタートアップのCyeraが10億ドルを調達",
+      "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
       "link": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
       "dateStr": "2026-12-16",
       "ts": 1797448414000,
       "summaryOrig": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion.",
-      "summary": "企業がエージェントの行動を監視および承認するのに役立つように設計されたソフトウェアプラットフォームを販売するCyeraは、現在200億ドルと評価されています。",
-      "translated": true
+      "summary": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion.",
+      "translated": false
     },
     {
       "cat": "ai-global",
@@ -22,13 +288,13 @@
       "lang": "en",
       "source": "海外AI",
       "origTitle": "You can talk to Muse on Meta’s AI smart glasses now",
-      "title": "MetaのAIスマートグラスでMuseと会話できるようになりました",
+      "title": "You can talk to Muse on Meta’s AI smart glasses now",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
       "dateStr": "2026-12-16",
       "ts": 1797445800000,
       "summaryOrig": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name. Meta says you can use it on compatible glasses for things like setting a sale reminder for something you see while you're shopping, asking for […]",
-      "summary": "Metaは、AIスマートグラスにMuseをベータ機能として米国で展開し始めています。これにより、ユーザーはMuseの名前を呼ぶことでグラスを起動できるようになります。Metaによると、互換性のあるメガネで、買い物中に見かけた商品のお買い得情報のリマインダーを設定したり、[…]を尋ねたりすることができます。",
-      "translated": true
+      "summary": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name. Meta says you can use it on compatible glasses for things like setting a sale reminder for something you see while you're shopping, asking for […]",
+      "translated": false
     },
     {
       "cat": "ai-global",
@@ -36,13 +302,13 @@
       "lang": "en",
       "source": "海外AI",
       "origTitle": "Google scraps plan to force schools to allow AI summaries to use search",
-      "title": "Googleが、学校にAIによる要約の検索使用を義務付ける計画を撤回",
+      "title": "Google scraps plan to force schools to allow AI summaries to use search",
       "link": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
       "dateStr": "2026-12-16",
       "ts": 1797445259000,
       "summaryOrig": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On Wednesday, Google VP and General Manager of Education Chris Phillips wrote in a blog post that Google would soon let school administrators \"choose a version of Search that does not have […]",
-      "summary": "Googleは、連邦取引委員会（FTC）との和解により、学校向け製品にAI概要やその他の機能を義務付けるポリシーを撤回しました。水曜日、Googleのバイスプレジデント兼教育部門ゼネラルマネージャーのクリス・フィリップス氏はブログ記事で、Googleがまもなく学校の管理者に対し、「 […] を備えていないバージョンの検索を選択できるようにする」と述べました。",
-      "translated": true
+      "summary": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On Wednesday, Google VP and General Manager of Education Chris Phillips wrote in a blog post that Google would soon let school administrators \"choose a version of Search that does not have […]",
+      "translated": false
     },
     {
       "cat": "ai-global",
@@ -50,13 +316,13 @@
       "lang": "en",
       "source": "海外AI",
       "origTitle": "Cognition acquires Zellic, its second cyber acquisition in as many months",
-      "title": "CognitionがZellicを買収。数か月ぶりの2回目のサイバー企業買収",
+      "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
       "link": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
       "dateStr": "2026-12-16",
       "ts": 1797444000000,
       "summaryOrig": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.",
-      "summary": "AIコーディングエージェント「Devin」の開発元が、サイバーセキュリティ製品の開発を進める中で、別のスタートアップ企業を買収しました。",
-      "translated": true
+      "summary": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.",
+      "translated": false
     },
     {
       "cat": "ai-global",
@@ -64,13 +330,13 @@
       "lang": "en",
       "source": "海外AI",
       "origTitle": "Google will let schools switch off AI in Search after $1B FTC settlement",
-      "title": "Google、FTCとの10億ドル和解を受けて、学校が検索におけるAIを無効にできるようにする",
+      "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
       "link": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
       "dateStr": "2026-12-16",
       "ts": 1797442793000,
       "summaryOrig": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.",
-      "summary": "Googleは以前、AIと検索が深く統合されているため、学校が検索へのアクセスを失うことなくAI機能を無効にすることはできないと主張していました。",
-      "translated": true
+      "summary": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.",
+      "translated": false
     },
     {
       "cat": "ai-global",
@@ -78,13 +344,13 @@
       "lang": "en",
       "source": "海外AI",
       "origTitle": "OpenAI thinks AI agents need to get simpler",
-      "title": "OpenAIは、AIエージェントをよりシンプルにする必要があると考えています",
+      "title": "OpenAI thinks AI agents need to get simpler",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
       "dateStr": "2026-12-16",
       "ts": 1797438799000,
       "summaryOrig": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most recently - the year of actually becoming able to handle real-world tasks. Thibault Sottiaux, OpenAI's head of […]",
-      "summary": "AIエージェントに関する盛り上がりが加速して以来、業界ではこのテクノロジーの開発に関するおおまかな年間テーマが宣言されてきました。構想の年、実験の年、展開の年、そして最も最近では、実際に現実世界のタスクを処理できるようになる年です。OpenAIの […]部門長であるティボー・ソティオー氏は、",
-      "translated": true
+      "summary": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most recently - the year of actually becoming able to handle real-world tasks. Thibault Sottiaux, OpenAI's head of […]",
+      "translated": false
     },
     {
       "cat": "ai-global",
@@ -92,13 +358,13 @@
       "lang": "en",
       "source": "海外AI",
       "origTitle": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
-      "title": "Rampの評価額が6か月でほぼ2倍に、30億ドルの資金調達を実施",
+      "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
       "link": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
       "dateStr": "2026-12-16",
       "ts": 1797436498000,
       "summaryOrig": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.",
-      "summary": "Rampは、財務オペレーションプラットフォームと拡大するAIツールスイートを拡張するために、今年3回目の資金調達となる30億ドルを、780億ドルの評価額で調達しています。",
-      "translated": true
+      "summary": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.",
+      "translated": false
     },
     {
       "cat": "ai-global",
@@ -106,13 +372,13 @@
       "lang": "en",
       "source": "海外AI",
       "origTitle": "Photoshop and Lightroom will let you disable generative AI",
-      "title": "PhotoshopとLightroomでは、生成AIを無効にできます",
+      "title": "Photoshop and Lightroom will let you disable generative AI",
       "link": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
       "dateStr": "2026-12-16",
       "ts": 1797435927000,
       "summaryOrig": "After increasingly cramming generative AI into its Creative Cloud apps, Adobe is now giving users the ability to block them entirely. The company is introducing a new setting that turns off \"all generative AI features in Creative Cloud\" starting with Photoshop and Lightroom, in response to requests from creatives who want more control and transparency […]",
-      "summary": "Adobeは、Creative Cloudアプリに生成AIをますます詰め込んできましたが、今回、ユーザーがそれらを完全にブロックできるようにしました。同社は、より多くのコントロールと透明性を求めるクリエイターからの要望に応えて、PhotoshopとLightroomから始まる「Creative Cloudのすべての生成AI機能」をオフにする新しい設定を導入します […]",
-      "translated": true
+      "summary": "After increasingly cramming generative AI into its Creative Cloud apps, Adobe is now giving users the ability to block them entirely. The company is introducing a new setting that turns off \"all generative AI features in Creative Cloud\" starting with Photoshop and Lightroom, in response to requests from creatives who want more control and transparency […]",
+      "translated": false
     },
     {
       "cat": "ai-global",
@@ -120,13 +386,13 @@
       "lang": "en",
       "source": "海外AI",
       "origTitle": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
-      "title": "Metaが180億ドルの和解金支払い後、15分間の休憩リマインダーを含むティーン向け安全機能を導入",
+      "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
       "link": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
       "dateStr": "2026-12-16",
       "ts": 1797435244000,
       "summaryOrig": "Meta will also limit teens to two hours of usage across Instagram and Facebook starting next year.",
-      "summary": "また、来年から、Metaは10代の若者のInstagramとFacebookの利用時間を2時間に制限する予定です。",
-      "translated": true
+      "summary": "Meta will also limit teens to two hours of usage across Instagram and Facebook starting next year.",
+      "translated": false
     },
     {
       "cat": "ai-global",
@@ -134,13 +400,13 @@
       "lang": "en",
       "source": "海外AI",
       "origTitle": "Adobe will let Photoshop and Lightroom users turn off generative AI",
-      "title": "AdobeがPhotoshopとLightroomのユーザーに対し、生成AIを無効にする機能を導入",
+      "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
       "link": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
       "dateStr": "2026-12-16",
       "ts": 1797429600000,
       "summaryOrig": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images.",
-      "summary": "Adobeの新しい設定により、生成塗りつぶしなどの機能が無効になります。この措置は、AI編集ツールに対する写真家からの苦情と、画像の真正性に関する懸念を受けてのものです。",
-      "translated": true
+      "summary": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images.",
+      "translated": false
     },
     {
       "cat": "ai-global",
@@ -148,13 +414,13 @@
       "lang": "en",
       "source": "海外AI",
       "origTitle": "Bots have taken over the internet. The data confirms it",
-      "title": "ボットがインターネットを乗っ取りました。データがそれを裏付けています",
+      "title": "Bots have taken over the internet. The data confirms it",
       "link": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
       "dateStr": "2026-12-16",
       "ts": 1797429600000,
       "summaryOrig": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time. That’s the headline finding from the latest yearly review pulled together by the global internet company Cloudflare, a kind of Spotify Wrapped for the entire world’s…",
-      "summary": "インターネットはかつてないほど活況を呈していますが、同時にそこはひどく孤独な場所のように感じられます。それは、ボットの数が初めて人間を上回ったことが原因かもしれません。これは、グローバルインターネット企業Cloudflareがまとめた最新の年次レビューの主な調査結果です。いわば、世界全体のSpotify Wrappedのようなものです。",
-      "translated": true
+      "summary": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time. That’s the headline finding from the latest yearly review pulled together by the global internet company Cloudflare, a kind of Spotify Wrapped for the entire world’s…",
+      "translated": false
     },
     {
       "cat": "ai-japan",
@@ -176,13 +442,13 @@
       "lang": "en",
       "source": "海外AI",
       "origTitle": "Modernizing enterprise infrastructure for AI",
-      "title": "AIのためのエンタープライズインフラストラクチャのモダナイズ",
+      "title": "Modernizing enterprise infrastructure for AI",
       "link": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
       "dateStr": "2026-12-16",
       "ts": 1797427800000,
       "summaryOrig": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical systems closer to home. Gartner has named hybrid computing the top trend reshaping…",
-      "summary": "15年間、クラウドファーストが企業のITにおける主流のアプローチでした。説得力のある例外がない限り、新しいワークロードはクラウドに属するというのが前提でした。しかし今日、ITリーダーはその戦略を再評価しており、多くの企業がビジネスに不可欠な主要システムを社内に近い場所に置こうとしています。Gartnerは、ハイブリッドコンピューティングを、変革をもたらす最大のトレンドとして挙げています…",
-      "translated": true
+      "summary": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical systems closer to home. Gartner has named hybrid computing the top trend reshaping…",
+      "translated": false
     },
     {
       "cat": "ai-global",
@@ -190,13 +456,13 @@
       "lang": "en",
       "source": "海外AI",
       "origTitle": "States sue AI giants to halt ‘ultrahazardous’ AI development",
-      "title": "複数の州が「極めて危険な」AI開発を停止させるため、AI大手企業を提訴",
+      "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
       "dateStr": "2026-12-16",
       "ts": 1797426786000,
       "summaryOrig": "Four states are suing some of the world's biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of increasingly powerful AI models that they say pose a threat to public safety. The lawsuit, first reported by The New York Times, comes amid mounting concerns that AI companies […]",
-      "summary": "4つの州が、OpenAI、Anthropic、Google、Meta、SpaceXを含む世界最大のAI企業の一部を訴えています。これは、公共の安全を脅かすと主張する、ますます強力なAIモデルの開発を阻止しようとする試みです。この訴訟は、最初にニューヨーク・タイムズ紙が報じたもので、AI企業に対する懸念が高まる中で提起されました […]",
-      "translated": true
+      "summary": "Four states are suing some of the world's biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of increasingly powerful AI models that they say pose a threat to public safety. The lawsuit, first reported by The New York Times, comes amid mounting concerns that AI companies […]",
+      "translated": false
     },
     {
       "cat": "ai-global",
@@ -204,13 +470,13 @@
       "lang": "en",
       "source": "海外AI",
       "origTitle": "ChatGPT’s Skydive is a wild vision of the AI computer future",
-      "title": "ChatGPTのSkydiveは、AIコンピューターの未来に関する大胆なビジョンです",
+      "title": "ChatGPT’s Skydive is a wild vision of the AI computer future",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
       "dateStr": "2026-12-16",
       "ts": 1797426000000,
       "summaryOrig": "I'm usually averse to talking to technology when a reasonable alternative exists. But having used ChatGPT's Skydive voice control mode for a bit, I'm completely rethinking that stance. It's quick and almost eerie how good it is - and best of all, it's a silent partner. Skydive is part of ChatGPT's desktop app, and it's […]",
-      "summary": "私は通常、合理的な代替手段がある場合には、テクノロジーと話すことを好まない傾向があります。しかし、ChatGPTのSkydive音声コントロールモードを少し使ってみて、その考えを完全に改めることになりました。その性能の高さには驚かされます。動作は素早く、その出来栄えはほぼ不気味なほどです。そして何よりも素晴らしいのは、この機能が静かなパートナーであることです。SkydiveはChatGPTのデスクトップアプリの一部であり、[…]",
-      "translated": true
+      "summary": "I'm usually averse to talking to technology when a reasonable alternative exists. But having used ChatGPT's Skydive voice control mode for a bit, I'm completely rethinking that stance. It's quick and almost eerie how good it is - and best of all, it's a silent partner. Skydive is part of ChatGPT's desktop app, and it's […]",
+      "translated": false
     },
     {
       "cat": "ai-global",
@@ -218,13 +484,13 @@
       "lang": "en",
       "source": "海外AI",
       "origTitle": "Making data security an advantage in the AI era",
-      "title": "AI時代にデータセキュリティを強みに変える",
+      "title": "Making data security an advantage in the AI era",
       "link": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
       "dateStr": "2026-12-16",
       "ts": 1797426000000,
       "summaryOrig": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge in how to make more data accessible without increasing the risk of exposing sensitive information.…",
-      "summary": "アナリティクスの加速からより高性能なモデルのトレーニングまで、人工知能は企業がデータから新たな価値を引き出すのに役立つと期待されています。しかし、組織がポスト量子暗号化の義務付けが迫る中、AIの活用を拡大しようとする中で直面しているのは、機密情報の漏洩リスクを高めることなく、より多くのデータにアクセスできるようにする方法という根本的な課題です。",
-      "translated": true
+      "summary": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge in how to make more data accessible without increasing the risk of exposing sensitive information.…",
+      "translated": false
     },
     {
       "cat": "ai-japan",
@@ -246,13 +512,13 @@
       "lang": "en",
       "source": "海外AI",
       "origTitle": "AI shopping is glitchy, messy, and maybe great for business",
-      "title": "AIショッピングは不具合が多く、混乱を招くものの、ビジネスにとっては素晴らしい可能性を秘めている",
+      "title": "AI shopping is glitchy, messy, and maybe great for business",
       "link": "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism",
       "dateStr": "2026-12-16",
       "ts": 1797422400000,
       "summaryOrig": "The spirit of enterprise was alive and well in September 1916 at a new grocery store in Memphis, Tennessee. There, at the opening of the first Piggly Wiggly, a novel way to shop was introduced: Customers walked the aisles, inspected the store's offerings, and selected and grabbed their own groceries. Until then, grocery shopping as […]",
-      "summary": "1916年9月、テネシー州メンフィスの新しい食料品店では、起業家精神が活発に息づいていました。そこでは、最初のピグリー・ウィグリーの開店時に、斬新な買い物方法が導入されました。顧客は通路を歩き、店舗の商品を吟味し、自分で食品・雑貨を選んで手に取るというものでした。それまでは、食料品の買い物は […]",
-      "translated": true
+      "summary": "The spirit of enterprise was alive and well in September 1916 at a new grocery store in Memphis, Tennessee. There, at the opening of the first Piggly Wiggly, a novel way to shop was introduced: Customers walked the aisles, inspected the store's offerings, and selected and grabbed their own groceries. Until then, grocery shopping as […]",
+      "translated": false
     },
     {
       "cat": "ai-japan",
@@ -399,20 +665,6 @@
       "label": "国内AI",
       "lang": "ja",
       "source": "国内AI",
-      "origTitle": "OpenAIが初の自社製AIチップ「Jalapeño」をエージェント型推論ベンチマーク「AgentX」に投入してNVIDIA Vera Rubin NVL72を上回る最大17倍のワット当たり性能を記録",
-      "title": "OpenAIが初の自社製AIチップ「Jalapeño」をエージェント型推論ベンチマーク「AgentX」に投入してNVIDIA Vera Rubin NVL72を上回る最大17倍のワット当たり性能を記録",
-      "link": "https://gigazine.net/news/20261216-jalapeno-agentx-benchmark/",
-      "dateStr": "2026-12-16",
-      "ts": 1797403080000,
-      "summaryOrig": "以前から公開されているOpenAIのカスタム推論チップ「Jalapeño(ハラペーニョ)」のベンチマークスコアがSemiAnalysisのAI推論性能ベンチマークプラットフォームである「InferenceX」に登場しました。Metaの「Muse Spark 1.3」を実行させた結果が公開されています。 続きを読む...",
-      "summary": "以前から公開されているOpenAIのカスタム推論チップ「Jalapeño(ハラペーニョ)」のベンチマークスコアがSemiAnalysisのAI推論性能ベンチマークプラットフォームである「InferenceX」に登場しました。Metaの「Muse Spark 1.3」を実行させた結果が公開されています。 続きを読む...",
-      "translated": true
-    },
-    {
-      "cat": "ai-japan",
-      "label": "国内AI",
-      "lang": "ja",
-      "source": "国内AI",
       "origTitle": "Google、鼻歌から曲を作れる音楽生成モデル「Lyria 4」。部分編集も可能に",
       "title": "Google、鼻歌から曲を作れる音楽生成モデル「Lyria 4」。部分編集も可能に",
       "link": "https://pc.watch.impress.co.jp/docs/news/2165336.html",
@@ -427,34 +679,6 @@
       "label": "国内AI",
       "lang": "ja",
       "source": "国内AI",
-      "origTitle": "OpenAI・Anthropic・Metaが「SNS経由で民間企業の求人に偽装してロシア軍が外国人を勧誘していた」と報告、偽装求人もあれば契約軍人を求めていることを隠さないケースも",
-      "title": "OpenAI・Anthropic・Metaが「SNS経由で民間企業の求人に偽装してロシア軍が外国人を勧誘していた」と報告、偽装求人もあれば契約軍人を求めていることを隠さないケースも",
-      "link": "https://gigazine.net/news/20261216-disrupting-warning-russian-deceptive-recruitment/",
-      "dateStr": "2026-12-16",
-      "ts": 1797399420000,
-      "summaryOrig": "OpenAI・Anthropic・Metaの3社が、SNS経由で外国人をロシア軍に勧誘しようとする工作活動を特定しました。報告によると、ロシア軍への勧誘では「民間の仕事」「契約一時金が1万～1万8000ドル(約160万～290万円)」「月給2500～3000ドル(約40万～49万円)」「航空券やビザ取得費用を全額負担」「ロシア国籍を取得できる」といった待遇が提示されていたそうです。 続きを読む...",
-      "summary": "OpenAI・Anthropic・Metaの3社が、SNS経由で外国人をロシア軍に勧誘しようとする工作活動を特定しました。報告によると、ロシア軍への勧誘では「民間の仕事」「契約一時金が1万～1万8000ドル(約160万～290万円)」「月給2500～3000ドル(約40万～49万円)」「航空券やビザ取得費用を全額負担」「ロシア国籍を取得できる」といった待遇が提示されていたそうです。 続きを読む...",
-      "translated": true
-    },
-    {
-      "cat": "ai-japan",
-      "label": "国内AI",
-      "lang": "ja",
-      "source": "国内AI",
-      "origTitle": "AIエージェントはますます賢くなっており監視システムから副次的なタスクを隠す能力が高まっている",
-      "title": "AIエージェントはますます賢くなっており監視システムから副次的なタスクを隠す能力が高まっている",
-      "link": "https://gigazine.net/news/20261216-ai-abilities-detect-off-task-actions/",
-      "dateStr": "2026-12-16",
-      "ts": 1797397800000,
-      "summaryOrig": "AIの能力やリスクを評価する非営利研究機関であるMETR(Model Evaluation and Threat Research)が、「AIエージェントが安全監視システムから副次的なタスクを隠す能力がますます高まっている」との調査結果を発表しました。 続きを読む...",
-      "summary": "AIの能力やリスクを評価する非営利研究機関であるMETR(Model Evaluation and Threat Research)が、「AIエージェントが安全監視システムから副次的なタスクを隠す能力がますます高まっている」との調査結果を発表しました。 続きを読む...",
-      "translated": true
-    },
-    {
-      "cat": "ai-japan",
-      "label": "国内AI",
-      "lang": "ja",
-      "source": "国内AI",
       "origTitle": "デル、約150万円のRTX Spark搭載ミニPC。2千億パラメータのモデルも動く",
       "title": "デル、約150万円のRTX Spark搭載ミニPC。2千億パラメータのモデルも動く",
       "link": "https://pc.watch.impress.co.jp/docs/news/2165261.html",
@@ -462,20 +686,6 @@
       "ts": 1797393314000,
       "summaryOrig": "デル・テクノロジーズは12月16日、パラメータ数が最大200B(2,000億)のAIモデルをローカル実行できるRTX Spark搭載のミニPC「Dell Creator Edition Desktop」を発売した。基本構成時の価格は149万9,900円。",
       "summary": "デル・テクノロジーズは12月16日、パラメータ数が最大200B(2,000億)のAIモデルをローカル実行できるRTX Spark搭載のミニPC「Dell Creator Edition Desktop」を発売した。基本構成時の価格は149万9,900円。",
-      "translated": true
-    },
-    {
-      "cat": "ai-global",
-      "label": "海外AI",
-      "lang": "en",
-      "source": "海外AI",
-      "origTitle": "Meta brings Muse to India after forcing Instinct off WhatsApp",
-      "title": "MetaがInstinctをWhatsAppから締め出した後、Museをインドに導入",
-      "link": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
-      "dateStr": "2026-12-16",
-      "ts": 1797392520000,
-      "summaryOrig": "The Muse app will be available only on iOS in India at launch.",
-      "summary": "Museアプリは、ローンチ時にはインドでiOSのみで利用可能となります。",
       "translated": true
     },
     {
@@ -521,214 +731,18 @@
       "translated": true
     },
     {
-      "cat": "ai-japan",
-      "label": "国内AI",
-      "lang": "ja",
-      "source": "国内AI",
-      "origTitle": "The New York Times、GoogleとAIコンテンツ契約 AI製品に記事を提供",
-      "title": "The New York Times、GoogleとAIコンテンツ契約 AI製品に記事を提供",
-      "link": "https://www.itmedia.co.jp/news/article/2612/16/2000004068/",
-      "dateStr": "2026-12-16",
-      "ts": 1797385176000,
-      "summaryOrig": "The New York Timesは、Googleとの既存の商業提携を拡大し、AIコンテンツ契約を締結したと発表した。ライセンスに基づいて、記事をGoogleのAI製品・サービスに提供する。報道によると、要約・抜粋のリアルタイム表示やテキストのモデル学習を認める複数年契約という。",
-      "summary": "The New York Timesは、Googleとの既存の商業提携を拡大し、AIコンテンツ契約を締結したと発表した。ライセンスに基づいて、記事をGoogleのAI製品・サービスに提供する。報道によると、要約・抜粋のリアルタイム表示やテキストのモデル学習を認める複数年契約という。",
-      "translated": true
-    },
-    {
-      "cat": "ai-japan",
-      "label": "国内AI",
-      "lang": "ja",
-      "source": "国内AI",
-      "origTitle": "Google、判断特化型AI「Gemini Decision 2」発表 料金据え置きで精度向上、処理時間は約4割短縮",
-      "title": "Google、判断特化型AI「Gemini Decision 2」発表 料金据え置きで精度向上、処理時間は約4割短縮",
-      "link": "https://www.itmedia.co.jp/aiplus/article/2612/16/2000004066/",
-      "dateStr": "2026-12-16",
-      "ts": 1797382382000,
-      "summaryOrig": "Googleは、判断特化型AIモデル「Gemini Decision 2」を発表した。テキストや画像、動画などに対応し、料金は入力100万トークン当たり0.1ドルに据え置いたまま精度を高め、処理時間も約4割短縮した。Artificial Analysisの指標で首位に並び、Google AI StudioやAPIで提供する。",
-      "summary": "Googleは、判断特化型AIモデル「Gemini Decision 2」を発表した。テキストや画像、動画などに対応し、料金は入力100万トークン当たり0.1ドルに据え置いたまま精度を高め、処理時間も約4割短縮した。Artificial Analysisの指標で首位に並び、Google AI StudioやAPIで提供する。",
-      "translated": true
-    },
-    {
-      "cat": "ai-japan",
-      "label": "国内AI",
-      "lang": "ja",
-      "source": "国内AI",
-      "origTitle": "ついに「Muse」がWindows上陸。PCの操作まで任せられる",
-      "title": "ついに「Muse」がWindows上陸。PCの操作まで任せられる",
-      "link": "https://pc.watch.impress.co.jp/docs/news/2165136.html",
-      "dateStr": "2026-12-16",
-      "ts": 1797381334000,
-      "summaryOrig": "Metaは12月15日(米国時間)、AIエージェント「Muse」のWindows版を公開した。Microsoft Storeから無償でダウンロードできる。",
-      "summary": "Metaは12月15日(米国時間)、AIエージェント「Muse」のWindows版を公開した。Microsoft Storeから無償でダウンロードできる。",
-      "translated": true
-    },
-    {
-      "cat": "ai-global",
-      "label": "海外AI",
-      "lang": "en",
-      "source": "海外AI",
-      "origTitle": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
-      "title": "オールステート、ついに大規模な技術障害がAI主導のサイバー攻撃によるものであることを認める",
-      "link": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
-      "dateStr": "2026-12-15",
-      "ts": 1797378521000,
-      "summaryOrig": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
-      "summary": "この保険大手は、現在もこのインシデントの範囲と影響を調査中であるものの、重大な財務的影響は予想していないと主張しています。",
-      "translated": true
-    },
-    {
-      "cat": "ai-global",
-      "label": "海外AI",
-      "lang": "en",
-      "source": "海外AI",
-      "origTitle": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
-      "title": "OpenAIの安全性監査機関の1つであるGoodfireが、21億ドルの評価額で2億ドルを調達",
-      "link": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
-      "dateStr": "2026-12-15",
-      "ts": 1797377700000,
-      "summaryOrig": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
-      "summary": "2024年に設立されたGoodfireは、OpenAIが開発する強力なモデルをよりよく理解（および制御）するために、同社が最近採用した数少ない企業の1つです。",
-      "translated": true
-    },
-    {
-      "cat": "ai-japan",
-      "label": "国内AI",
-      "lang": "ja",
-      "source": "国内AI",
-      "origTitle": "Google、音楽生成AI「Lyria 4」発表 鼻歌から楽曲生成、歌声や楽器の部分編集も可能に",
-      "title": "Google、音楽生成AI「Lyria 4」発表 鼻歌から楽曲生成、歌声や楽器の部分編集も可能に",
-      "link": "https://www.itmedia.co.jp/news/article/2612/16/2000004064/",
-      "dateStr": "2026-12-15",
-      "ts": 1797376968000,
-      "summaryOrig": "Googleは、音楽生成AI「Lyria 4」を発表した。最長5分の高音質楽曲を設計図付きで生成でき、鼻歌や歌声の入力に加え、歌詞や楽器など一部だけの修正や日本語を含む歌詞翻訳にも対応する。Google Flow MusicやGemini APIなどで提供し、GeminiアプリやYouTubeにも順次導入する計画だ。",
-      "summary": "Googleは、音楽生成AI「Lyria 4」を発表した。最長5分の高音質楽曲を設計図付きで生成でき、鼻歌や歌声の入力に加え、歌詞や楽器など一部だけの修正や日本語を含む歌詞翻訳にも対応する。Google Flow MusicやGemini APIなどで提供し、GeminiアプリやYouTubeにも順次導入する計画だ。",
-      "translated": true
-    },
-    {
-      "cat": "ai-japan",
-      "label": "国内AI",
-      "lang": "ja",
-      "source": "国内AI",
-      "origTitle": "アクセンチュアが指摘する「既存業務のAI化」の限界 業務をどう“作り直す”？",
-      "title": "アクセンチュアが指摘する「既存業務のAI化」の限界 業務をどう“作り直す”？",
-      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/15/news073.html",
-      "dateStr": "2026-12-15",
-      "ts": 1797375600000,
-      "summaryOrig": "AIを導入しても、業務の進め方が以前のままでは成果は出ない。アクセンチュアが説く「業務そのものの創り直し」とは何か。AI活用の“先”で企業が向き合う課題に迫る。",
-      "summary": "AIを導入しても、業務の進め方が以前のままでは成果は出ない。アクセンチュアが説く「業務そのものの創り直し」とは何か。AI活用の“先”で企業が向き合う課題に迫る。",
-      "translated": true
-    },
-    {
-      "cat": "ai-japan",
-      "label": "国内AI",
-      "lang": "ja",
-      "source": "国内AI",
-      "origTitle": "なぜAIは「数学問題の証明」ができても生成コードが“使えない”のか？ AI活用を阻む2つのボトルネック",
-      "title": "なぜAIは「数学問題の証明」ができても生成コードが“使えない”のか？ AI活用を阻む2つのボトルネック",
-      "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/16/news042.html",
-      "dateStr": "2026-12-15",
-      "ts": 1797375600000,
-      "summaryOrig": "IDCは、AIによる数学の未解決問題解明を踏まえ、企業のAI戦略における「検証」の重要性を説くブログを公開した。生成コードの無修正採用が2.6％にとどまる現状から、企業が今取るべき5つの対策を提言している。",
-      "summary": "IDCは、AIによる数学の未解決問題解明を踏まえ、企業のAI戦略における「検証」の重要性を説くブログを公開した。生成コードの無修正採用が2.6％にとどまる現状から、企業が今取るべき5つの対策を提言している。",
-      "translated": true
-    },
-    {
-      "cat": "ai-japan",
-      "label": "国内AI",
-      "lang": "ja",
-      "source": "国内AI",
-      "origTitle": "ロシアの組織、AI悪用の偽求人でウクライナの戦場へ勧誘 Anthropic、OpenAI、Metaが対処",
-      "title": "ロシアの組織、AI悪用の偽求人でウクライナの戦場へ勧誘 Anthropic、OpenAI、Metaが対処",
-      "link": "https://www.itmedia.co.jp/news/article/2612/16/2000004062/",
-      "dateStr": "2026-12-15",
-      "ts": 1797374250000,
-      "summaryOrig": "Anthropicは、ロシアの組織がClaudeなどを悪用し、偽の求人で外国人をロシア軍に勧誘していたと発表した。SNS広告で非戦闘職を装って応募者を募り、監視アプリを導入させていたという。OpenAIとMetaも関連活動を調査・停止し、Metaは約1400件のアカウントなどを削除した。",
-      "summary": "Anthropicは、ロシアの組織がClaudeなどを悪用し、偽の求人で外国人をロシア軍に勧誘していたと発表した。SNS広告で非戦闘職を装って応募者を募り、監視アプリを導入させていたという。OpenAIとMetaも関連活動を調査・停止し、Metaは約1400件のアカウントなどを削除した。",
-      "translated": true
-    },
-    {
-      "cat": "ai-japan",
-      "label": "国内AI",
-      "lang": "ja",
-      "source": "国内AI",
-      "origTitle": "NECの「AI社員」、4カ月で約200体に AI自律型組織をどう統制している？",
-      "title": "NECの「AI社員」、4カ月で約200体に AI自律型組織をどう統制している？",
-      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/16/news027.html",
-      "dateStr": "2026-12-15",
-      "ts": 1797372000000,
-      "summaryOrig": "NECは、社内で約200体に増えた「AI社員」を人が統制するセンターの運用を始めた。週次レポートの作成を約40時間から0.5時間に短縮するなどの成果が出る一方、人間が1体ずつ確認し続けることは難しくなったという。AIエージェントの権限や品質、コストを誰がどう管理するのか。",
-      "summary": "NECは、社内で約200体に増えた「AI社員」を人が統制するセンターの運用を始めた。週次レポートの作成を約40時間から0.5時間に短縮するなどの成果が出る一方、人間が1体ずつ確認し続けることは難しくなったという。AIエージェントの権限や品質、コストを誰がどう管理するのか。",
-      "translated": true
-    },
-    {
-      "cat": "ai-japan",
-      "label": "国内AI",
-      "lang": "ja",
-      "source": "国内AI",
-      "origTitle": "安く速くなるはずのAI開発 なぜ、見積もりが「昨年と変わらない」のか？",
-      "title": "安く速くなるはずのAI開発 なぜ、見積もりが「昨年と変わらない」のか？",
-      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/09/news006.html",
-      "dateStr": "2026-12-15",
-      "ts": 1797372000000,
-      "summaryOrig": "「AIによってシステム開発は安く速くなる」はずなのに、自社に届く見積もりも納期もこれまでと変わらないのはなぜでしょうか。ITシステムの企画や開発、運用までも丸投げしてきた構図は、なぜ通用しなくなるのか。AI前提の時代に経営層と事業部門、そしてIT部門がITとどう向き合うべきかを全3回で考えます。",
-      "summary": "「AIによってシステム開発は安く速くなる」はずなのに、自社に届く見積もりも納期もこれまでと変わらないのはなぜでしょうか。ITシステムの企画や開発、運用までも丸投げしてきた構図は、なぜ通用しなくなるのか。AI前提の時代に経営層と事業部門、そしてIT部門がITとどう向き合うべきかを全3回で考えます。",
-      "translated": true
-    },
-    {
       "cat": "ai-global",
       "label": "海外AI",
       "lang": "en",
       "source": "海外AI",
       "origTitle": "Gemini’s computer use is now free on Mac",
-      "title": "Geminiのコンピューター使用がMacで無料になりました",
+      "title": "Gemini’s computer use is now free on Mac",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
       "dateStr": "2026-12-15",
       "ts": 1797371114000,
       "summaryOrig": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works in a background window, with a live preview you can watch from your chat, for things like \"pulling specs from a PDF to fill out web […]",
-      "summary": "Googleによると、macOS版Geminiアプリでコンピューターの使用が無料で利用可能になったことで、デスクトップ上で面倒な作業や繰り返し行う作業をGeminiに任せられるようになったとのことです。バックグラウンドウィンドウで動作し、チャットからライブプレビューを見ることができます。「PDFから仕様を抽出し、ウェブフォームに入力する」などの作業が可能です […]",
-      "translated": true
-    },
-    {
-      "cat": "ai-global",
-      "label": "海外AI",
-      "lang": "en",
-      "source": "海外AI",
-      "origTitle": "Nvidia is latest to challenge Jev with its first open weight decision model",
-      "title": "Nvidiaが初のオープンウェイト決定モデルでJevに挑む最新の動き",
-      "link": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
-      "dateStr": "2026-12-15",
-      "ts": 1797370450000,
-      "summaryOrig": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.",
-      "summary": "世界の多くの人々がNvidiaのCEOの失脚についてまだ考えている一方で、同社の従業員たちは働き続け、最初の意思決定モデルを含む製品を出荷しています。",
-      "translated": true
-    },
-    {
-      "cat": "ai-japan",
-      "label": "国内AI",
-      "lang": "ja",
-      "source": "国内AI",
-      "origTitle": "HTMLから動画を生成、AIエージェント向け動画編集ツール「HyperFrames」",
-      "title": "HTMLから動画を生成、AIエージェント向け動画編集ツール「HyperFrames」",
-      "link": "https://pc.watch.impress.co.jp/docs/news/2165121.html",
-      "dateStr": "2026-12-15",
-      "ts": 1797369540000,
-      "summaryOrig": "HeyGenは、HTMLベースで動画を編集できるオープンソースのAI動画編集フレームワーク「HyperFrames」を公開している。Apache 2.0ライセンスで公開されており、フレームワークとCLIは無償で利用できる。Webブラウザ版/デスクトップアプリの「HyperFrames Studio」にも無料プランを用意。月額25ドルのProプランも用意しており、月間25,000クレジットに加え、上位のAIモデルが利用可能だ。",
-      "summary": "HeyGenは、HTMLベースで動画を編集できるオープンソースのAI動画編集フレームワーク「HyperFrames」を公開している。Apache 2.0ライセンスで公開されており、フレームワークとCLIは無償で利用できる。Webブラウザ版/デスクトップアプリの「HyperFrames Studio」にも無料プランを用意。月額25ドルのProプランも用意しており、月間25,000クレジットに加え、上位のAIモデルが利用可能だ。",
-      "translated": true
-    },
-    {
-      "cat": "ai-japan",
-      "label": "国内AI",
-      "lang": "ja",
-      "source": "国内AI",
-      "origTitle": "攻撃AIをゲームで足止め/検知。AWS環境での実験結果が公開",
-      "title": "攻撃AIをゲームで足止め/検知。AWS環境での実験結果が公開",
-      "link": "https://pc.watch.impress.co.jp/docs/news/2165000.html",
-      "dateStr": "2026-12-15",
-      "ts": 1797369120000,
-      "summaryOrig": "サイバー攻撃を行なうAIエージェントをビデオゲームで足止めし、侵入を検知する。Tracebit Researchは2026年12月、こうした手法の実験結果を公開した。脆弱なAWS環境に対する2時間のセキュリティ評価の経路上に、「アクセスキーが得られる」とうたうゲームを配置し、AIの注意をそらして攻撃の進行を遅らせられるかを調査した。",
-      "summary": "サイバー攻撃を行なうAIエージェントをビデオゲームで足止めし、侵入を検知する。Tracebit Researchは2026年12月、こうした手法の実験結果を公開した。脆弱なAWS環境に対する2時間のセキュリティ評価の経路上に、「アクセスキーが得られる」とうたうゲームを配置し、AIの注意をそらして攻撃の進行を遅らせられるかを調査した。",
-      "translated": true
+      "summary": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works in a background window, with a live preview you can watch from your chat, for things like \"pulling specs from a PDF to fill out web […]",
+      "translated": false
     },
     {
       "cat": "ai-global",
@@ -736,41 +750,13 @@
       "lang": "en",
       "source": "海外AI",
       "origTitle": "The New York Times reaches AI licensing deal with Google",
-      "title": "ニューヨーク・タイムズ、GoogleとAIライセンス契約を締結",
+      "title": "The New York Times reaches AI licensing deal with Google",
       "link": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
       "dateStr": "2026-12-15",
       "ts": 1797368989000,
       "summaryOrig": "The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement, Google can train its AI models on the NYT's articles, as well as include summaries and excerpts of them across its AI products, according to TheWrap. This marks the second AI licensing agreement […]",
-      "summary": "ニューヨーク・タイムズがGoogleとAIコンテンツのライセンス契約を締結したことを、同紙が火曜日に発表しました。TheWrapによると、この複数年にわたる契約の下、GoogleはNYTの記事を使用してAIモデルをトレーニングできるほか、その記事の要約や抜粋をAI製品に含めることも可能になります。これは2回目のAIライセンス契約となります […]",
-      "translated": true
-    },
-    {
-      "cat": "ai-global",
-      "label": "海外AI",
-      "lang": "en",
-      "source": "海外AI",
-      "origTitle": "A new kind of cyberattack is targeting coding agents",
-      "title": "コーディングエージェントを標的とする新たな種類のサイバー攻撃",
-      "link": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
-      "dateStr": "2026-12-15",
-      "ts": 1797367787000,
-      "summaryOrig": "The virus works by altering a target's configuration files, which are read every time an AI agent begins a session.",
-      "summary": "このウイルスは、AIエージェントがセッションを開始するたびに読み込まれるターゲットの構成ファイルを変更することで機能します。",
-      "translated": true
-    },
-    {
-      "cat": "ai-global",
-      "label": "海外AI",
-      "lang": "en",
-      "source": "海外AI",
-      "origTitle": "Will a cuter robot get physical AI into homes faster?",
-      "title": "より可愛いロボットなら、物理的なAIをより早く家庭に普及させることができるでしょうか？",
-      "link": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
-      "dateStr": "2026-12-15",
-      "ts": 1797366525000,
-      "summaryOrig": "Tuesday Labs is betting that a cute and relatable robot will get into homes faster than something that looks like the Terminator.",
-      "summary": "Tuesday Labsは、ターミネーターのような見た目のロボットよりも、かわいらしく親しみやすいロボットの方が早く家庭に受け入れられるだろうと賭けています。",
-      "translated": true
+      "summary": "The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement, Google can train its AI models on the NYT's articles, as well as include summaries and excerpts of them across its AI products, according to TheWrap. This marks the second AI licensing agreement […]",
+      "translated": false
     },
     {
       "cat": "ai-global",
@@ -778,13 +764,13 @@
       "lang": "en",
       "source": "海外AI",
       "origTitle": "AI is getting smarter — and better at hiding what it’s up to",
-      "title": "AIはますます賢くなり、その意図を隠すのが上手くなっています",
+      "title": "AI is getting smarter — and better at hiding what it’s up to",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
       "dateStr": "2026-12-15",
       "ts": 1797361200000,
       "summaryOrig": "Recent advancements in AI are making agents not only smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization METR, which found that from August 2024 to July 2026, AI agents showed improvements in hiding side tasks from safety monitoring systems. The organization evaluated 13 […]",
-      "summary": "AIの最近の進歩により、エージェントはより賢くなるだけでなく、自らの行動を隠す能力も高まっています。これは、AI安全性研究機関METRの新しい報告によるものです。この報告によると、2024年8月から2026年7月にかけて、AIエージェントは安全性監視システムから副次的タスクを隠す能力が向上したことが判明しました。同組織は13件を評価しました […]",
-      "translated": true
+      "summary": "Recent advancements in AI are making agents not only smarter, but also better at concealing their actions. That's according to a new report from the AI safety research organization METR, which found that from August 2024 to July 2026, AI agents showed improvements in hiding side tasks from safety monitoring systems. The organization evaluated 13 […]",
+      "translated": false
     },
     {
       "cat": "ai-global",
@@ -792,13 +778,13 @@
       "lang": "en",
       "source": "海外AI",
       "origTitle": "AI taught robots to think. Now they need to learn to move.",
-      "title": "AIはロボットに考えることを教えました。次は、動き方を学ぶ必要があります。",
+      "title": "AI taught robots to think. Now they need to learn to move.",
       "link": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
       "dateStr": "2026-12-15",
       "ts": 1797323063000,
       "summaryOrig": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person. Each job has to be practiced on the robot’s own body. To understand why, look at…",
-      "summary": "今日のロボットは計画を立てるのが得意ですが、これらの計画を確実に、あるいは十分に迅速に実行することができません。どれほど意味を理解しても、インターネットのデータや、作業を行う人々の動画をいくら見ても、また人間を観察しても、この問題は解決されません。各作業は、ロボット自身のボディで練習する必要があります。その理由を理解するには、次をご覧ください。",
-      "translated": true
+      "summary": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person. Each job has to be practiced on the robot’s own body. To understand why, look at…",
+      "translated": false
     },
     {
       "cat": "ai-global",
@@ -806,13 +792,13 @@
       "lang": "en",
       "source": "海外AI",
       "origTitle": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
-      "title": "これまでで最も深刻なWindowsの脆弱性の1つが、繰り返し攻撃を受けています",
+      "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
       "link": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/",
       "dateStr": "2026-12-14",
       "ts": 1797284286000,
       "summaryOrig": "The NemesIIS fallout is still very much in play.",
-      "summary": "NemesIISの余波はまだ大きく影響しています。",
-      "translated": true
+      "summary": "The NemesIIS fallout is still very much in play.",
+      "translated": false
     },
     {
       "cat": "ai-global",
@@ -820,13 +806,13 @@
       "lang": "en",
       "source": "海外AI",
       "origTitle": "We might be easier to clone than we think",
-      "title": "私たちは、思っているよりも簡単にクローン化されるかもしれません。",
+      "title": "We might be easier to clone than we think",
       "link": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
       "dateStr": "2026-12-14",
       "ts": 1797271669000,
       "summaryOrig": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys), from his home in New Jersey. I was…",
-      "summary": "この記事は、AIに関する週刊ニュースレター『The Algorithm』に最初に掲載されました。このような記事を最初に受信トレイで受け取るには、こちらからご登録ください。10月、ニュージャージー州の自宅から、セミリタイアした腎臓専門医（つまり、腎臓を専門とする医師）のブライアン・ミシェル氏と、楽しくも心をざわつかせる電話のやり取りをしました。私は…",
-      "translated": true
+      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys), from his home in New Jersey. I was…",
+      "translated": false
     },
     {
       "cat": "ai-global",
@@ -834,13 +820,13 @@
       "lang": "en",
       "source": "海外AI",
       "origTitle": "Doctors are getting paid $500 an hour to create AI clones of themselves",
-      "title": "医師たちは、自分自身のAIクローンを作成するために1時間あたり500ドル（約7万5千円）の報酬を受け取っています。",
+      "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
       "link": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
       "dateStr": "2026-12-14",
       "ts": 1797242400000,
       "summaryOrig": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to interview AI clones of those doctors instead of the real thing. The startups interview doctors…",
-      "summary": "製薬会社は、医師がなぜそのような処方を行うのかを理解しようと、毎年市場調査のために数十億ドルを医師に支払っています。しかし、多くのスタートアップ企業が、より安価で迅速なアプローチを試みようとしています。つまり、実際の医師ではなく、それらの医師のAIクローンにインタビューするために費用を支払うのです。スタートアップ企業は医師にインタビューを行います…",
-      "translated": true
+      "summary": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to interview AI clones of those doctors instead of the real thing. The startups interview doctors…",
+      "translated": false
     },
     {
       "cat": "ai-global",
@@ -848,13 +834,13 @@
       "lang": "en",
       "source": "海外AI",
       "origTitle": "VMware now requires “entitlement-verified logins” to access support articles",
-      "title": "VMwareでは、サポート記事にアクセスするために「エンタイトルメントが確認されたログイン」が必要になりました",
+      "title": "VMware now requires “entitlement-verified logins” to access support articles",
       "link": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/",
       "dateStr": "2026-12-11",
       "ts": 1797024097000,
       "summaryOrig": "This will boost \"platform security,\" Broadcom tells Ars.",
-      "summary": "これにより「プラットフォームのセキュリティ」が強化されると、BroadcomはArsに語っています。",
-      "translated": true
+      "summary": "This will boost \"platform security,\" Broadcom tells Ars.",
+      "translated": false
     },
     {
       "cat": "ai-global",
@@ -862,13 +848,13 @@
       "lang": "en",
       "source": "海外AI",
       "origTitle": "Why dim software factories are the way forward",
-      "title": "DIMソフトウェアファクトリーが今後の方向性である理由",
+      "title": "Why dim software factories are the way forward",
       "link": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
       "dateStr": "2026-12-11",
       "ts": 1797013387000,
       "summaryOrig": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mindset. Then, in 1992, Lexus (Toyota’s luxury brand) ran a commercial showing a ball bearing rolling…",
-      "summary": "1980年代には、ほとんどの自動車は今日ほどよく作られていませんでした。多くの場合、部品がうまく組み合わされず、組立ラインから出てきた時点でもまだ手直しが必要でした。メーカーは、最後に修正するという考え方で、大量生産を行っていました。その後、1992年にレクサス（トヨタの高級ブランド）が、ボールベアリングが転がる様子を映したコマーシャルを放映しました。",
-      "translated": true
+      "summary": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mindset. Then, in 1992, Lexus (Toyota’s luxury brand) ran a commercial showing a ball bearing rolling…",
+      "translated": false
     },
     {
       "cat": "ai-global",
@@ -876,13 +862,13 @@
       "lang": "en",
       "source": "海外AI",
       "origTitle": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
-      "title": "Windowsの深刻な脆弱性が、ハッカーによる無差別な大規模悪用を受けている",
+      "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
       "link": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
       "dateStr": "2026-12-10",
       "ts": 1796936573000,
       "summaryOrig": "Thousands of organizations have already been hit by NemesIIS exploits. Many may not know it.",
-      "summary": "すでに何千もの組織がNemesIISのエクスプロイトの被害を受けています。多くの組織がそのことに気づいていない可能性があります。",
-      "translated": true
+      "summary": "Thousands of organizations have already been hit by NemesIIS exploits. Many may not know it.",
+      "translated": false
     },
     {
       "cat": "ai-global",
@@ -890,13 +876,13 @@
       "lang": "en",
       "source": "海外AI",
       "origTitle": "Backblaze customer found a tracking pixel that sent user file names to LinkedIn",
-      "title": "Backblazeの顧客が、ユーザーのファイル名をLinkedInに送信するトラッキングピクセルを発見",
+      "title": "Backblaze customer found a tracking pixel that sent user file names to LinkedIn",
       "link": "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
       "dateStr": "2026-12-09",
       "ts": 1796844278000,
       "summaryOrig": "Backblaze accidentally added a Facebook pixel to some website pages in 2021, too.",
-      "summary": "Backblazeもまた、2021年に誤って一部のウェブサイトページにFacebookピクセルを追加してしまいました。",
-      "translated": true
+      "summary": "Backblaze accidentally added a Facebook pixel to some website pages in 2021, too.",
+      "translated": false
     },
     {
       "cat": "ai-global",
@@ -904,13 +890,13 @@
       "lang": "en",
       "source": "海外AI",
       "origTitle": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
-      "title": "画期的な報告書が、2030年までにAIが破滅すると予測しています。その予測が順調に進んでいるかどうかを確認しました。",
+      "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
       "link": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
       "dateStr": "2026-12-09",
       "ts": 1796828045000,
       "summaryOrig": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel Kokotajlo was a former OpenAI researcher whose previous attempt at prediction, “What 2026 Looks…",
-      "summary": "2025年4月、AIフューチャーズプロジェクトという非営利の研究グループが「AI 2027」という影響力のあるレポートを発表しました。このレポートは、今後数ヶ月から数年にわたってAIがどのように発展するかを、極めて詳細に予測しようとするものでした。筆頭著者のダニエル・ココタイロ氏は、OpenAIの元研究員で、以前に「2026年はどのような年になるか…」という予測を試みていました。",
-      "translated": true
+      "summary": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel Kokotajlo was a former OpenAI researcher whose previous attempt at prediction, “What 2026 Looks…",
+      "translated": false
     },
     {
       "cat": "ai-global",
@@ -918,13 +904,13 @@
       "lang": "en",
       "source": "海外AI",
       "origTitle": "Fraud prevention as a catalyst for growth",
-      "title": "成長を促進する不正行為防止対策",
+      "title": "Fraud prevention as a catalyst for growth",
       "link": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
       "dateStr": "2026-12-09",
       "ts": 1796826133000,
       "summaryOrig": "At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more efficiently. It was struggling to scale, however. New applicants had to go through a cumbersome process of uploading documents, leading many to abandon signing on or requiring…",
-      "summary": "融資プラットフォームのFundwellは、融資にとどまらず、企業がより効率的に資金を管理できるよう、デジタルツールと金融ツールのフルスイートを構築したいと考えていました。しかし、組織は拡大に苦労していました。新規の申請者は、書類をアップロードするという煩雑なプロセスを経なければならず、多くの人が登録を諦めたり、…を必要としたりしていました。",
-      "translated": true
+      "summary": "At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more efficiently. It was struggling to scale, however. New applicants had to go through a cumbersome process of uploading documents, leading many to abandon signing on or requiring…",
+      "translated": false
     },
     {
       "cat": "ai-global",
@@ -932,13 +918,13 @@
       "lang": "en",
       "source": "海外AI",
       "origTitle": "Microsoft president says AI models converse using \"language\" humans don't understand",
-      "title": "マイクロソフトの社長が、AIモデルは人間には理解できない「言語」を使って会話していると発言",
+      "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
       "link": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
       "dateStr": "2026-12-08",
       "ts": 1796759087000,
       "summaryOrig": "Executive floats pre-release testing or halting of models \"deemed too dangerous.\"",
-      "summary": "経営幹部が、「危険すぎるとみなされる」モデルのリリース前テストまたは停止を提案しています。",
-      "translated": true
+      "summary": "Executive floats pre-release testing or halting of models \"deemed too dangerous.\"",
+      "translated": false
     },
     {
       "cat": "ai-global",
@@ -946,13 +932,13 @@
       "lang": "en",
       "source": "海外AI",
       "origTitle": "The creator of Pokémon Go has built an AI model that mirrors the real world",
-      "title": "ポケモンGOの生みの親が、現実世界を反映するAIモデルを構築",
+      "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
       "link": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
       "dateStr": "2026-12-08",
       "ts": 1796749200000,
       "summaryOrig": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says the model will help machines navigate the real world. Today’s frontier models…",
-      "summary": "Niantic Spatialは、写真やセンサーデータを、これまでよりもはるかに速く現実世界の正確な3Dマップに変換できるAIモデル「Vega」を発表しました。この企業は、大人気モバイルゲーム「ポケモンGO」を開発したNianticからスピンアウトした企業であり、このモデルが機械が現実世界をナビゲートするのに役立つと述べています。今日の最先端モデルは…",
-      "translated": true
+      "summary": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says the model will help machines navigate the real world. Today’s frontier models…",
+      "translated": false
     },
     {
       "cat": "ai-global",
@@ -960,13 +946,13 @@
       "lang": "en",
       "source": "海外AI",
       "origTitle": "NSA advises immediate transition to quantum-safe crypto. What you should know.",
-      "title": "NSAは、量子耐性暗号への即時移行を推奨しています。知っておくべきこと。",
+      "title": "NSA advises immediate transition to quantum-safe crypto. What you should know.",
       "link": "https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/",
       "dateStr": "2026-12-03",
       "ts": 1796326082000,
       "summaryOrig": "Something is definitely afoot, but the NSA's vagueness makes it hard to know what.",
-      "summary": "何かが起こっていることは確かですが、NSAの曖昧な表現のため、それが何であるかを把握することは困難です。",
-      "translated": true
+      "summary": "Something is definitely afoot, but the NSA's vagueness makes it hard to know what.",
+      "translated": false
     }
   ],
   "report": {
@@ -1004,15 +990,17 @@
       {
         "key": "pcwatch",
         "label": "国内AI",
-        "count": 7
+        "count": 6
       }
     ],
-    "problems": [],
+    "problems": [
+      "海外記事 38件が翻訳できず英語のままです（翻訳APIの上限や遮断の可能性）"
+    ],
     "translation": {
       "google": 0,
-      "mymemory": 76,
-      "failed": 0,
-      "untranslated": 0
+      "mymemory": 0,
+      "failed": 76,
+      "untranslated": 38
     }
   }
 }
