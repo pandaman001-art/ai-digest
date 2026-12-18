@@ -202,7 +202,7 @@ async function fetchSource(src) {
 
 // ── 翻訳 ──────────────────────────────────
 // 翻訳の成否を集計してログに出すためのカウンタ
-const translateStats = { google: 0, mymemory: 0, failed: 0 };
+const translateStats = { google: 0, mymemory: 0, failed: 0, cached: 0 };
 
 // 1) Google翻訳簡易API（GitHubサーバーIPだと弾かれやすい）
 // 2) 失敗時 MyMemory（サーバーIPからでも通りやすい無料API）
@@ -217,9 +217,16 @@ async function viaGoogle(text) {
   return out;
 }
 
+// 匿名利用はIP単位で1日5,000文字まで。GitHub ActionsのIPは他の利用者と共有のため、
+// 自分が使っていなくても枯れて HTTP 429 になる。メールを de で渡すとメール単位の
+// 1日50,000文字に切り替わり、共有IPの影響を受けなくなる。
+// メールはリポジトリに書かず、GitHub Secrets（MYMEMORY_EMAIL）から環境変数で受け取る。
+const MYMEMORY_EMAIL = (process.env.MYMEMORY_EMAIL || '').trim();
+
 async function viaMyMemory(text) {
-  const url = 'https://api.mymemory.translated.net/get?' +
-    new URLSearchParams({ q: text.slice(0, 480), langpair: 'en|ja' });
+  const params = { q: text.slice(0, 480), langpair: 'en|ja' };
+  if (MYMEMORY_EMAIL) params.de = MYMEMORY_EMAIL;
+  const url = 'https://api.mymemory.translated.net/get?' + new URLSearchParams(params);
   const res = await fetchWithTimeout(url, {}, TRANSLATE_TIMEOUT_MS);
   if (!res.ok) { await discard(res); throw new Error('mymemory HTTP ' + res.status); }
   const data = await res.json();
@@ -306,14 +313,36 @@ async function gtranslate(text) {
   if (recent.length > 0) articles = recent;
   articles.sort((a, b) => b.ts - a.ts);
 
+  // 前回の翻訳結果を再利用する。RSSには同じ記事が何日も載り続けるため、
+  // キャッシュが無いと毎回同じ文を翻訳し直してAPIの上限（HTTP 429）を使い切る。
+  const cache = new Map();
+  try {
+    const prev = JSON.parse(fs.readFileSync('data.json', 'utf8'));
+    for (const a of (prev.articles || [])) {
+      if (a.lang === 'ja' || !a.translated) continue;
+      if (a.origTitle && a.title && a.title !== a.origTitle) cache.set(a.origTitle, a.title);
+      if (a.summaryOrig && a.summary && a.summary !== a.summaryOrig) cache.set(a.summaryOrig, a.summary);
+    }
+  } catch (_) {}
+  console.log('翻訳キャッシュ: ' + cache.size + '件');
+
+  // キャッシュがあれば使い、無いものだけAPIを呼ぶ
+  async function translateCached(text) {
+    if (!text) return null;
+    if (cache.has(text)) { translateStats.cached++; return cache.get(text); }
+    const out = await gtranslate(text);
+    if (out) cache.set(text, out);
+    return out;
+  }
+
   // タイトルと要約を翻訳（英語ソースのみ。RSSのdescriptionが実要約）
   const targets = articles.filter(a => !a.translated);
   let done = 0;
   for (const a of targets) {
-    const t = await gtranslate(a.origTitle);
+    const t = await translateCached(a.origTitle);
     if (t && t !== a.origTitle) { a.title = t; a.translated = true; }
     if (a.summaryOrig) {
-      const st = await gtranslate(a.summaryOrig);
+      const st = await translateCached(a.summaryOrig);
       a.summary = (st && st.trim()) ? st : a.summaryOrig;
     }
     console.log('翻訳 ' + (++done) + '/' + targets.length);
@@ -321,6 +350,7 @@ async function gtranslate(text) {
   }
 
   console.log('--- 翻訳結果 ---');
+  console.log('キャッシュ再利用: ' + translateStats.cached);
   console.log('Google成功: ' + translateStats.google);
   console.log('MyMemory成功: ' + translateStats.mymemory);
   console.log('全滅(失敗): ' + translateStats.failed);
@@ -329,6 +359,7 @@ async function gtranslate(text) {
 
   // 翻訳の問題を記録
   report.translation = {
+    cached: translateStats.cached,
     google: translateStats.google,
     mymemory: translateStats.mymemory,
     failed: translateStats.failed,

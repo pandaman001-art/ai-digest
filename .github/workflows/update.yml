@@ -31,6 +31,9 @@ jobs:
           node-version: '20'
 
       - name: Fetch & translate news
+        env:
+          # 未設定なら匿名利用のまま動く（翻訳上限は下がる）
+          MYMEMORY_EMAIL: ${{ secrets.MYMEMORY_EMAIL }}
         run: node fetch.js
         timeout-minutes: 15
 
