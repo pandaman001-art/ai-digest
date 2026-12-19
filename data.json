@@ -1,7 +1,21 @@
 {
-  "updatedAt": "2026-12-19T00:52:33.015Z",
-  "count": 70,
+  "updatedAt": "2026-12-19T09:27:30.850Z",
+  "count": 66,
   "articles": [
+    {
+      "cat": "ai-japan",
+      "label": "国内AI",
+      "lang": "ja",
+      "source": "国内AI",
+      "origTitle": "AI時代に必要なのは“スクショ力”だった 横スクロールもできる「FMV Mouse X」で見直すマウスの役割",
+      "title": "AI時代に必要なのは“スクショ力”だった 横スクロールもできる「FMV Mouse X」で見直すマウスの役割",
+      "link": "https://www.itmedia.co.jp/news/article/2612/19/2000004164/",
+      "dateStr": "2026-12-19",
+      "ts": 1797652800000,
+      "summaryOrig": "エラー画面を前に、質問を文章で組み立てる前に、まず画面をそのままAIに見せたい。そんな場面が増えていないでしょうか。約70gのコンパクトなマウス「FMV Mouse X」は、横スクロール用のサイドホイールを備え、操作の割り当ても自在です。しばらく使ってみて、AIとの仕事でいちばん効いたのは、多機能な親指側ではなく、人差し指の下にあるボタンでした。",
+      "summary": "エラー画面を前に、質問を文章で組み立てる前に、まず画面をそのままAIに見せたい。そんな場面が増えていないでしょうか。約70gのコンパクトなマウス「FMV Mouse X」は、横スクロール用のサイドホイールを備え、操作の割り当ても自在です。しばらく使ってみて、AIとの仕事でいちばん効いたのは、多機能な親指側ではなく、人差し指の下にあるボタンでした。",
+      "translated": true
+    },
     {
       "cat": "ai-global",
       "label": "海外AI",
@@ -395,20 +409,6 @@
       "translated": true
     },
     {
-      "cat": "ai-japan",
-      "label": "国内AI",
-      "lang": "ja",
-      "source": "国内AI",
-      "origTitle": "あらゆるアプリの文字入力を音声入力に対応させるClaudeの「クイックライト」が登場、Claudeを使って通訳できる機能も",
-      "title": "あらゆるアプリの文字入力を音声入力に対応させるClaudeの「クイックライト」が登場、Claudeを使って通訳できる機能も",
-      "link": "https://gigazine.net/news/20261218-claude-quick-write/",
-      "dateStr": "2026-12-18",
-      "ts": 1797561900000,
-      "summaryOrig": "Claudeのデスクトップアプリ向けに、Claude以外のアプリでもClaudeを使った音声入力を可能とする機能「クイックライト」が追加されました。スマートフォン向けにライブ音声翻訳機能も追加されています。 続きを読む...",
-      "summary": "Claudeのデスクトップアプリ向けに、Claude以外のアプリでもClaudeを使った音声入力を可能とする機能「クイックライト」が追加されました。スマートフォン向けにライブ音声翻訳機能も追加されています。 続きを読む...",
-      "translated": true
-    },
-    {
       "cat": "ai-global",
       "label": "海外AI",
       "lang": "en",
@@ -511,20 +511,6 @@
       "label": "国内AI",
       "lang": "ja",
       "source": "国内AI",
-      "origTitle": "SSDは1年後に半額になる？筆者は「そこまでは落ちない」に賭ける。メモリは高止まり",
-      "title": "SSDは1年後に半額になる？筆者は「そこまでは落ちない」に賭ける。メモリは高止まり",
-      "link": "https://pc.watch.impress.co.jp/docs/topic/feature/2165856.html",
-      "dateStr": "2026-12-18",
-      "ts": 1797554139000,
-      "summaryOrig": "11月頭にこんな記事を書かせていただいたわけだが、早くも最新版を、という依頼を編集部からいただいた。というのも、まずAI需要を牽引してきたNVIDIAというか、そのNVIDIAを導いてきたジェンスン・フアン氏の騒ぎが発生した。しかもこのタイミングで同社による中国への迂回輸出なども報じられるようになり、果てには四半期報告書の提出遅延やら、過去の年次報告書に載せた監査法人PwCの内部統制監査報告書や経営陣による開示統制の評価を、NVIDIA自身が「もはや依拠すべきではない」と判断するなど、社内の混乱はまだ収まったとはいいがたい。",
-      "summary": "11月頭にこんな記事を書かせていただいたわけだが、早くも最新版を、という依頼を編集部からいただいた。というのも、まずAI需要を牽引してきたNVIDIAというか、そのNVIDIAを導いてきたジェンスン・フアン氏の騒ぎが発生した。しかもこのタイミングで同社による中国への迂回輸出なども報じられるようになり、果てには四半期報告書の提出遅延やら、過去の年次報告書に載せた監査法人PwCの内部統制監査報告書や経営陣による開示統制の評価を、NVIDIA自身が「もはや依拠すべきではない」と判断するなど、社内の混乱はまだ収まったとはいいがたい。",
-      "translated": true
-    },
-    {
-      "cat": "ai-japan",
-      "label": "国内AI",
-      "lang": "ja",
-      "source": "国内AI",
       "origTitle": "Markdownファイルが、AI時代の負債に？ Googleが提案する「ナレッジ標準化」の一手",
       "title": "Markdownファイルが、AI時代の負債に？ Googleが提案する「ナレッジ標準化」の一手",
       "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/18/news055.html",
@@ -563,34 +549,6 @@
       "translated": true
     },
     {
-      "cat": "ai-japan",
-      "label": "国内AI",
-      "lang": "ja",
-      "source": "国内AI",
-      "origTitle": "誰もがエージェントを使う時代へ 今年1年の「AIトレンド」を振り返る",
-      "title": "誰もがエージェントを使う時代へ 今年1年の「AIトレンド」を振り返る",
-      "link": "https://www.itmedia.co.jp/news/article/2612/18/2000004160/",
-      "dateStr": "2026-12-17",
-      "ts": 1797548400000,
-      "summaryOrig": "AIの話題が大手メディアに載るようになって4年。今年はAIが職場に入り込み、日本語入力を変え、動画編集を肩代わりし、ついにはメガネにまで乗ってきた。そして個人向けのAIエージェントは、利用者の人となりを「夢」の中で分析し始めている。30年来のATOKユーザーでもある筆者が、自ら試した道具を軸に2026年のAIを振り返る。",
-      "summary": "AIの話題が大手メディアに載るようになって4年。今年はAIが職場に入り込み、日本語入力を変え、動画編集を肩代わりし、ついにはメガネにまで乗ってきた。そして個人向けのAIエージェントは、利用者の人となりを「夢」の中で分析し始めている。30年来のATOKユーザーでもある筆者が、自ら試した道具を軸に2026年のAIを振り返る。",
-      "translated": true
-    },
-    {
-      "cat": "ai-japan",
-      "label": "国内AI",
-      "lang": "ja",
-      "source": "国内AI",
-      "origTitle": "エクセル兄さんのAI仕事術、パワポもExcel請求書もまずAIに任せる ～AI時代に求められるビジネスノート3カ条も解説[Sponsored]",
-      "title": "エクセル兄さんのAI仕事術、パワポもExcel請求書もまずAIに任せる ～AI時代に求められるビジネスノート3カ条も解説[Sponsored]",
-      "link": "https://pc.watch.impress.co.jp/docs/topic/special/2156696.html",
-      "dateStr": "2026-12-17",
-      "ts": 1797548400000,
-      "summaryOrig": "“エクセル兄さん”ことたてばやし淳氏は、Excel関数やマクロの達人として知られる。しかし今は、Excel作業はもちろん、パワポのスライドづくりも請求書発行も、まずAIに任せるのが当たり前だという。Excelの先生からAI実践者へと変わった同氏に、いまの仕事術と、AIを毎日使う人がPCに求める条件を聞き、その答えとなる「Dell Pro 14 Premium」を試してもらった。",
-      "summary": "“エクセル兄さん”ことたてばやし淳氏は、Excel関数やマクロの達人として知られる。しかし今は、Excel作業はもちろん、パワポのスライドづくりも請求書発行も、まずAIに任せるのが当たり前だという。Excelの先生からAI実践者へと変わった同氏に、いまの仕事術と、AIを毎日使う人がPCに求める条件を聞き、その答えとなる「Dell Pro 14 Premium」を試してもらった。",
-      "translated": true
-    },
-    {
       "cat": "ai-global",
       "label": "海外AI",
       "lang": "en",
@@ -616,20 +574,6 @@
       "ts": 1797544583000,
       "summaryOrig": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy. But over three hours, his attempt to redirect blame for the suspected smuggling of advanced Nvidia chips into China mostly fell flat. Senators on both sides of the aisle questioned his fitness for the job, […]",
       "summary": "ハワード・ラトニック商務長官は、「LFG」エネルギーを持つ懐疑的で、しばしばあからさまに軽蔑的な超党派の上院議員委員会と対峙した。しかし、高度なエヌビディアチップの中国への密輸疑惑に対する責任を転嫁しようとする同氏の試みは、3時間以上にわたってほとんど失敗に終わった。通路の両側の上院議員は彼の仕事への適性を疑問視し、[…]",
-      "translated": true
-    },
-    {
-      "cat": "ai-japan",
-      "label": "国内AI",
-      "lang": "ja",
-      "source": "国内AI",
-      "origTitle": "生成AIを一括オフ。PhotoshopやLightroomに新設定が追加",
-      "title": "生成AIを一括オフ。PhotoshopやLightroomに新設定が追加",
-      "link": "https://pc.watch.impress.co.jp/docs/news/2165870.html",
-      "dateStr": "2026-12-17",
-      "ts": 1797543487000,
-      "summaryOrig": "Adobeは12月16日(米国時間)、PhotoshopとLightroomの生成AI機能を一括でオフにできる設定を追加した。個人の好みや業務上の要件に応じて、いつでもオン/オフを切り替えられる。",
-      "summary": "Adobeは12月16日(米国時間)、PhotoshopとLightroomの生成AI機能を一括でオフにできる設定を追加した。個人の好みや業務上の要件に応じて、いつでもオン/オフを切り替えられる。",
       "translated": true
     },
     {
@@ -1013,18 +957,18 @@
       {
         "key": "gigazine",
         "label": "国内AI",
-        "count": 12
+        "count": 11
       },
       {
         "key": "pcwatch",
         "label": "国内AI",
-        "count": 7
+        "count": 4
       }
     ],
     "problems": [],
     "translation": {
-      "cached": 52,
-      "google": 26,
+      "cached": 78,
+      "google": 0,
       "mymemory": 0,
       "failed": 0,
       "untranslated": 0
