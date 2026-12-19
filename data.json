@@ -1,20 +1,146 @@
 {
-  "updatedAt": "2026-12-18T15:56:23.560Z",
-  "count": 68,
+  "updatedAt": "2026-12-19T00:52:33.015Z",
+  "count": 70,
   "articles": [
     {
       "cat": "ai-global",
       "label": "海外AI",
       "lang": "en",
       "source": "海外AI",
+      "origTitle": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+      "title": "a16z スターのマーティン・カサドが AI セキュリティの黙示録を恐れるべきではない理由について語る",
+      "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+      "dateStr": "2026-12-18",
+      "ts": 1797637407000,
+      "summaryOrig": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+      "summary": "アンドリーセン・ホロヴィッツ氏のスター AI 投資家マーティン・カサド氏は、AI に関して気になることすべてについて (彼はそのリストを持っています)、サイバーセキュリティは怖がっていないと語ります。",
+      "translated": true
+    },
+    {
+      "cat": "ai-global",
+      "label": "海外AI",
+      "lang": "en",
+      "source": "海外AI",
+      "origTitle": "ChatGPT’s Skydive voice control is now on Windows",
+      "title": "ChatGPT の Skydive 音声コントロールが Windows に登場",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+      "dateStr": "2026-12-18",
+      "ts": 1797635048000,
+      "summaryOrig": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at […]",
+      "summary": "OpenAI は、今週初めに macOS 上のコンピュータ向けに Skydive 音声コントロール モードをリリースしたばかりですが、Windows 用の ChatGPT デスクトップ アプリでも利用できるようになったと OpenAI が本日発表しました。同社はまた、少なくとも一時的に、より手頃な価格の ChatGPT プランへの Skydive アクセスを開放しています。この機能は最初に Pro プラン向けに開始されました (開始日は […]",
+      "translated": true
+    },
+    {
+      "cat": "ai-global",
+      "label": "海外AI",
+      "lang": "en",
+      "source": "海外AI",
+      "origTitle": "PBS station learned “important lessons” after losing access to 50TB of data",
+      "title": "PBS 局は 50TB のデータへのアクセスを失った後に「重要な教訓」を学んだ",
+      "link": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
+      "dateStr": "2026-12-18",
+      "ts": 1797634508000,
+      "summaryOrig": "Nine PBS couldn't access the data after its cloud service provider ghosted it.",
+      "summary": "9 つの PBS は、クラウド サービス プロバイダーがデータをゴースト化したため、データにアクセスできなくなりました。",
+      "translated": true
+    },
+    {
+      "cat": "ai-global",
+      "label": "海外AI",
+      "lang": "en",
+      "source": "海外AI",
+      "origTitle": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+      "title": "FTCと司法省、逆買収は独占禁止法の審査を受ける必要があると主張",
+      "link": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+      "dateStr": "2026-12-18",
+      "ts": 1797633453000,
+      "summaryOrig": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these \"reverse acquihires\" saying that the deals still need to be reported […]",
+      "summary": "ある企業が別の企業から人材とテクノロジーの両方を獲得する取引は、特に AI の時代において、新興企業を飲み込むハイテク巨人にとって一般的になっています。現在、連邦取引委員会（FTC）と司法省（DOJ）は、これらの「逆買収」に関する政策声明を発表し、この取引は引き続き報告する必要があると述べた […]",
+      "translated": true
+    },
+    {
+      "cat": "ai-japan",
+      "label": "国内AI",
+      "lang": "ja",
+      "source": "国内AI",
+      "origTitle": "Google、「Gemini Helium」発表 高速・低コストで複雑なタスクを処理、無料ユーザーにも提供",
+      "title": "Google、「Gemini Helium」発表 高速・低コストで複雑なタスクを処理、無料ユーザーにも提供",
+      "link": "https://www.itmedia.co.jp/news/article/2612/19/2000004199/",
+      "dateStr": "2026-12-18",
+      "ts": 1797633216000,
+      "summaryOrig": "Googleは、処理速度とコスト効率を重視した新AIモデル「Gemini Helium」を発表した。「Gemini 4 Hydrogen」の後継で、出力トークン数を抑えつつ複雑なタスクや並列エージェント処理を高速化。料金は入力1.5ドル／出力7.5ドルに据え置き、無料版Geminiアプリでも利用可能だ。",
+      "summary": "Googleは、処理速度とコスト効率を重視した新AIモデル「Gemini Helium」を発表した。「Gemini 4 Hydrogen」の後継で、出力トークン数を抑えつつ複雑なタスクや並列エージェント処理を高速化。料金は入力1.5ドル／出力7.5ドルに据え置き、無料版Geminiアプリでも利用可能だ。",
+      "translated": true
+    },
+    {
+      "cat": "ai-global",
+      "label": "海外AI",
+      "lang": "en",
+      "source": "海外AI",
+      "origTitle": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+      "title": "EFFはGoogleに対し、誰もが検索でAIを無効にできるよう呼びかけ、AIを削除する拡張機能をリリース",
+      "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+      "dateStr": "2026-12-18",
+      "ts": 1797632384000,
+      "summaryOrig": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+      "summary": "デジタル権利団体はまた、AIが生成した概要をGoogleやBingから削除する無料のブラウザ拡張機能も導入した。",
+      "translated": true
+    },
+    {
+      "cat": "ai-global",
+      "label": "海外AI",
+      "lang": "en",
+      "source": "海外AI",
+      "origTitle": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+      "title": "Anthropic は AI 開発のペースを速めたいと考えています。ウォール街は加速に賭けている。",
+      "link": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+      "dateStr": "2026-12-18",
+      "ts": 1797626906000,
+      "summaryOrig": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
+      "summary": "AI企業、安全研究者、議員がますます強力になるAIモデルの開発ペースに制限を求めているにもかかわらず、ウォール街はAnthropicの収益を数兆ドルと予測している。",
+      "translated": true
+    },
+    {
+      "cat": "ai-global",
+      "label": "海外AI",
+      "lang": "en",
+      "source": "海外AI",
+      "origTitle": "A new era of meaner, stealthier payment card skimming attacks is dawning",
+      "title": "より卑劣でステルスなペイメントカードスキミング攻撃の新時代が幕を開ける",
+      "link": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
+      "dateStr": "2026-12-18",
+      "ts": 1797614632000,
+      "summaryOrig": "A raft of reports document that more than 100 sites have been infected in recent weeks.",
+      "summary": "ここ数週間で 100 以上のサイトが感染したことが多数の報​​告で報告されています。",
+      "translated": true
+    },
+    {
+      "cat": "ai-global",
+      "label": "海外AI",
+      "lang": "en",
+      "source": "海外AI",
+      "origTitle": "OpenAI adds live video chat to ChatGPT",
+      "title": "OpenAI が ChatGPT にライブ ビデオ チャットを追加",
+      "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+      "dateStr": "2026-12-18",
+      "ts": 1797609600000,
+      "summaryOrig": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
+      "summary": "これは、ユーザーが携帯電話のカメラを通して周囲にあるものを ChatGPT に表示し、見ているものに基づいて回答を得ることができることを意味します。",
+      "translated": true
+    },
+    {
+      "cat": "ai-global",
+      "label": "海外AI",
+      "lang": "en",
+      "source": "海外AI",
       "origTitle": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
-      "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+      "title": "アントロピックは科学者にクロードの何千もの生物学の「発見」をテストしてもらいたいと考えている",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
       "dateStr": "2026-12-18",
       "ts": 1797598803000,
       "summaryOrig": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 million in grants to encourage them to do so. In a blog post published Thursday, the AI […]",
-      "summary": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 million in grants to encourage them to do so. In a blog post published Thursday, the AI […]",
-      "translated": false
+      "summary": "Anthropic は、自社の Claude AI エージェントが生物学における「数万」の潜在的な発見を生み出したと述べています。同社は現在、クロードの「推測」を現実世界で検証してくれる人間の科学者を必要としており、そうすることを奨励するために最大1億ドルの助成金を提供している。木曜日に公開されたブログ投稿の中で、AI […]",
+      "translated": true
     },
     {
       "cat": "ai-japan",
@@ -358,13 +484,13 @@
       "lang": "en",
       "source": "海外AI",
       "origTitle": "Thinking Machines launches its real-time AI model in limited preview",
-      "title": "Thinking Machines launches its real-time AI model in limited preview",
+      "title": "Thinking Machines がリアルタイム AI モデルを限定プレビューで発表",
       "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
       "dateStr": "2026-12-18",
       "ts": 1797557545000,
-      "summaryOrig": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
+      "summaryOrig": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming.",
       "summary": "波乱万丈の一年を経て、Murati の Thinking Machines は小さいながらも大きな勝利をもたらしました。それは、同社が発表したリアルタイム AI モデルです。",
-      "translated": false
+      "translated": true
     },
     {
       "cat": "ai-global",
@@ -474,22 +600,8 @@
       "link": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
       "dateStr": "2026-12-17",
       "ts": 1797545796000,
-      "summaryOrig": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
+      "summaryOrig": "The chatbot allegedly encouraged a 27-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
       "summary": "チャットボットは27歳の2児の父親に毎日ギャンブルを奨励し、自殺相談のガードレールを簡単に回避させた疑いがあると不法取引訴訟が主張している。",
-      "translated": true
-    },
-    {
-      "cat": "ai-japan",
-      "label": "国内AI",
-      "lang": "ja",
-      "source": "国内AI",
-      "origTitle": "Claude、ほぼ全てのPCアプリに声で文章を入力できる「クイック入力」 対面会話の音声翻訳も",
-      "title": "Claude、ほぼ全てのPCアプリに声で文章を入力できる「クイック入力」 対面会話の音声翻訳も",
-      "link": "https://www.itmedia.co.jp/news/article/2612/18/2000004168/",
-      "dateStr": "2026-12-17",
-      "ts": 1797545450000,
-      "summaryOrig": "Anthropicは、デスクトップ版「Claude」に、ほぼ全てのPCアプリやWebサイトで音声入力や文章編集ができるβ版機能「クイック入力」を追加したと発表した。無料プランでも利用できる。スマホアプリには50言語対応の対面リアルタイム翻訳も加わったほか、音声入力は60言語、音声モードは50言語に拡大した。",
-      "summary": "Anthropicは、デスクトップ版「Claude」に、ほぼ全てのPCアプリやWebサイトで音声入力や文章編集ができるβ版機能「クイック入力」を追加したと発表した。無料プランでも利用できる。スマホアプリには50言語対応の対面リアルタイム翻訳も加わったほか、音声入力は60言語、音声モードは50言語に拡大した。",
       "translated": true
     },
     {
@@ -544,8 +656,8 @@
       "link": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
       "dateStr": "2026-12-17",
       "ts": 1797540749000,
-      "summaryOrig": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
-      "summary": "ある上院議員は、エヌビディア・ジェンセン・フアン氏が国家安全保障を危険にさらす可能性は全く知らないと述べた後、ハワード・ラトニック商務長官に対し、「これがいかにクレイジーなことかお分かりだろう」と語った。",
+      "summaryOrig": "\"You realize how crazy this is,\" one senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
+      "summary": "ある上院議員は、エヌビディア・ジェンセン・フアン氏が国家安全保障を危険にさらす可能性は全く知らないと述べた後、ハワード・ルトニック商務長官に対し、「これがいかにクレイジーなことかおわかりだろう」と語った。",
       "translated": true
     },
     {
@@ -558,8 +670,8 @@
       "link": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
       "dateStr": "2026-12-17",
       "ts": 1797537341000,
-      "summaryOrig": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
-      "summary": "ラトニック氏は、輸出規制対象のチップにチップが禁止された場所に流れ着いた場合に使用できなくなるソフトウェアを追加するようチップメーカーに要求したいと考えている。",
+      "summaryOrig": "Lutnick wants to require chipmakers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
+      "summary": "ラトニック氏は、輸出規制対象のチップに、禁止された場所にチップが流れ着いた場合に使用できなくなるソフトウェアを追加するようチップメーカーに要求したいと考えている。",
       "translated": true
     },
     {
@@ -567,13 +679,13 @@
       "label": "海外AI",
       "lang": "en",
       "source": "海外AI",
-      "origTitle": "Small pipes could be a big business—if Autofac can automate it",
+      "origTitle": "Small pipes could be a big business — if Autofac can automate it",
       "title": "Autofac が自動化できれば、小さなパイプは大きなビジネスになる可能性があります",
       "link": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
       "dateStr": "2026-12-17",
       "ts": 1797535832000,
-      "summaryOrig": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty gritty of what it takes to make those a reality, new opportunities emerge. The next one? Fluid lines — the piping, typically metal, that carries […]",
-      "summary": "ベンチャー キャピタルによる産業用ハードウェアへの進出は、トップダウン アプローチをとる傾向があります。ロケット船や原子炉などの注目度の高い製品は想像力をかきたて、起業家がそれらを現実にするために必要なことの核心を掘り下げると、新たな機会が現れます。次は？流体ライン — […] を運ぶ配管 (通常は金属)",
+      "summaryOrig": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visibility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty-gritty of what it takes to make those a reality, new opportunities emerge. The next one? Fluid lines — the piping, typically metal, that carries critical […]",
+      "summary": "ベンチャーキャピタルによる産業用ハードウェアへの進出は、トップダウンのアプローチをとる傾向があります。ロケット船や原子炉などの注目度の高い製品は想像力をかきたて、起業家がそれらを現実にするために必要なことの核心を掘り下げると、新たなチャンスが生まれます。次は？流体ライン — 重要なものを運ぶ配管 (通常は金属) […]",
       "translated": true
     },
     {
@@ -595,8 +707,8 @@
       "label": "海外AI",
       "lang": "en",
       "source": "海外AI",
-      "origTitle": "Mistral takes aim at China’s open AI dominance with two new models",
-      "title": "ミストラルは 2 つの新しいモデルで中国のオープン AI の優位性を狙う",
+      "origTitle": "Mistral takes aim at China’s open AI dominance with 2 new models",
+      "title": "ミストラル、2つの新モデルで中国のオープンAIの優位性を狙う",
       "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
       "dateStr": "2026-12-17",
       "ts": 1797532177000,
@@ -616,62 +728,6 @@
       "ts": 1797531145000,
       "summaryOrig": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app. After turning on quick write in Claude's settings, you can click a text field in […]",
       "summary": "Claude デスクトップ アプリの新しいクイック書き込みベータ機能を使用すると、Claude アプリからディクテーションをコピーするのではなく、Windows、Mac、Linux 上の他のアプリで直接話すときに、AI にテキストを入力させることができます。クロードの設定でクイック書き込みをオンにすると、[…] のテキスト フィールドをクリックできるようになります。",
-      "translated": true
-    },
-    {
-      "cat": "ai-global",
-      "label": "海外AI",
-      "lang": "en",
-      "source": "海外AI",
-      "origTitle": "Lovable now lets you vibe-code native iOS and Android apps",
-      "title": "Lovable でネイティブ iOS および Android アプリのバイブコードを作成できるようになりました",
-      "link": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
-      "dateStr": "2026-12-17",
-      "ts": 1797530975000,
-      "summaryOrig": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores.",
-      "summary": "AI アプリ ビルダーは Web アプリを超えて拡張されており、ユーザーがネイティブ モバイル アプリを作成、テストし、Apple と Google のアプリ ストアに送信できるように支援します。",
-      "translated": true
-    },
-    {
-      "cat": "ai-global",
-      "label": "海外AI",
-      "lang": "en",
-      "source": "海外AI",
-      "origTitle": "Meta’s Muse wants to be the voice of your app",
-      "title": "Meta’s Muse はあなたのアプリの声になりたいと考えています",
-      "link": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
-      "dateStr": "2026-12-17",
-      "ts": 1797530431000,
-      "summaryOrig": "The same model powering Muse's voice interactions is now available to developers.",
-      "summary": "Muse の音声インタラクションを強化する同じモデルが開発者に提供されるようになりました。",
-      "translated": true
-    },
-    {
-      "cat": "ai-global",
-      "label": "海外AI",
-      "lang": "en",
-      "source": "海外AI",
-      "origTitle": "Claude will now let you trigger tasks and write emails by voice",
-      "title": "クロードにより、音声でタスクをトリガーしたり、メールを作成したりできるようになります",
-      "link": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
-      "dateStr": "2026-12-17",
-      "ts": 1797530408000,
-      "summaryOrig": "Claude can also now live translate a conversation with another person",
-      "summary": "クロードは、他の人との会話をライブ翻訳できるようになりました",
-      "translated": true
-    },
-    {
-      "cat": "ai-global",
-      "label": "海外AI",
-      "lang": "en",
-      "source": "海外AI",
-      "origTitle": "Nvidia’s board told to testify publicly about chip smuggling next year",
-      "title": "Nvidia取締役会、来年チップ密輸について公に証言するよう指示",
-      "link": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
-      "dateStr": "2026-12-17",
-      "ts": 1797529377000,
-      "summaryOrig": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China.",
-      "summary": "憤慨した議員らは、中国へのAIチップ密輸疑惑におけるエヌビディアの役割について、さらなる回答を求めている。",
       "translated": true
     },
     {
@@ -728,34 +784,6 @@
       "ts": 1797445800000,
       "summaryOrig": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name. Meta says you can use it on compatible glasses for things like setting a sale reminder for something you see while you're shopping, asking for […]",
       "summary": "Meta は、ユーザーが Muse の名前でメガネを起動できるベータ機能として、米国で AI スマート メガネに Muse の展開を開始しています。 Meta によれば、互換性のあるメガネでこれを使用すると、ショッピング中に目にした商品のセール リマインダーを設定したり、買い物をしたりすることができるとのことです。",
-      "translated": true
-    },
-    {
-      "cat": "ai-global",
-      "label": "海外AI",
-      "lang": "en",
-      "source": "海外AI",
-      "origTitle": "Google scraps plan to force schools to allow AI summaries to use search",
-      "title": "Google、学校にAI要約による検索の使用を許可するよう強制する計画を撤回",
-      "link": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
-      "dateStr": "2026-12-16",
-      "ts": 1797445259000,
-      "summaryOrig": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On Wednesday, Google VP and General Manager of Education Chris Phillips wrote in a blog post that Google would soon let school administrators \"choose a version of Search that does not have […]",
-      "summary": "Googleは連邦取引委員会（FTC）との和解で、学校向け製品にAI概要やその他の機能を義務付ける方針を撤回した。水曜日、Google 副社長兼教育部長の Chris Phillips 氏はブログ投稿で、Google が間もなく学校管理者に「検索機能のないバージョンを選択できるようにする予定である」と述べました。",
-      "translated": true
-    },
-    {
-      "cat": "ai-global",
-      "label": "海外AI",
-      "lang": "en",
-      "source": "海外AI",
-      "origTitle": "OpenAI thinks AI agents need to get simpler",
-      "title": "OpenAI は、AI エージェントをよりシンプルにする必要があると考えています",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
-      "dateStr": "2026-12-16",
-      "ts": 1797438799000,
-      "summaryOrig": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most recently - the year of actually becoming able to handle real-world tasks. Thibault Sottiaux, OpenAI's head of […]",
-      "summary": "AI エージェントに関する誇大宣伝が加速して以来、業界はテクノロジーの開発について緩やかな年間テーマを宣言しました。アイデアの年、実験の年、導入の年、そして - ごく最近では - 実際に現実世界のタスクを処理できるようになる年がありました。 OpenAI の責任者である Thibault Sottiaux 氏 […]",
       "translated": true
     },
     {
@@ -993,15 +1021,13 @@
         "count": 7
       }
     ],
-    "problems": [
-      "海外記事 2件が翻訳できず英語のままです（翻訳APIの上限や遮断の可能性）"
-    ],
+    "problems": [],
     "translation": {
-      "cached": 71,
-      "google": 0,
+      "cached": 52,
+      "google": 26,
       "mymemory": 0,
-      "failed": 3,
-      "untranslated": 2
+      "failed": 0,
+      "untranslated": 0
     }
   }
 }
