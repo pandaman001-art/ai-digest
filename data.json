@@ -1,7 +1,63 @@
 {
-  "updatedAt": "2026-12-19T09:27:30.850Z",
-  "count": 66,
+  "updatedAt": "2026-12-19T15:09:46.403Z",
+  "count": 65,
   "articles": [
+    {
+      "cat": "ai-global",
+      "label": "海外AI",
+      "lang": "en",
+      "source": "海外AI",
+      "origTitle": "The year AI got better, and the backlash got worse",
+      "title": "AIが進化し、反発が激化した年",
+      "link": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+      "dateStr": "2026-12-19",
+      "ts": 1797692400000,
+      "summaryOrig": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got […]",
+      "summary": "本日、VergeのシニアAIレポーターであるHayden Fieldさんが、年末のAIレビューのために再び登場します。ここでは、AIに関する皆さんの質問と、私たちがどのようにAIについて取り上げているかについて掘り下げていきます。そして、取り上げるべきことはたくさんありました。今年は、AIがチャットボットからエージェントへと進化し、モデルの能力が驚くほど向上し、一般の人々が […]",
+      "translated": true
+    },
+    {
+      "cat": "ai-global",
+      "label": "海外AI",
+      "lang": "en",
+      "source": "海外AI",
+      "origTitle": "Of course AI can’t make GTA VI",
+      "title": "もちろん、AIが『GTA VI』を作ることはできません。",
+      "link": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+      "dateStr": "2026-12-19",
+      "ts": 1797688800000,
+      "summaryOrig": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make it […]",
+      "summary": "今年の最大かつ最も影響力のある文化的作品が注目を集めているのは、主にそれが人々の手によって作られたものであるからです。米国で史上最大のローンチを記録した『グランド・セフト・オートVI』は、技術的な大いなる功績であると同時に、入念に作り込まれたディテールが満載で […]",
+      "translated": true
+    },
+    {
+      "cat": "ai-global",
+      "label": "海外AI",
+      "lang": "en",
+      "source": "海外AI",
+      "origTitle": "Our favorite Installer things of 2026",
+      "title": "2026年のInstallerのお気に入り機能",
+      "link": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+      "dateStr": "2026-12-19",
+      "ts": 1797685200000,
+      "summaryOrig": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This week, I've been reading about Mira Murati and AI computers and professional stone skimmers, watching Gary […]",
+      "summary": "こんにちは、みなさん！Installer No. 156へようこそ。世界で最高で最もVergeらしいものをご紹介するガイドです。（初めての方、ようこそ。暖かくしてお過ごしください。また、Installerのホームページで過去のすべての号を読むことができます。）今週は、ミラ・ムラティ氏やAIコンピュータ、プロのストーンスキマー（水切り名人）についての記事を読んだり、ゲイリー […]",
+      "translated": true
+    },
+    {
+      "cat": "ai-japan",
+      "label": "国内AI",
+      "lang": "ja",
+      "source": "国内AI",
+      "origTitle": "OpenAI、「GPT-Live-1.2」発表 見る、聞く、話すを同時に処理 「dot」との音声通話にも採用",
+      "title": "OpenAI、「GPT-Live-1.2」発表 見る、聞く、話すを同時に処理 「dot」との音声通話にも採用",
+      "link": "https://www.itmedia.co.jp/news/article/2612/19/2000004206/",
+      "dateStr": "2026-12-19",
+      "ts": 1797671637000,
+      "summaryOrig": "OpenAIは、聞き取りと発話に加え、リアルタイムの映像認識も同時に行う全二重音声AIモデル「GPT-Live-1.2」を発表した。同日からChatGPTの有料プラン向けに順次提供し、iOS／Android版でカメラ映像や画面共有をしながら自然な会話ができる。APIやCodex、dotとの通話にも対応する。",
+      "summary": "OpenAIは、聞き取りと発話に加え、リアルタイムの映像認識も同時に行う全二重音声AIモデル「GPT-Live-1.2」を発表した。同日からChatGPTの有料プラン向けに順次提供し、iOS／Android版でカメラ映像や画面共有をしながら自然な会話ができる。APIやCodex、dotとの通話にも対応する。",
+      "translated": true
+    },
     {
       "cat": "ai-japan",
       "label": "国内AI",
@@ -161,8 +217,8 @@
       "label": "国内AI",
       "lang": "ja",
       "source": "国内AI",
-      "origTitle": "鴻海(Foxconn)がNDIVIA製半導体の香港・中国への横流しに関与した疑いで子会社の従業員全員を解雇",
-      "title": "鴻海(Foxconn)がNDIVIA製半導体の香港・中国への横流しに関与した疑いで子会社の従業員全員を解雇",
+      "origTitle": "鴻海(Foxconn)がNVIDIA製半導体の香港・中国への横流しに関与した疑いで子会社の従業員全員を解雇",
+      "title": "鴻海(Foxconn)がNVIDIA製半導体の香港・中国への横流しに関与した疑いで子会社の従業員全員を解雇",
       "link": "https://gigazine.net/news/20261218-hon-hai-dismiss-subsidiary-employees/",
       "dateStr": "2026-12-18",
       "ts": 1797598800000,
@@ -395,20 +451,6 @@
       "translated": true
     },
     {
-      "cat": "ai-japan",
-      "label": "国内AI",
-      "lang": "ja",
-      "source": "国内AI",
-      "origTitle": "Google検索で4ページ目以降を表示するにはログイン必須に",
-      "title": "Google検索で4ページ目以降を表示するにはログイン必須に",
-      "link": "https://gigazine.net/news/20261218-google-search-need-log-in/",
-      "dateStr": "2026-12-18",
-      "ts": 1797562200000,
-      "summaryOrig": "非ログイン状態でGoogle検索の4ページ目以降が閲覧できなくなりました。AIによるスクレイピング対策だと考えられています。 続きを読む...",
-      "summary": "非ログイン状態でGoogle検索の4ページ目以降が閲覧できなくなりました。AIによるスクレイピング対策だと考えられています。 続きを読む...",
-      "translated": true
-    },
-    {
       "cat": "ai-global",
       "label": "海外AI",
       "lang": "en",
@@ -532,20 +574,6 @@
       "ts": 1797550200000,
       "summaryOrig": "JEITAは記者会見を開催し、フィジカルAIや業界横断のデータ連携、AI投資の持続性とルールづくりについて説明した。世界生産見通しを刷新した「デジタル経済調査レポート」も初公表した。",
       "summary": "JEITAは記者会見を開催し、フィジカルAIや業界横断のデータ連携、AI投資の持続性とルールづくりについて説明した。世界生産見通しを刷新した「デジタル経済調査レポート」も初公表した。",
-      "translated": true
-    },
-    {
-      "cat": "ai-japan",
-      "label": "国内AI",
-      "lang": "ja",
-      "source": "国内AI",
-      "origTitle": "三菱電機はなぜAIマネジメントの国際規格「ISO/IEC 42001」認証を取得したのか",
-      "title": "三菱電機はなぜAIマネジメントの国際規格「ISO/IEC 42001」認証を取得したのか",
-      "link": "https://monoist.itmedia.co.jp/mn/articles/2612/18/news063.html",
-      "dateStr": "2026-12-17",
-      "ts": 1797548400000,
-      "summaryOrig": "三菱電機は2026年10月にグループのAI活用を支える「AIエージェント基盤」について、AIマネジメントシステム（以下、AIMS）に関する国際規格「ISO/IEC 42001」の認証を取得した。なぜ三菱電機は、製造業の中でも先行して「ISO/IEC 42001」の認証取得に取り組んだのだろうか。その狙いや取得に際しての工夫について話を聞いた。",
-      "summary": "三菱電機は2026年10月にグループのAI活用を支える「AIエージェント基盤」について、AIマネジメントシステム（以下、AIMS）に関する国際規格「ISO/IEC 42001」の認証を取得した。なぜ三菱電機は、製造業の中でも先行して「ISO/IEC 42001」の認証取得に取り組んだのだろうか。その狙いや取得に際しての工夫について話を聞いた。",
       "translated": true
     },
     {
@@ -679,34 +707,6 @@
       "label": "海外AI",
       "lang": "en",
       "source": "海外AI",
-      "origTitle": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
-      "title": "Signalのメレディス・ウィテカー氏、AIがプライベートメッセージングを2年以内に廃止する可能性があると警告",
-      "link": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
-      "dateStr": "2026-12-17",
-      "ts": 1797519600000,
-      "summaryOrig": "Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of the AI Now Institute, an independent AI research group. And until recently, her extensive work in both AI and secure messaging was relatively distinct. That’s all […]",
-      "summary": "今日は、暗号化されたメッセージング アプリ Signal を監督する非営利団体である Signal Foundation の会長、メレディス ウィテカー氏と話をします。メレディスは、独立した AI 研究グループである AI Now Institute の共同創設者兼最高顧問でもあります。そして最近まで、AI と安全なメッセージングの両方における彼女の広範な研究は、比較的明確なものでした。それだけです […]",
-      "translated": true
-    },
-    {
-      "cat": "ai-global",
-      "label": "海外AI",
-      "lang": "en",
-      "source": "海外AI",
-      "origTitle": "Who’s responsible for what an AI agent does with your money? No one’s sure",
-      "title": "AI エージェントがあなたのお金をどう扱うかについて誰が責任を負うのでしょうか?誰も確信はありません",
-      "link": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
-      "dateStr": "2026-12-17",
-      "ts": 1797514200000,
-      "summaryOrig": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don't come crying to us. As users begin giving agents access to just about everything in their lives, institutions are adding sections to policies specifically […]",
-      "summary": "過去数カ月間、シティバンク、バンク・オブ・アメリカ、JPモルガン・チェースなどの金融機関はいずれも顧客に「AIエージェントに自分の口座へのアクセスを許可した場合は、泣きながら私たちのところに来ないでください」と警告してきた。ユーザーがエージェントに生活のほぼあらゆるものへのアクセスを許可し始めると、各機関はポリシーに特別なセクションを追加しています […]",
-      "translated": true
-    },
-    {
-      "cat": "ai-global",
-      "label": "海外AI",
-      "lang": "en",
-      "source": "海外AI",
       "origTitle": "These 10 charts show what changed in AI in 2026",
       "title": "これら 10 のグラフは、2026 年の AI の変化を示しています",
       "link": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
@@ -714,20 +714,6 @@
       "ts": 1797500409000,
       "summaryOrig": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself. At the same time, the AI boom continues to concentrate power among a handful of countries and companies, with China quickly catching up to…",
       "summary": "今年は AI にとって素晴らしい年でした。このテクノロジーは、世界中で大規模なサイバー攻撃を開始したり、数学の最も難しい問題のいくつかを解決したり、さらにはそれ自体を改善したりするために使用されています。同時に、AI ブームは少数の国や企業に権力を集中させ続けており、中国も急速に追いついています。",
-      "translated": true
-    },
-    {
-      "cat": "ai-global",
-      "label": "海外AI",
-      "lang": "en",
-      "source": "海外AI",
-      "origTitle": "You can talk to Muse on Meta’s AI smart glasses now",
-      "title": "Meta の AI スマート グラスで Muse と会話できるようになりました",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
-      "dateStr": "2026-12-16",
-      "ts": 1797445800000,
-      "summaryOrig": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name. Meta says you can use it on compatible glasses for things like setting a sale reminder for something you see while you're shopping, asking for […]",
-      "summary": "Meta は、ユーザーが Muse の名前でメガネを起動できるベータ機能として、米国で AI スマート メガネに Muse の展開を開始しています。 Meta によれば、互換性のあるメガネでこれを使用すると、ショッピング中に目にした商品のセール リマインダーを設定したり、買い物をしたりすることができるとのことです。",
       "translated": true
     },
     {
@@ -957,7 +943,7 @@
       {
         "key": "gigazine",
         "label": "国内AI",
-        "count": 11
+        "count": 10
       },
       {
         "key": "pcwatch",
@@ -967,9 +953,9 @@
     ],
     "problems": [],
     "translation": {
-      "cached": 78,
+      "cached": 72,
       "google": 0,
-      "mymemory": 0,
+      "mymemory": 6,
       "failed": 0,
       "untranslated": 0
     }
