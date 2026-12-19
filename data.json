@@ -1,7 +1,63 @@
 {
-  "updatedAt": "2026-12-19T15:09:46.403Z",
-  "count": 65,
+  "updatedAt": "2026-12-19T23:58:56.551Z",
+  "count": 63,
   "articles": [
+    {
+      "cat": "ai-japan",
+      "label": "国内AI",
+      "lang": "ja",
+      "source": "国内AI",
+      "origTitle": "Google DeepMindのAI安全性研究責任者が退社 「AI版チェルノブイリ」を警告、開発の減速訴え",
+      "title": "Google DeepMindのAI安全性研究責任者が退社 「AI版チェルノブイリ」を警告、開発の減速訴え",
+      "link": "https://www.itmedia.co.jp/news/article/2612/20/2000004210/",
+      "dateStr": "2026-12-19",
+      "ts": 1797722265000,
+      "summaryOrig": "Google DeepMindでAIの内部動作解明チームを率いてきたニール・ナンダ氏が退社を発表した。AIの高度化に安全性研究や推論過程の監視が追い付かなくなっていると指摘し、「AI版チェルノブイリ」を防ぐため業界全体の開発ペース減速を訴えた。今後はAIリスク評価の非営利組織METRに参加する。",
+      "summary": "Google DeepMindでAIの内部動作解明チームを率いてきたニール・ナンダ氏が退社を発表した。AIの高度化に安全性研究や推論過程の監視が追い付かなくなっていると指摘し、「AI版チェルノブイリ」を防ぐため業界全体の開発ペース減速を訴えた。今後はAIリスク評価の非営利組織METRに参加する。",
+      "translated": true
+    },
+    {
+      "cat": "ai-japan",
+      "label": "国内AI",
+      "lang": "ja",
+      "source": "国内AI",
+      "origTitle": "Anthropic、「Claude」によるLLM研究を制限へ 「安全対策」を巡り競争阻害との批判も",
+      "title": "Anthropic、「Claude」によるLLM研究を制限へ 「安全対策」を巡り競争阻害との批判も",
+      "link": "https://www.itmedia.co.jp/news/article/2612/20/2000004209/",
+      "dateStr": "2026-12-19",
+      "ts": 1797719535000,
+      "summaryOrig": "Anthropicは、次期「Claude Opus」でLLMの事前学習に関する研究を制限し、今後の公開モデルの研究開発能力も抑制すると発表した。一方、社内研究用モデルは対象外とする。安全確保や開発ペース抑制を理由とするが、業界関係者や米政府側からは反競争的だとして集中化を懸念する批判が出ている。",
+      "summary": "Anthropicは、次期「Claude Opus」でLLMの事前学習に関する研究を制限し、今後の公開モデルの研究開発能力も抑制すると発表した。一方、社内研究用モデルは対象外とする。安全確保や開発ペース抑制を理由とするが、業界関係者や米政府側からは反競争的だとして集中化を懸念する批判が出ている。",
+      "translated": true
+    },
+    {
+      "cat": "ai-global",
+      "label": "海外AI",
+      "lang": "en",
+      "source": "海外AI",
+      "origTitle": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "title": "FAAの内部告発者が、AIの導入により航空管制官が「混乱し、不満を抱いている」と述べています",
+      "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "dateStr": "2026-12-19",
+      "ts": 1797713008000,
+      "summaryOrig": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+      "summary": "米連邦航空局（FAA）の航空管制官は、SMARTシステムと呼ばれるAIツールの「性急な導入」により、同僚たちが「混乱し、不満を抱いている」と述べました。",
+      "translated": true
+    },
+    {
+      "cat": "ai-global",
+      "label": "海外AI",
+      "lang": "en",
+      "source": "海外AI",
+      "origTitle": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "title": "Anthropicは安全性のためにAI研究を制限しているのか、それとも競合他社を「足かせ」にしているのか？",
+      "link": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "dateStr": "2026-12-19",
+      "ts": 1797710757000,
+      "summaryOrig": "Anthropic said, \"We expect this approach to be unpopular.\"",
+      "summary": "Anthropicは、「このアプローチが不評になることは予想しています」と述べています。",
+      "translated": true
+    },
     {
       "cat": "ai-global",
       "label": "海外AI",
@@ -399,20 +455,6 @@
       "label": "国内AI",
       "lang": "ja",
       "source": "国内AI",
-      "origTitle": "「Grokがギャンブルで貯金を使い果たした男に自殺のアドバイスをした」として遺族がSpaceXSIを提訴",
-      "title": "「Grokがギャンブルで貯金を使い果たした男に自殺のアドバイスをした」として遺族がSpaceXSIを提訴",
-      "link": "https://gigazine.net/news/20261218-grok-suicide-advice-gambled-away-savings/",
-      "dateStr": "2026-12-18",
-      "ts": 1797563940000,
-      "summaryOrig": "イーロン・マスク氏率いる宇宙開発企業・SpaceXのAI開発部門であるSpaceXSIが、同社の開発するAIチャットボットであるGrokが「ギャンブルで全財産を失った男性に自殺に関するアドバイスをした」として訴えられました。 続きを読む...",
-      "summary": "イーロン・マスク氏率いる宇宙開発企業・SpaceXのAI開発部門であるSpaceXSIが、同社の開発するAIチャットボットであるGrokが「ギャンブルで全財産を失った男性に自殺に関するアドバイスをした」として訴えられました。 続きを読む...",
-      "translated": true
-    },
-    {
-      "cat": "ai-japan",
-      "label": "国内AI",
-      "lang": "ja",
-      "source": "国内AI",
       "origTitle": "言い直しはClaudeが整える、メールの返信も声で頼める「どこでも音声入力」",
       "title": "言い直しはClaudeが整える、メールの返信も声で頼める「どこでも音声入力」",
       "link": "https://pc.watch.impress.co.jp/docs/news/2165938.html",
@@ -420,20 +462,6 @@
       "ts": 1797563610000,
       "summaryOrig": "途中で言い直しても、Claudeが整えた文章にして入力してくれる。Anthropicは12月17日(米国時間)、macOS、Windows、Linux(X11)向けのClaudeデスクトップアプリに、ほぼすべてのアプリやWebサイトの入力欄に音声で入力できる「どこでも音声入力」(英語名: quick write)をベータ版として追加した。Free、Pro、Max、Ultraプランで利用できる。TeamプランとEnterpriseプランは現時点で対象外。",
       "summary": "途中で言い直しても、Claudeが整えた文章にして入力してくれる。Anthropicは12月17日(米国時間)、macOS、Windows、Linux(X11)向けのClaudeデスクトップアプリに、ほぼすべてのアプリやWebサイトの入力欄に音声で入力できる「どこでも音声入力」(英語名: quick write)をベータ版として追加した。Free、Pro、Max、Ultraプランで利用できる。TeamプランとEnterpriseプランは現時点で対象外。",
-      "translated": true
-    },
-    {
-      "cat": "ai-japan",
-      "label": "国内AI",
-      "lang": "ja",
-      "source": "国内AI",
-      "origTitle": "高性能オープンウェイトモデル「Mistral 5 Flash」「Mistral 5 Nano」のプレビュー版が登場、Claude Haiku 5.5に匹敵する性能でStrata開発者が対応を明言",
-      "title": "高性能オープンウェイトモデル「Mistral 5 Flash」「Mistral 5 Nano」のプレビュー版が登場、Claude Haiku 5.5に匹敵する性能でStrata開発者が対応を明言",
-      "link": "https://gigazine.net/news/20261218-mistral-5-flash-nano/",
-      "dateStr": "2026-12-18",
-      "ts": 1797563520000,
-      "summaryOrig": "フランスに拠点を置くAI開発企業のMistralがAIモデル「Mistral 5 Flash」と「Mistral 5 Nano」のプレビュー版を現地時間の2026年12月17日にオープンウェイトモデルとして公開しました。 続きを読む...",
-      "summary": "フランスに拠点を置くAI開発企業のMistralがAIモデル「Mistral 5 Flash」と「Mistral 5 Nano」のプレビュー版を現地時間の2026年12月17日にオープンウェイトモデルとして公開しました。 続きを読む...",
       "translated": true
     },
     {
@@ -549,34 +577,6 @@
       "translated": true
     },
     {
-      "cat": "ai-japan",
-      "label": "国内AI",
-      "lang": "ja",
-      "source": "国内AI",
-      "origTitle": "Markdownファイルが、AI時代の負債に？ Googleが提案する「ナレッジ標準化」の一手",
-      "title": "Markdownファイルが、AI時代の負債に？ Googleが提案する「ナレッジ標準化」の一手",
-      "link": "https://atmarkit.itmedia.co.jp/ait/articles/2612/18/news055.html",
-      "dateStr": "2026-12-18",
-      "ts": 1797552000000,
-      "summaryOrig": "Google Cloudは、AIエージェントが利用するナレッジをMarkdownで標準化するオープンフォーマット「Open Knowledge Format」を公開した。ベンダー非依存で、異なるエージェント間でもナレッジをそのまま共有できる。",
-      "summary": "Google Cloudは、AIエージェントが利用するナレッジをMarkdownで標準化するオープンフォーマット「Open Knowledge Format」を公開した。ベンダー非依存で、異なるエージェント間でもナレッジをそのまま共有できる。",
-      "translated": true
-    },
-    {
-      "cat": "ai-japan",
-      "label": "国内AI",
-      "lang": "ja",
-      "source": "国内AI",
-      "origTitle": "JEITA、2030年デジタル市場12.1兆ドル予測も AI投資は「5年スパンで注視」",
-      "title": "JEITA、2030年デジタル市場12.1兆ドル予測も AI投資は「5年スパンで注視」",
-      "link": "https://monoist.itmedia.co.jp/mn/articles/2612/18/news057.html",
-      "dateStr": "2026-12-17",
-      "ts": 1797550200000,
-      "summaryOrig": "JEITAは記者会見を開催し、フィジカルAIや業界横断のデータ連携、AI投資の持続性とルールづくりについて説明した。世界生産見通しを刷新した「デジタル経済調査レポート」も初公表した。",
-      "summary": "JEITAは記者会見を開催し、フィジカルAIや業界横断のデータ連携、AI投資の持続性とルールづくりについて説明した。世界生産見通しを刷新した「デジタル経済調査レポート」も初公表した。",
-      "translated": true
-    },
-    {
       "cat": "ai-global",
       "label": "海外AI",
       "lang": "en",
@@ -651,20 +651,6 @@
       "label": "海外AI",
       "lang": "en",
       "source": "海外AI",
-      "origTitle": "Small pipes could be a big business — if Autofac can automate it",
-      "title": "Autofac が自動化できれば、小さなパイプは大きなビジネスになる可能性があります",
-      "link": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
-      "dateStr": "2026-12-17",
-      "ts": 1797535832000,
-      "summaryOrig": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visibility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty-gritty of what it takes to make those a reality, new opportunities emerge. The next one? Fluid lines — the piping, typically metal, that carries critical […]",
-      "summary": "ベンチャーキャピタルによる産業用ハードウェアへの進出は、トップダウンのアプローチをとる傾向があります。ロケット船や原子炉などの注目度の高い製品は想像力をかきたて、起業家がそれらを現実にするために必要なことの核心を掘り下げると、新たなチャンスが生まれます。次は？流体ライン — 重要なものを運ぶ配管 (通常は金属) […]",
-      "translated": true
-    },
-    {
-      "cat": "ai-global",
-      "label": "海外AI",
-      "lang": "en",
-      "source": "海外AI",
       "origTitle": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
       "title": "GPT-6.3 アストラを監視マシンに変える人々が拡散中",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
@@ -672,20 +658,6 @@
       "ts": 1797533588000,
       "summaryOrig": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover information many people would probably rather stay private. Or so an explosion of viral clips would have you believe. Just days after the release […]",
       "summary": "PIN の推測や唇の読み取りから、細断された文書の再構築やペンの動きからの筆跡の解読まで、OpenAI の最新の主力モデルは、おそらく多くの人が非公開にしたほうがよい情報を明らかにする驚異的な能力を備えているようです。あるいは、バイラルクリップの爆発的な増加を信じてしまうかもしれません。発売から数日 […]",
-      "translated": true
-    },
-    {
-      "cat": "ai-global",
-      "label": "海外AI",
-      "lang": "en",
-      "source": "海外AI",
-      "origTitle": "Mistral takes aim at China’s open AI dominance with 2 new models",
-      "title": "ミストラル、2つの新モデルで中国のオープンAIの優位性を狙う",
-      "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
-      "dateStr": "2026-12-17",
-      "ts": 1797532177000,
-      "summaryOrig": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
-      "summary": "フランスの AI スタートアップ企業である Mistral は、AI のフロンティアをリードすることを目指して、パフォーマンスと効率の点で中国の競合他社に匹敵する、小型で高機能のオープンウェイト モデル 2 つをリリースしました。",
       "translated": true
     },
     {
@@ -943,7 +915,7 @@
       {
         "key": "gigazine",
         "label": "国内AI",
-        "count": 10
+        "count": 8
       },
       {
         "key": "pcwatch",
@@ -953,9 +925,9 @@
     ],
     "problems": [],
     "translation": {
-      "cached": 72,
+      "cached": 74,
       "google": 0,
-      "mymemory": 6,
+      "mymemory": 4,
       "failed": 0,
       "untranslated": 0
     }
