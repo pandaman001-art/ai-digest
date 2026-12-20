@@ -1,7 +1,35 @@
 {
-  "updatedAt": "2026-12-20T09:35:04.808Z",
+  "updatedAt": "2026-12-20T15:25:52.752Z",
   "count": 63,
   "articles": [
+    {
+      "cat": "ai-global",
+      "label": "海外AI",
+      "lang": "en",
+      "source": "海外AI",
+      "origTitle": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+      "title": "OpenAIは、数学におけるもう一つの権威あるミレニアム賞問題（Millennium Prize problem）を解決したと主張しています。",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "dateStr": "2026-12-20",
+      "ts": 1797767955000,
+      "summaryOrig": "OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to keep up. In a casually […]",
+      "summary": "OpenAIは、数学における最も難解な未解決問題の1つを解決し、数十年にわたって世界の優れた数学者たちをも悩ませてきた課題を克服したと発表しました。これが検証されると、この分野を急速に激変させ、数学者たちが追いつくのに苦労している、画期的なAIの成果の増加傾向に拍車がかかることになります。気楽な […]",
+      "translated": true
+    },
+    {
+      "cat": "ai-japan",
+      "label": "国内AI",
+      "lang": "ja",
+      "source": "国内AI",
+      "origTitle": "LLMと意志決定モデルの使い分けの基準",
+      "title": "LLMと意志決定モデルの使い分けの基準",
+      "link": "https://gigazine.net/news/20261220-the-narrow-case-for-jev/",
+      "dateStr": "2026-12-20",
+      "ts": 1797760800000,
+      "summaryOrig": "TypeSafe AIが開発した意思決定モデル「Jev」の特徴・利点・欠点・適切な使用場面について、アムルト・ジョシ氏がブログにて解説しています。 続きを読む...",
+      "summary": "TypeSafe AIが開発した意思決定モデル「Jev」の特徴・利点・欠点・適切な使用場面について、アムルト・ジョシ氏がブログにて解説しています。 続きを読む...",
+      "translated": true
+    },
     {
       "cat": "ai-japan",
       "label": "国内AI",
@@ -399,20 +427,6 @@
       "label": "国内AI",
       "lang": "ja",
       "source": "国内AI",
-      "origTitle": "ClaudeやGPTなどのAIに現実と異なる物理法則を持つ仮想宇宙を与えて研究させた結果とは？",
-      "title": "ClaudeやGPTなどのAIに現実と異なる物理法則を持つ仮想宇宙を与えて研究させた結果とは？",
-      "link": "https://gigazine.net/news/20261218-ai-discover-physics-fake-universes/",
-      "dateStr": "2026-12-18",
-      "ts": 1797575220000,
-      "summaryOrig": "AIが科学的な発見を行うには、学習した知識を活用するだけでなく、観測データから未知の法則を導き出す能力が求められます。そこで、フラットアイアン研究所やニューヨーク大学などの研究チームは、現実とは異なる物理法則を持つ22種類の仮想宇宙を用意し、ClaudeやGPTなど16種類のAIに実験を通じて未知の物理法則を解明させ、大規模言語モデル(LLM)の科学的な発見能力を検証しました。 続きを読む...",
-      "summary": "AIが科学的な発見を行うには、学習した知識を活用するだけでなく、観測データから未知の法則を導き出す能力が求められます。そこで、フラットアイアン研究所やニューヨーク大学などの研究チームは、現実とは異なる物理法則を持つ22種類の仮想宇宙を用意し、ClaudeやGPTなど16種類のAIに実験を通じて未知の物理法則を解明させ、大規模言語モデル(LLM)の科学的な発見能力を検証しました。 続きを読む...",
-      "translated": true
-    },
-    {
-      "cat": "ai-japan",
-      "label": "国内AI",
-      "lang": "ja",
-      "source": "国内AI",
       "origTitle": "VAIOが残価設定型クレジットを導入。月6千円からVAIO SX14-Rが買える",
       "title": "VAIOが残価設定型クレジットを導入。月6千円からVAIO SX14-Rが買える",
       "link": "https://pc.watch.impress.co.jp/docs/news/2165937.html",
@@ -658,20 +672,6 @@
       "ts": 1797533588000,
       "summaryOrig": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover information many people would probably rather stay private. Or so an explosion of viral clips would have you believe. Just days after the release […]",
       "summary": "PIN の推測や唇の読み取りから、細断された文書の再構築やペンの動きからの筆跡の解読まで、OpenAI の最新の主力モデルは、おそらく多くの人が非公開にしたほうがよい情報を明らかにする驚異的な能力を備えているようです。あるいは、バイラルクリップの爆発的な増加を信じてしまうかもしれません。発売から数日 […]",
-      "translated": true
-    },
-    {
-      "cat": "ai-global",
-      "label": "海外AI",
-      "lang": "en",
-      "source": "海外AI",
-      "origTitle": "You can use Claude to dictate text in other apps and websites now",
-      "title": "クロードを使用して他のアプリや Web サイトのテキストを口述入力できるようになりました",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
-      "dateStr": "2026-12-17",
-      "ts": 1797531145000,
-      "summaryOrig": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app. After turning on quick write in Claude's settings, you can click a text field in […]",
-      "summary": "Claude デスクトップ アプリの新しいクイック書き込みベータ機能を使用すると、Claude アプリからディクテーションをコピーするのではなく、Windows、Mac、Linux 上の他のアプリで直接話すときに、AI にテキストを入力させることができます。クロードの設定でクイック書き込みをオンにすると、[…] のテキスト フィールドをクリックできるようになります。",
       "translated": true
     },
     {
@@ -925,9 +925,9 @@
     ],
     "problems": [],
     "translation": {
-      "cached": 78,
+      "cached": 76,
       "google": 0,
-      "mymemory": 0,
+      "mymemory": 2,
       "failed": 0,
       "untranslated": 0
     }
