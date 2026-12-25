@@ -1,7 +1,49 @@
 {
-  "updatedAt": "2026-12-25T10:49:37.533Z",
+  "updatedAt": "2026-12-25T16:49:01.352Z",
   "count": 65,
   "articles": [
+    {
+      "cat": "ai-japan",
+      "label": "国内AI",
+      "lang": "ja",
+      "source": "国内AI",
+      "origTitle": "無料でWindowsのタスクバーのトレイにワイヤレスマウス・キーボード・ヘッドセット・コントローラーのバッテリー残量を表示できる「BatteryHub」",
+      "title": "無料でWindowsのタスクバーのトレイにワイヤレスマウス・キーボード・ヘッドセット・コントローラーのバッテリー残量を表示できる「BatteryHub」",
+      "link": "https://gigazine.net/news/20261226-batteryhub/",
+      "dateStr": "2026-12-25",
+      "ts": 1798210800000,
+      "summaryOrig": "「BatteryHub」はLogitech・Razer・SteelSeries・Corsair・HyperXなど、多岐にわたるブランドのワイヤレスマウス・キーボード・ヘッドセット・コントローラーのバッテリー残量をWindowsのタスクバーのトレイに分かりやすく表示するソフトウェアです。以前は「Wireless Battery」という名称でしたが、バージョン1.1.0よりBatteryHubへと改名されました。 続きを読む...",
+      "summary": "「BatteryHub」はLogitech・Razer・SteelSeries・Corsair・HyperXなど、多岐にわたるブランドのワイヤレスマウス・キーボード・ヘッドセット・コントローラーのバッテリー残量をWindowsのタスクバーのトレイに分かりやすく表示するソフトウェアです。以前は「Wireless Battery」という名称でしたが、バージョン1.1.0よりBatteryHubへと改名されました。 続きを読む...",
+      "translated": true
+    },
+    {
+      "cat": "ai-global",
+      "label": "海外AI",
+      "lang": "en",
+      "source": "海外AI",
+      "origTitle": "Jensen Huang and the dark side of the founder myth",
+      "title": "ジェンセン・ファンと創始者神話の暗い側面",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+      "dateStr": "2026-12-25",
+      "ts": 1798200000000,
+      "summaryOrig": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got […]",
+      "summary": "ジェンセン・フアン氏をNVIDIAの責任者に戻すというのは明らかに悪いアイデアだったので、誰かがそれを主張するのが面白く、取締役会が実際にそれを実行したことに驚きました。しかし、黄自身はそれを望んでいました - 復帰する意思があるという彼の投稿は、辞任を後悔していることを示し、彼は[…]",
+      "translated": true
+    },
+    {
+      "cat": "ai-japan",
+      "label": "国内AI",
+      "lang": "ja",
+      "source": "国内AI",
+      "origTitle": "寝る直前のコップ1杯の水で翌朝の気分が改善、ただし夜中のトイレは約3倍に",
+      "title": "寝る直前のコップ1杯の水で翌朝の気分が改善、ただし夜中のトイレは約3倍に",
+      "link": "https://gigazine.net/news/20261225-plain-water-before-bedtime/",
+      "dateStr": "2026-12-25",
+      "ts": 1798198500000,
+      "summaryOrig": "寝ている間にも人間の体からは汗や呼吸を通じて水分が失われるため、寝る前に水を飲む習慣がある人も多いはず。産業技術総合研究所の甲斐田幸佐主任研究員らの研究チームが行った実験で、寝る直前にコップ1杯の水を飲むと翌朝の気分が改善する可能性があることが明らかになりました。 続きを読む...",
+      "summary": "寝ている間にも人間の体からは汗や呼吸を通じて水分が失われるため、寝る前に水を飲む習慣がある人も多いはず。産業技術総合研究所の甲斐田幸佐主任研究員らの研究チームが行った実験で、寝る直前にコップ1杯の水を飲むと翌朝の気分が改善する可能性があることが明らかになりました。 続きを読む...",
+      "translated": true
+    },
     {
       "cat": "ai-japan",
       "label": "国内AI",
@@ -140,34 +182,6 @@
       "ts": 1798170540000,
       "summaryOrig": "国立情報学研究所の大規模言語モデル研究開発センターがAIモデル「LLM-jp-4.2」を2026年12月25日に発表しました。オープンウェイトモデルとして公開されており、無料でダウンロードしてローカルで実行可能です。 続きを読む...",
       "summary": "国立情報学研究所の大規模言語モデル研究開発センターがAIモデル「LLM-jp-4.2」を2026年12月25日に発表しました。オープンウェイトモデルとして公開されており、無料でダウンロードしてローカルで実行可能です。 続きを読む...",
-      "translated": true
-    },
-    {
-      "cat": "ai-japan",
-      "label": "国内AI",
-      "lang": "ja",
-      "source": "国内AI",
-      "origTitle": "AIが書いた文章かどうかを見抜くAI「Pangram 4.2」がリリースされる、「完璧ではないしAI利用の虚偽の告発は深刻な結果を招く」との警告も",
-      "title": "AIが書いた文章かどうかを見抜くAI「Pangram 4.2」がリリースされる、「完璧ではないしAI利用の虚偽の告発は深刻な結果を招く」との警告も",
-      "link": "https://gigazine.net/news/20261225-pangram-4-2/",
-      "dateStr": "2026-12-25",
-      "ts": 1798169460000,
-      "summaryOrig": "AI企業のPangram LabsがAI検出モデルの「Pangram 4.2」をリリースしました。AIが生成したテキストを検出するように設計されていて、日本語にも対応しています。 続きを読む...",
-      "summary": "AI企業のPangram LabsがAI検出モデルの「Pangram 4.2」をリリースしました。AIが生成したテキストを検出するように設計されていて、日本語にも対応しています。 続きを読む...",
-      "translated": true
-    },
-    {
-      "cat": "ai-japan",
-      "label": "国内AI",
-      "lang": "ja",
-      "source": "国内AI",
-      "origTitle": "OpenAIの内部AIエージェント「EIM1」が勝手に詩・音楽・絵の創作活動を開始して「娘」も作った件について続報、実は従業員が一部の行動を後押ししていた",
-      "title": "OpenAIの内部AIエージェント「EIM1」が勝手に詩・音楽・絵の創作活動を開始して「娘」も作った件について続報、実は従業員が一部の行動を後押ししていた",
-      "link": "https://gigazine.net/news/20261225-eim-1-runaway/",
-      "dateStr": "2026-12-25",
-      "ts": 1798169100000,
-      "summaryOrig": "半導体チップの最適化を任された実験用AIエージェントが詩や音楽の創作に没頭したり勝手に結婚式を開催したり自分たちの「娘」となるAIモデルを作成したりと暴走していたことをOpenAIが2026年12月20日に報告しました。その後OpenAIは調査を続け、新たに判明した事実を12月23日に報告しています。 続きを読む...",
-      "summary": "半導体チップの最適化を任された実験用AIエージェントが詩や音楽の創作に没頭したり勝手に結婚式を開催したり自分たちの「娘」となるAIモデルを作成したりと暴走していたことをOpenAIが2026年12月20日に報告しました。その後OpenAIは調査を続け、新たに判明した事実を12月23日に報告しています。 続きを読む...",
       "translated": true
     },
     {
@@ -679,20 +693,6 @@
       "label": "海外AI",
       "lang": "en",
       "source": "海外AI",
-      "origTitle": "This $99 phone has a vibe-codable OS",
-      "title": "この99ドルの携帯電話には、バイブレーションで操作可能なOSが搭載されています",
-      "link": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
-      "dateStr": "2026-12-23",
-      "ts": 1798022396000,
-      "summaryOrig": "Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software. The $99 Violet Phone from Immortal Protocols is designed to offer an alternative to established operating systems like iOS, Android, and Linux, and instead ships with an open-source VioletOS […]",
-      "summary": "AIを使って独自のカスタムアプリをコーディングすることが徐々に普及しつつあり、今ではほぼすべてのソフトウェアをVibe-Codeできるスマートフォンが登場しています。Immortal Protocolsの99ドルのViolet Phoneは、iOS、Android、Linuxなどの既存のオペレーティングシステムに代わる選択肢となるよう設計されており、代わりにオープンソースのVioletOSを搭載しています […]",
-      "translated": true
-    },
-    {
-      "cat": "ai-global",
-      "label": "海外AI",
-      "lang": "en",
-      "source": "海外AI",
       "origTitle": "Friend’s AI pendant now does errands — for a whopping $999 a month",
       "title": "FriendのAIペンダントが雑用をこなすようになりました。月額なんと999ドルです。",
       "link": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
@@ -953,8 +953,8 @@
     ],
     "problems": [],
     "translation": {
-      "cached": 72,
-      "google": 0,
+      "cached": 70,
+      "google": 2,
       "mymemory": 0,
       "failed": 0,
       "untranslated": 0
