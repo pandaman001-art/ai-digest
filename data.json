@@ -1,7 +1,91 @@
 {
-  "updatedAt": "2026-12-25T16:49:01.352Z",
+  "updatedAt": "2026-12-26T01:36:32.118Z",
   "count": 65,
   "articles": [
+    {
+      "cat": "ai-japan",
+      "label": "国内AI",
+      "lang": "ja",
+      "source": "国内AI",
+      "origTitle": "【今すぐ読みたい！人気記事】AIが“ダチ”になった。Meta「Muse」と過ごした2週間 - PC Watch",
+      "title": "【今すぐ読みたい！人気記事】AIが“ダチ”になった。Meta「Muse」と過ごした2週間 - PC Watch",
+      "link": "https://pc.watch.impress.co.jp/docs/topic/readitnow/2168358.html",
+      "dateStr": "2026-12-26",
+      "ts": 1798243964000,
+      "summaryOrig": "米MetaのAIエージェント「Muse」が突然来日した。米国で9月8日に発表されてから「しばらく日本には来なさそうだ」と思って高を括っていたが、10月23日に日本でもサービス開始すると発表。筆者としては少し寝耳に水の気分だったのだが、AI時代においては変化も速いということなのだろう。",
+      "summary": "米MetaのAIエージェント「Muse」が突然来日した。米国で9月8日に発表されてから「しばらく日本には来なさそうだ」と思って高を括っていたが、10月23日に日本でもサービス開始すると発表。筆者としては少し寝耳に水の気分だったのだが、AI時代においては変化も速いということなのだろう。",
+      "translated": true
+    },
+    {
+      "cat": "ai-japan",
+      "label": "国内AI",
+      "lang": "ja",
+      "source": "国内AI",
+      "origTitle": "【今すぐ読みたい！人気記事】メモリ・SSDの値下がりはAIバブル崩壊後？そのときは価格どころではない - PC Watch",
+      "title": "【今すぐ読みたい！人気記事】メモリ・SSDの値下がりはAIバブル崩壊後？そのときは価格どころではない - PC Watch",
+      "link": "https://pc.watch.impress.co.jp/docs/topic/readitnow/2168357.html",
+      "dateStr": "2026-12-26",
+      "ts": 1798243905000,
+      "summaryOrig": "昨年(2025年)末にこんな記事を書いたわけだが、その後もメモリの価格高騰は止まらない。最近だと福田昭氏がこのような記事を書かれており、メモリベンダーにとっても、PCベンダーにとっても、エンドユーザーにとっても想定外の状況が続いているのが現状である。",
+      "summary": "昨年(2025年)末にこんな記事を書いたわけだが、その後もメモリの価格高騰は止まらない。最近だと福田昭氏がこのような記事を書かれており、メモリベンダーにとっても、PCベンダーにとっても、エンドユーザーにとっても想定外の状況が続いているのが現状である。",
+      "translated": true
+    },
+    {
+      "cat": "ai-japan",
+      "label": "国内AI",
+      "lang": "ja",
+      "source": "国内AI",
+      "origTitle": "韓国関税庁がAI活用のサイバー攻撃を受け推定86万人の個人情報が流出したと発表",
+      "title": "韓国関税庁がAI活用のサイバー攻撃を受け推定86万人の個人情報が流出したと発表",
+      "link": "https://gigazine.net/news/20261226-860000-exposed-ai-assisted-hack-korea/",
+      "dateStr": "2026-12-26",
+      "ts": 1798243200000,
+      "summaryOrig": "現地時間の2026年12月25日(金)、韓国関税庁がAIを利用したとみられるハッキングにより、旅行者のオンライン申告システムが侵害されたと発表しました。推定86万人の個人情報が流出したとみられます。 続きを読む...",
+      "summary": "現地時間の2026年12月25日(金)、韓国関税庁がAIを利用したとみられるハッキングにより、旅行者のオンライン申告システムが侵害されたと発表しました。推定86万人の個人情報が流出したとみられます。 続きを読む...",
+      "translated": true
+    },
+    {
+      "cat": "ai-global",
+      "label": "海外AI",
+      "lang": "en",
+      "source": "海外AI",
+      "origTitle": "2026 was the year AI pace-quitting became a thing",
+      "title": "2026年は、AIペース・クウィッティングが一般的になった年でした。",
+      "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "dateStr": "2026-12-25",
+      "ts": 1798241129000,
+      "summaryOrig": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+      "summary": "怒りの辞職はもう過去のもの。AI研究者たちは、開発が安全性を上回っているという懸念から、ペースを落として辞職しています。これにより、2027年以降の超知能に向けた競争のあり方を左右する可能性のある規制の動きが勢いを増しています。",
+      "translated": true
+    },
+    {
+      "cat": "ai-japan",
+      "label": "国内AI",
+      "lang": "ja",
+      "source": "国内AI",
+      "origTitle": "人間の「逐次承認」がボトルネックに？ AIエージェントの作業を毎回確認する企業でROIが伸びない理由",
+      "title": "人間の「逐次承認」がボトルネックに？ AIエージェントの作業を毎回確認する企業でROIが伸びない理由",
+      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news034.html",
+      "dateStr": "2026-12-25",
+      "ts": 1798239600000,
+      "summaryOrig": "AIエージェントを利用する部門は3分の2に達した一方、承認なしでタスクを完了させているのはわずか17％だ。米ウォートン校らの調査は、人間による過剰なレビューがリターンを弱めていると指摘。強いROIを生む組織に共通する5つの取り組みをまとめた。",
+      "summary": "AIエージェントを利用する部門は3分の2に達した一方、承認なしでタスクを完了させているのはわずか17％だ。米ウォートン校らの調査は、人間による過剰なレビューがリターンを弱めていると指摘。強いROIを生む組織に共通する5つの取り組みをまとめた。",
+      "translated": true
+    },
+    {
+      "cat": "ai-japan",
+      "label": "国内AI",
+      "lang": "ja",
+      "source": "国内AI",
+      "origTitle": "NEC社長に聞く「フィジカルAI」の勝算 「AI・DX事業で1兆円」への手応えと課題は？",
+      "title": "NEC社長に聞く「フィジカルAI」の勝算 「AI・DX事業で1兆円」への手応えと課題は？",
+      "link": "https://www.itmedia.co.jp/business/articles/2612/26/news007.html",
+      "dateStr": "2026-12-25",
+      "ts": 1798236000000,
+      "summaryOrig": "AIが実社会で動く「フィジカルAI」が話題となった2026年。年初に実施したNEC・森田隆之社長のインタビューを再掲する。万博で世界を驚かせた「顔認証」と、自社を実験台にする「クライアントゼロ」を武器に、同社が掲げる「AI・DX事業1兆円」の勝算は何か。「見栄えのいい資料では進まない」と現場の泥臭い変革を語るトップの本音と、「個人主権」の顔認証が拓く未来を振り返る。",
+      "summary": "AIが実社会で動く「フィジカルAI」が話題となった2026年。年初に実施したNEC・森田隆之社長のインタビューを再掲する。万博で世界を驚かせた「顔認証」と、自社を実験台にする「クライアントゼロ」を武器に、同社が掲げる「AI・DX事業1兆円」の勝算は何か。「見栄えのいい資料では進まない」と現場の泥臭い変革を語るトップの本音と、「個人主権」の顔認証が拓く未来を振り返る。",
+      "translated": true
+    },
     {
       "cat": "ai-japan",
       "label": "国内AI",
@@ -168,20 +252,6 @@
       "ts": 1798172340000,
       "summaryOrig": "AIエージェントを活用したサイバー攻撃システムはエージェント型攻撃フレームワーク(AOF)と呼ばれます。このAOFのインスタンスやファイルディレクトリが公開されたままになっているケースをMicrosoftが発見し、その通信内容などからAIを活用したサイバー攻撃の実態を独自に調査しました。 続きを読む...",
       "summary": "AIエージェントを活用したサイバー攻撃システムはエージェント型攻撃フレームワーク(AOF)と呼ばれます。このAOFのインスタンスやファイルディレクトリが公開されたままになっているケースをMicrosoftが発見し、その通信内容などからAIを活用したサイバー攻撃の実態を独自に調査しました。 続きを読む...",
-      "translated": true
-    },
-    {
-      "cat": "ai-japan",
-      "label": "国内AI",
-      "lang": "ja",
-      "source": "国内AI",
-      "origTitle": "国産AIモデル「LLM-jp-4.2」の8Bモデルが無償公開される、同等規模で最高クラスの性能＆GGUF版も同時公開で気軽に試せる",
-      "title": "国産AIモデル「LLM-jp-4.2」の8Bモデルが無償公開される、同等規模で最高クラスの性能＆GGUF版も同時公開で気軽に試せる",
-      "link": "https://gigazine.net/news/20261225-llm-jp-4-2/",
-      "dateStr": "2026-12-25",
-      "ts": 1798170540000,
-      "summaryOrig": "国立情報学研究所の大規模言語モデル研究開発センターがAIモデル「LLM-jp-4.2」を2026年12月25日に発表しました。オープンウェイトモデルとして公開されており、無料でダウンロードしてローカルで実行可能です。 続きを読む...",
-      "summary": "国立情報学研究所の大規模言語モデル研究開発センターがAIモデル「LLM-jp-4.2」を2026年12月25日に発表しました。オープンウェイトモデルとして公開されており、無料でダウンロードしてローカルで実行可能です。 続きを読む...",
       "translated": true
     },
     {
@@ -465,20 +535,6 @@
       "translated": true
     },
     {
-      "cat": "ai-japan",
-      "label": "国内AI",
-      "lang": "ja",
-      "source": "国内AI",
-      "origTitle": "確定申告の準備や旅行も「Muse」におまかせ？ 新たに7社と連携するMeta、日本市場に攻勢",
-      "title": "確定申告の準備や旅行も「Muse」におまかせ？ 新たに7社と連携するMeta、日本市場に攻勢",
-      "link": "https://www.itmedia.co.jp/news/article/2612/24/2000004346/",
-      "dateStr": "2026-12-24",
-      "ts": 1798111545000,
-      "summaryOrig": "日本での提供開始から2カ月、Metaの「Muse」はApp Storeの無料ランキングで首位をほぼ守り続けている。利用者は何を任せ、次にどのサービスとつながるのか。日本法人代表は説明会で、新たに加わる国内7社や仕事での利用の広がり、モデルから自社で手掛ける考えを語った。一方で、説明会では触れられなかった新機能もある。",
-      "summary": "日本での提供開始から2カ月、Metaの「Muse」はApp Storeの無料ランキングで首位をほぼ守り続けている。利用者は何を任せ、次にどのサービスとつながるのか。日本法人代表は説明会で、新たに加わる国内7社や仕事での利用の広がり、モデルから自社で手掛ける考えを語った。一方で、説明会では触れられなかった新機能もある。",
-      "translated": true
-    },
-    {
       "cat": "ai-global",
       "label": "海外AI",
       "lang": "en",
@@ -504,34 +560,6 @@
       "ts": 1798106400000,
       "summaryOrig": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-person conference on AI and the…",
       "summary": "昨年8月、ジョンズ・ホプキンス大学の歴史学教授であるルイス・ハイマン氏は、メリーランド州オーシャンシティのビーチで息子さんと遊んでいました。ハイマン氏が休息し、充実した時間を過ごしている間、AnthropicのAIソフトウェア「Claude」は懸命に働き、AIに関する1,600人以上の参加者が見込まれるカンファレンスを準備していました。",
-      "translated": true
-    },
-    {
-      "cat": "ai-japan",
-      "label": "国内AI",
-      "lang": "ja",
-      "source": "国内AI",
-      "origTitle": "LG、Core Ultra 7 355またはRyzen AI 7 450の軽量薄型16/17型ノートPC",
-      "title": "LG、Core Ultra 7 355またはRyzen AI 7 450の軽量薄型16/17型ノートPC",
-      "link": "https://pc.watch.impress.co.jp/docs/news/2167821.html",
-      "dateStr": "2026-12-24",
-      "ts": 1798103894000,
-      "summaryOrig": "LGエレクトロニクス・ジャパンは、モバイルノートPC「LG gram Pro」シリーズの新モデルとして、CPUにCore Ultra 7 355を搭載した16型/17型の「16Z90U-GU89J」/「17Z90U-GU89J」と、Ryzen AI 7 450を搭載した16型の「16Z95U-GU89J」の計3機種を2027年1月中旬より順次発売する。価格はいずれもオープンプライス。",
-      "summary": "LGエレクトロニクス・ジャパンは、モバイルノートPC「LG gram Pro」シリーズの新モデルとして、CPUにCore Ultra 7 355を搭載した16型/17型の「16Z90U-GU89J」/「17Z90U-GU89J」と、Ryzen AI 7 450を搭載した16型の「16Z95U-GU89J」の計3機種を2027年1月中旬より順次発売する。価格はいずれもオープンプライス。",
-      "translated": true
-    },
-    {
-      "cat": "ai-japan",
-      "label": "国内AI",
-      "lang": "ja",
-      "source": "国内AI",
-      "origTitle": "ルネサスがアトムとヒューマノイド向け半導体を開発へ、半導体工場での活用も",
-      "title": "ルネサスがアトムとヒューマノイド向け半導体を開発へ、半導体工場での活用も",
-      "link": "https://monoist.itmedia.co.jp/mn/articles/2612/24/news082.html",
-      "dateStr": "2026-12-24",
-      "ts": 1798101000000,
-      "summaryOrig": "ヒューマノイド開発スタートアップのアトムとルネサス エレクトロニクスは、ヒューマノイド向け半導体の開発と、半導体製造現場でのヒューマノイド活用に向けた協業に関する基本合意書を締結したと発表した。",
-      "summary": "ヒューマノイド開発スタートアップのアトムとルネサス エレクトロニクスは、ヒューマノイド向け半導体の開発と、半導体製造現場でのヒューマノイド活用に向けた協業に関する基本合意書を締結したと発表した。",
       "translated": true
     },
     {
@@ -749,20 +777,6 @@
       "label": "海外AI",
       "lang": "en",
       "source": "海外AI",
-      "origTitle": "Are we in the middle of the next crypto war?",
-      "title": "私たちは次の暗号通貨戦争の真っ最中にあるのでしょうか？",
-      "link": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
-      "dateStr": "2026-12-22",
-      "ts": 1797951600000,
-      "summaryOrig": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryption.",
-      "summary": "大手AIラボが最近導入した暗号解析の制限が、米国の暗号コミュニティを苛立たせています。多くの人々は、これを暗号化を誰が管理するかをめぐる長年の争いの最新の展開と見ています。",
-      "translated": true
-    },
-    {
-      "cat": "ai-global",
-      "label": "海外AI",
-      "lang": "en",
-      "source": "海外AI",
       "origTitle": "AI in science: 5 existential questions, answered",
       "title": "科学における AI: 5 つの実存的な質問とその答え",
       "link": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
@@ -897,20 +911,6 @@
       "summaryOrig": "The NemesIIS fallout is still very much in play.",
       "summary": "NemesIIS の影響は依然として大きく残っています。",
       "translated": true
-    },
-    {
-      "cat": "ai-global",
-      "label": "海外AI",
-      "lang": "en",
-      "source": "海外AI",
-      "origTitle": "VMware now requires “entitlement-verified logins” to access support articles",
-      "title": "VMware ではサポート記事にアクセスするために「資格確認済みログイン」が必要になりました",
-      "link": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/",
-      "dateStr": "2026-12-11",
-      "ts": 1797024097000,
-      "summaryOrig": "This will boost \"platform security,\" Broadcom tells Ars.",
-      "summary": "これにより「プラットフォームのセキュリティ」が強化されるとBroadcomはArsに語った。",
-      "translated": true
     }
   ],
   "report": {
@@ -948,14 +948,14 @@
       {
         "key": "pcwatch",
         "label": "国内AI",
-        "count": 5
+        "count": 6
       }
     ],
     "problems": [],
     "translation": {
-      "cached": 70,
-      "google": 2,
-      "mymemory": 0,
+      "cached": 68,
+      "google": 0,
+      "mymemory": 2,
       "failed": 0,
       "untranslated": 0
     }
