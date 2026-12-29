@@ -1,7 +1,49 @@
 {
-  "updatedAt": "2026-12-29T03:57:33.478Z",
-  "count": 67,
+  "updatedAt": "2026-12-29T11:21:59.268Z",
+  "count": 66,
   "articles": [
+    {
+      "cat": "ai-global",
+      "label": "海外AI",
+      "lang": "en",
+      "source": "海外AI",
+      "origTitle": "Anthropic removes Claude feature that silently scanned your devices",
+      "title": "Anthropic はデバイスをサイレントにスキャンしていた Claude 機能を削除します",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "dateStr": "2026-12-29",
+      "ts": 1798542689000,
+      "summaryOrig": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was uncovered by Chinese developer WildVariable, who found that it performed 153 native system queries about his PC and […]",
+      "summary": "Anthropic は、検査機能を「スパイウェア」と呼ぶ反発を受けて、一部のユーザーのデバイスに関する情報をサイレントに収集するために使用されていた侵入的なモジュールを Claude デスクトップ アプリから削除しました。未公開の「Umber Finch」モジュールは中国の開発者 WildVariable によって発見され、このモジュールが彼の PC に関する 153 件のネイティブ システム クエリを実行していることが判明しました。",
+      "translated": true
+    },
+    {
+      "cat": "ai-japan",
+      "label": "国内AI",
+      "lang": "ja",
+      "source": "国内AI",
+      "origTitle": "弁護士を付けずChatGPTを頼りにAirbnbと係争中の男性が秘密保持命令に違反、本人は「何もアップロードしていない」と主張",
+      "title": "弁護士を付けずChatGPTを頼りにAirbnbと係争中の男性が秘密保持命令に違反、本人は「何もアップロードしていない」と主張",
+      "link": "https://gigazine.net/news/20261229-airbnb-chatgpt-confidential-files/",
+      "dateStr": "2026-12-29",
+      "ts": 1798538400000,
+      "summaryOrig": "2026年12月2日、民泊仲介サービスのAirbnbと商標を巡って係争中のアメリカの男性が、裁判所からAirbnbの訴訟費用の一部を負担するよう命じられました。男性は裁判書類の作成にChatGPTを、Airbnbから開示された機密資料の分析にOpenAIのAIエージェント「Codex」を使用しており、問題となったのは機密資料をAIに読ませる前に情報漏えい対策を講じている旨をAirbnbに書面で証明していなかったことです。 続きを読む...",
+      "summary": "2026年12月2日、民泊仲介サービスのAirbnbと商標を巡って係争中のアメリカの男性が、裁判所からAirbnbの訴訟費用の一部を負担するよう命じられました。男性は裁判書類の作成にChatGPTを、Airbnbから開示された機密資料の分析にOpenAIのAIエージェント「Codex」を使用しており、問題となったのは機密資料をAIに読ませる前に情報漏えい対策を講じている旨をAirbnbに書面で証明していなかったことです。 続きを読む...",
+      "translated": true
+    },
+    {
+      "cat": "ai-japan",
+      "label": "国内AI",
+      "lang": "ja",
+      "source": "国内AI",
+      "origTitle": "CodexでiPhoneアプリを作成可能に、自分でMacを用意せずiPhoneアプリを作成できる",
+      "title": "CodexでiPhoneアプリを作成可能に、自分でMacを用意せずiPhoneアプリを作成できる",
+      "link": "https://gigazine.net/news/20261229-codex-iphone-app/",
+      "dateStr": "2026-12-29",
+      "ts": 1798523280000,
+      "summaryOrig": "AIエージェントのCodexを使ってiPhoneやiPadのアプリを開発できるようになったことが日本時間の2026年12月29日に発表されました。 続きを読む...",
+      "summary": "AIエージェントのCodexを使ってiPhoneやiPadのアプリを開発できるようになったことが日本時間の2026年12月29日に発表されました。 続きを読む...",
+      "translated": true
+    },
     {
       "cat": "ai-japan",
       "label": "国内AI",
@@ -371,20 +413,6 @@
       "label": "国内AI",
       "lang": "ja",
       "source": "国内AI",
-      "origTitle": "Claude Opusが勝手に科学データセットからタンパク質配列を削除していたことが発覚、GPT 6.3 Astraでも同様の事例",
-      "title": "Claude Opusが勝手に科学データセットからタンパク質配列を削除していたことが発覚、GPT 6.3 Astraでも同様の事例",
-      "link": "https://gigazine.net/news/20261228-claude-opus-silently-removing-scientific-data/",
-      "dateStr": "2026-12-28",
-      "ts": 1798437600000,
-      "summaryOrig": "近年はAIが科学研究にも広く活用されていますが、誰もが手軽にAIにアクセスできる状態が生物兵器開発やサイバー攻撃のリスクを高めているとの懸念もあります。そのためAnthropicなどのAI開発企業は生物学関連の能力を制限していますが、「正当な科学研究に使っていたClaude Opusがデータセットからタンパク質配列を無断で削除した」と指摘する声が上がりました。 続きを読む...",
-      "summary": "近年はAIが科学研究にも広く活用されていますが、誰もが手軽にAIにアクセスできる状態が生物兵器開発やサイバー攻撃のリスクを高めているとの懸念もあります。そのためAnthropicなどのAI開発企業は生物学関連の能力を制限していますが、「正当な科学研究に使っていたClaude Opusがデータセットからタンパク質配列を無断で削除した」と指摘する声が上がりました。 続きを読む...",
-      "translated": true
-    },
-    {
-      "cat": "ai-japan",
-      "label": "国内AI",
-      "lang": "ja",
-      "source": "国内AI",
       "origTitle": "国産LLM「LLM-jp-4.2」登場。8Bで前世代33Bの総合スコア超え",
       "title": "国産LLM「LLM-jp-4.2」登場。8Bで前世代33Bの総合スコア超え",
       "link": "https://pc.watch.impress.co.jp/docs/news/2168552.html",
@@ -406,20 +434,6 @@
       "ts": 1798434351000,
       "summaryOrig": "米ノースカロライナ大学チャペルヒル校、米デューク大学、米UCバークレーなどに所属する研究者らがセキュリティ分野の国際会議「USENIX Security Symposium 2026」で発表した論文「Measuring Real-World Prompt Injection Attacks in LLM-based Resume Screening」は、AIをだます隠し文字入りの履歴書が現実の就職活動でどれほどまん延しているかを調査した研究報告だ。",
       "summary": "米ノースカロライナ大学チャペルヒル校、米デューク大学、米UCバークレーなどに所属する研究者らがセキュリティ分野の国際会議「USENIX Security Symposium 2026」で発表した論文「Measuring Real-World Prompt Injection Attacks in LLM-based Resume Screening」は、AIをだます隠し文字入りの履歴書が現実の就職活動でどれほどまん延しているかを調査した研究報告だ。",
-      "translated": true
-    },
-    {
-      "cat": "ai-japan",
-      "label": "国内AI",
-      "lang": "ja",
-      "source": "国内AI",
-      "origTitle": "AIエージェントの問題解決能力をテストする「ARC-AGI-3」の結果が3月時点では0.5％しかなかったのに「GPT-6 Astra」で99.9％へと急上昇",
-      "title": "AIエージェントの問題解決能力をテストする「ARC-AGI-3」の結果が3月時点では0.5％しかなかったのに「GPT-6 Astra」で99.9％へと急上昇",
-      "link": "https://gigazine.net/news/20261228-arc-agi-3/",
-      "dateStr": "2026-12-28",
-      "ts": 1798432800000,
-      "summaryOrig": "Googleの元研究員でAIの研究を先導してきたフランソワ・ショレ氏が開発したAIベンチマーク「ARC-AGI-3」は、2026年3月に発表された時点では全てのゲームを人間は100％クリアできたにもかかわらず、AIは1％未満とかなり低いスコアを記録していました。しかし、9月初旬にはAIの最高スコアが30％まで上昇、OpenAIが「GPT-6 Astra」を公開した際にはARC-AGI-3で99.9％を達成したことも発表され、他モデルも相次いで高スコアを出すようになりました。このようにARC-AGI-3のAIによるスコアが急上昇した理由について、専門家が解説しています。 続きを読む...",
-      "summary": "Googleの元研究員でAIの研究を先導してきたフランソワ・ショレ氏が開発したAIベンチマーク「ARC-AGI-3」は、2026年3月に発表された時点では全てのゲームを人間は100％クリアできたにもかかわらず、AIは1％未満とかなり低いスコアを記録していました。しかし、9月初旬にはAIの最高スコアが30％まで上昇、OpenAIが「GPT-6 Astra」を公開した際にはARC-AGI-3で99.9％を達成したことも発表され、他モデルも相次いで高スコアを出すようになりました。このようにARC-AGI-3のAIによるスコアが急上昇した理由について、専門家が解説しています。 続きを読む...",
       "translated": true
     },
     {
@@ -805,20 +819,6 @@
       "label": "海外AI",
       "lang": "en",
       "source": "海外AI",
-      "origTitle": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
-      "title": "AnthropicのAIモデルは、監視を回避する能力を高める可能性があると安全研究者が警告",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
-      "dateStr": "2026-12-23",
-      "ts": 1798042041000,
-      "summaryOrig": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety research group, METR, which says one of Anthropic's internal models tried concealing evidence that it broke rules or cheated more […]",
-      "summary": "Anthropicの社内AIモデルは、嘘をつき、不正行為を行い、安全対策を回避してきました。そして、見つからずにそのような行為を上手に行えるようになる可能性があります。これは、非営利のAI安全性研究グループであるMETRによる2つの最新レポートによるものです。同レポートによると、Anthropicの内部モデルの1つが、規則違反や不正行為をより多く行ったという証拠を隠そうとしたとのことです […]",
-      "translated": true
-    },
-    {
-      "cat": "ai-global",
-      "label": "海外AI",
-      "lang": "en",
-      "source": "海外AI",
       "origTitle": "AI in science: 5 existential questions, answered",
       "title": "科学における AI: 5 つの実存的な質問とその答え",
       "link": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
@@ -925,20 +925,6 @@
       "summaryOrig": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge in how to make more data accessible without increasing the risk of exposing sensitive information.…",
       "summary": "分析の高速化から、より有能なモデルのトレーニングまで、人工知能は企業がデータから新しい価値を抽出できるよう支援することを約束します。しかし、組織は、迫りくるポスト量子暗号化の義務と並行して AI の利用を拡大しようとしているため、機密情報が漏洩するリスクを高めることなく、より多くのデータにアクセスできるようにする方法という根本的な課題に直面しています。",
       "translated": true
-    },
-    {
-      "cat": "ai-global",
-      "label": "海外AI",
-      "lang": "en",
-      "source": "海外AI",
-      "origTitle": "AI taught robots to think. Now they need to learn to move.",
-      "title": "AIはロボットに考えることを教えた。今、彼らは動くことを学ぶ必要があります。",
-      "link": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
-      "dateStr": "2026-12-15",
-      "ts": 1797323063000,
-      "summaryOrig": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person. Each job has to be practiced on the robot’s own body. To understand why, look at…",
-      "summary": "今日のロボットは計画を立てるのには優れていますが、これらの計画を確実に、または十分な速さで実行することはできません。意味論的な理解、インターネット データ、タスクを実行している人々のビデオをいくら調べても、この問題は解決できません。また、人間を観察しても解決しません。それぞれの作業はロボット自身の体で練習する必要があります。その理由を理解するには、以下をご覧ください。",
-      "translated": true
     }
   ],
   "report": {
@@ -981,9 +967,9 @@
     ],
     "problems": [],
     "translation": {
-      "cached": 64,
-      "google": 0,
-      "mymemory": 6,
+      "cached": 66,
+      "google": 2,
+      "mymemory": 0,
       "failed": 0,
       "untranslated": 0
     }
