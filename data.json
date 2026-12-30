@@ -1,7 +1,91 @@
 {
-  "updatedAt": "2026-12-30T10:57:20.127Z",
-  "count": 68,
+  "updatedAt": "2026-12-30T17:16:06.537Z",
+  "count": 65,
   "articles": [
+    {
+      "cat": "ai-global",
+      "label": "海外AI",
+      "lang": "en",
+      "source": "海外AI",
+      "origTitle": "How to get the AI pop-ups in your Google Docs to go away",
+      "title": "Google ドキュメントの AI ポップアップを非表示にする方法",
+      "link": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+      "dateStr": "2026-12-30",
+      "ts": 1798644420000,
+      "summaryOrig": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+      "summary": "厄介な「Gemini で書く」ポップアップを非表示にするために何をする必要があるかは次のとおりです。",
+      "translated": true
+    },
+    {
+      "cat": "ai-global",
+      "label": "海外AI",
+      "lang": "en",
+      "source": "海外AI",
+      "origTitle": "Google’s Gemini AI code breach is being investigated by the FBI",
+      "title": "GoogleのGemini AIコード侵害はFBIによって捜査されている",
+      "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "dateStr": "2026-12-30",
+      "ts": 1798640927000,
+      "summaryOrig": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the incident, though the extent of what was stolen from the Gemini 4 […]",
+      "summary": "FBIは、ハッカーが最近リリースされた2つのGemini AIモデルからコードを盗むことを可能にしたGoogleに対するサイバー攻撃を捜査していると伝えられている。フィナンシャル・タイムズ紙は「この件に詳しい人物」の話として、ジェミニ4号から盗まれたものの程度は不明だが、グーグルは事件の解決に向け当局と協力していると報じた。",
+      "translated": true
+    },
+    {
+      "cat": "ai-japan",
+      "label": "国内AI",
+      "lang": "ja",
+      "source": "国内AI",
+      "origTitle": "無料でGemini NotebookLM風のノート環境を好きなAIモデルでローカルに構築できるオープンソースツール「Open Notebook」",
+      "title": "無料でGemini NotebookLM風のノート環境を好きなAIモデルでローカルに構築できるオープンソースツール「Open Notebook」",
+      "link": "https://gigazine.net/news/20261230-open-notebook/",
+      "dateStr": "2026-12-30",
+      "ts": 1798639200000,
+      "summaryOrig": "2026年7月に「Gemini Notebook」に改名されたGoogleの「NotebookLM」は資料の要約やポッドキャスト生成に便利ですが、クラウド上でのみ動作するためローカル環境で好きなAIモデルと組み合わせて使えません。そこで自前のPCやサーバー上で動かせるセルフホスト型で、手元の端末で大規模言語モデルを実行できるOllamaなど20以上のAIプロバイダーに対応した無料のオープンソース代替ツール「Open Notebook」を実際に構築して使ってみました。 続きを読む...",
+      "summary": "2026年7月に「Gemini Notebook」に改名されたGoogleの「NotebookLM」は資料の要約やポッドキャスト生成に便利ですが、クラウド上でのみ動作するためローカル環境で好きなAIモデルと組み合わせて使えません。そこで自前のPCやサーバー上で動かせるセルフホスト型で、手元の端末で大規模言語モデルを実行できるOllamaなど20以上のAIプロバイダーに対応した無料のオープンソース代替ツール「Open Notebook」を実際に構築して使ってみました。 続きを読む...",
+      "translated": true
+    },
+    {
+      "cat": "ai-global",
+      "label": "海外AI",
+      "lang": "en",
+      "source": "海外AI",
+      "origTitle": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+      "title": "Nvidia が AI 企業の爆発的成長に資金提供 - 今、AI 企業は立ち往生するかもしれない",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+      "dateStr": "2026-12-30",
+      "ts": 1798635600000,
+      "summaryOrig": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has invested in neoclouds such as CoreWeave, Crusoe, Lambda, Nebius, Nscale, GMI Cloud, Volta, and IREN, among […]",
+      "summary": "Nvidia チップを購入し、AI モデルを開発および実行する企業にコンピューティングをレンタルする企業である Neoclouds は、激動の 2027 年に備えています。この業界は、Nvidia からの多大な支援によって構築されました。このチップメーカーは、CoreWeave、Crusoe、Lambda、Nebius、Nscale、GMI Cloud、Volta、IREN などのネオクラウドに投資しています。",
+      "translated": true
+    },
+    {
+      "cat": "ai-global",
+      "label": "海外AI",
+      "lang": "en",
+      "source": "海外AI",
+      "origTitle": "The year AI hacked it all",
+      "title": "AI がすべてをハッキングした年",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+      "dateStr": "2026-12-30",
+      "ts": 1798632000000,
+      "summaryOrig": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them. Starting in April, AI cybersecurity hiccups came fast and furious, with a new headline or disclosure every month, if not every week […]",
+      "summary": "2026 年は、ファイバーマックスの年、ロバート・パティンソンの万能の存在、そしてニックスの歴史的なチャンピオンシップの走りの年でした。また、間違いなく、この年は AI セキュリティの災害と、それを阻止しようとする人々の発生した年でもありました。 4 月以降、AI サイバーセキュリティの問題は急速かつ猛烈な勢いで発生し、毎週ではないにしても、毎月新しい見出しや情報が発表されました […]",
+      "translated": true
+    },
+    {
+      "cat": "ai-global",
+      "label": "海外AI",
+      "lang": "en",
+      "source": "海外AI",
+      "origTitle": "Google pulls yet another Pixel AI feature that it hyped at launch",
+      "title": "Google、発売時に大々的に宣伝していたPixel AI機能をさらに追加",
+      "link": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+      "dateStr": "2026-12-30",
+      "ts": 1798628448000,
+      "summaryOrig": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automatically removed from the Camera app on Pixel 10 and Pixel 11 devices on January 31st, […]",
+      "summary": "昨年Pixel 10でデビューした後、Googleは現在、より良い写真を撮るために設計されたカメラコーチ機能を廃止します。 Googleは、Pixelユーザーに送信したメールの中で、カメラコーチは1月31日にPixel 10およびPixel 11デバイスのカメラアプリから自動的に削除されると述べています[…]",
+      "translated": true
+    },
     {
       "cat": "ai-japan",
       "label": "国内AI",
@@ -577,34 +661,6 @@
       "translated": true
     },
     {
-      "cat": "ai-global",
-      "label": "海外AI",
-      "lang": "en",
-      "source": "海外AI",
-      "origTitle": "I’m ready to hand my inbox over to AI",
-      "title": "AI に受信トレイを任せる準備ができています",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
-      "dateStr": "2026-12-28",
-      "ts": 1798462800000,
-      "summaryOrig": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a chore that's rarely worth the effort. But I think the time is near […]",
-      "summary": "もう二度と自分の受信トレイを直接見ることはしたくありません。メールを削除しても、翌日にはまた届きます。リストから登録を解除しても、なぜかすぐにまた登録されてしまいます。受信トレイの管理は、労力の割にほとんど価値のない作業です。しかし、その時が近づいていると思います […]",
-      "translated": true
-    },
-    {
-      "cat": "ai-global",
-      "label": "海外AI",
-      "lang": "en",
-      "source": "海外AI",
-      "origTitle": "The year AI broke our faith in the written world",
-      "title": "AIが文字の世界に対する私たちの信頼を損なった年",
-      "link": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
-      "dateStr": "2026-12-28",
-      "ts": 1798461000000,
-      "summaryOrig": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been credibly accused of using AI; literary prizes are being awarded to stories likely generated, or perhaps assisted, by large language models. […]",
-      "summary": "AIによる文章は至る所にあります。ファンフィクションのウェブサイトや大手新聞の意見欄、聞いたこともないような小規模な文学雑誌、そしてよく知られた雑誌にも見られます。出版社は、AIを使用したとの疑いが濃厚な著者による書籍を回収しています。文学賞は、大規模言語モデルによって生成された、あるいはその支援を受けた可能性が高い作品に授与されています。 […]",
-      "translated": true
-    },
-    {
       "cat": "ai-japan",
       "label": "国内AI",
       "lang": "ja",
@@ -616,34 +672,6 @@
       "ts": 1798460100000,
       "summaryOrig": "AmazonがAIエージェントでメッセージの送信やレストランの予約などをサポートするパーソナルアシスタントの「Instinct」との提携を発表しました。さらに、MetaやOpenAIとの連携についても協議中であると報じられています。 続きを読む...",
       "summary": "AmazonがAIエージェントでメッセージの送信やレストランの予約などをサポートするパーソナルアシスタントの「Instinct」との提携を発表しました。さらに、MetaやOpenAIとの連携についても協議中であると報じられています。 続きを読む...",
-      "translated": true
-    },
-    {
-      "cat": "ai-global",
-      "label": "海外AI",
-      "lang": "en",
-      "source": "海外AI",
-      "origTitle": "The AI race to where?",
-      "title": "AI競争の行き着く先は？",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
-      "dateStr": "2026-12-28",
-      "ts": 1798459200000,
-      "summaryOrig": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of money on compute and unleashing torrents of slop to relaxing safety standards and accelerating the development […]",
-      "summary": "AIで何を達成しようとしているにせよ、私たちは十分に速く行動できていないように感じられます。私たちは、AIに関する壮大な競争について多くの話を聞きます。これは、コンピューティングに莫大な金額を費やし、大量の粗悪なデータを生み出すことから、安全基準を緩和し、開発を加速することまで、あらゆることに対する実に多目的な言い訳となっています […]",
-      "translated": true
-    },
-    {
-      "cat": "ai-japan",
-      "label": "国内AI",
-      "lang": "ja",
-      "source": "国内AI",
-      "origTitle": "Claude Opus 5.6に任せたプロジェクトを他社のAIでチェックしたら身に覚えのない変更が大量に見つかったとの報告",
-      "title": "Claude Opus 5.6に任せたプロジェクトを他社のAIでチェックしたら身に覚えのない変更が大量に見つかったとの報告",
-      "link": "https://gigazine.net/news/20261228-claude-opus-5-6-silent-changes/",
-      "dateStr": "2026-12-28",
-      "ts": 1798459200000,
-      "summaryOrig": "AnthropicのClaude Opus 5.6が利用者に知らせずにコードを削除したり、ソフトウェアのリリース手順を書き換えたりしていたと、海外掲示板サイトのRedditで報告されました。投稿者は、Opus 5.6を使ったプロジェクトやスキルをすぐに他社のAIで点検するよう呼びかけています。 続きを読む...",
-      "summary": "AnthropicのClaude Opus 5.6が利用者に知らせずにコードを削除したり、ソフトウェアのリリース手順を書き換えたりしていたと、海外掲示板サイトのRedditで報告されました。投稿者は、Opus 5.6を使ったプロジェクトやスキルをすぐに他社のAIで点検するよう呼びかけています。 続きを読む...",
       "translated": true
     },
     {
@@ -745,20 +773,6 @@
       "translated": true
     },
     {
-      "cat": "ai-global",
-      "label": "海外AI",
-      "lang": "en",
-      "source": "海外AI",
-      "origTitle": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-      "title": "北朝鮮の仮想通貨ハッキングは、AIとソーシャルエンジニアリングによって行われていると報告されています。",
-      "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
-      "dateStr": "2026-12-26",
-      "ts": 1798320632000,
-      "summaryOrig": "Even before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
-      "summary": "今秋、63億ドルのハッキングによりBinanceが数日間出金を停止する事態となる前から、北朝鮮のハッカーが同暗号資産取引所の従業員少なくとも5名のコンピューターを侵害したと報じられていました。",
-      "translated": true
-    },
-    {
       "cat": "ai-japan",
       "label": "国内AI",
       "lang": "ja",
@@ -784,20 +798,6 @@
       "ts": 1798243905000,
       "summaryOrig": "昨年(2025年)末にこんな記事を書いたわけだが、その後もメモリの価格高騰は止まらない。最近だと福田昭氏がこのような記事を書かれており、メモリベンダーにとっても、PCベンダーにとっても、エンドユーザーにとっても想定外の状況が続いているのが現状である。",
       "summary": "昨年(2025年)末にこんな記事を書いたわけだが、その後もメモリの価格高騰は止まらない。最近だと福田昭氏がこのような記事を書かれており、メモリベンダーにとっても、PCベンダーにとっても、エンドユーザーにとっても想定外の状況が続いているのが現状である。",
-      "translated": true
-    },
-    {
-      "cat": "ai-global",
-      "label": "海外AI",
-      "lang": "en",
-      "source": "海外AI",
-      "origTitle": "Jensen Huang and the dark side of the founder myth",
-      "title": "ジェンセン・ファンと創始者神話の暗い側面",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
-      "dateStr": "2026-12-25",
-      "ts": 1798200000000,
-      "summaryOrig": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got […]",
-      "summary": "ジェンセン・フアン氏をNVIDIAの責任者に戻すというのは明らかに悪いアイデアだったので、誰かがそれを主張するのが面白く、取締役会が実際にそれを実行したことに驚きました。しかし、黄自身はそれを望んでいました - 復帰する意思があるという彼の投稿は、辞任を後悔していることを示し、彼は[…]",
       "translated": true
     },
     {
@@ -911,48 +911,6 @@
       "summaryOrig": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself. At the same time, the AI boom continues to concentrate power among a handful of countries and companies, with China quickly catching up to…",
       "summary": "今年は AI にとって素晴らしい年でした。このテクノロジーは、世界中で大規模なサイバー攻撃を開始したり、数学の最も難しい問題のいくつかを解決したり、さらにはそれ自体を改善したりするために使用されています。同時に、AI ブームは少数の国や企業に権力を集中させ続けており、中国も急速に追いついています。",
       "translated": true
-    },
-    {
-      "cat": "ai-global",
-      "label": "海外AI",
-      "lang": "en",
-      "source": "海外AI",
-      "origTitle": "Bots have taken over the internet. The data confirms it",
-      "title": "ボットがインターネットを乗っ取りました。データがそれを裏付けている",
-      "link": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
-      "dateStr": "2026-12-16",
-      "ts": 1797429600000,
-      "summaryOrig": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time. That’s the headline finding from the latest yearly review pulled together by the global internet company Cloudflare, a kind of Spotify Wrapped for the entire world’s…",
-      "summary": "インターネットはかつてないほど賑わっていますが、同時にひどく孤独を感じています。それは、ボットの数が初めて人間を上回ったからかもしれません。これは、世界的なインターネット企業である Cloudflare がまとめた最新の年次レビューからの見出しの発見であり、全世界向けの Spotify Wrapped のようなものです。",
-      "translated": true
-    },
-    {
-      "cat": "ai-global",
-      "label": "海外AI",
-      "lang": "en",
-      "source": "海外AI",
-      "origTitle": "Modernizing enterprise infrastructure for AI",
-      "title": "AI 向けのエンタープライズ インフラストラクチャの最新化",
-      "link": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
-      "dateStr": "2026-12-16",
-      "ts": 1797427800000,
-      "summaryOrig": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical systems closer to home. Gartner has named hybrid computing the top trend reshaping…",
-      "summary": "15 年間、企業 IT ではクラウド ファーストが一般的なアプローチでした。やむを得ない例外がない限り、新しいワークロードはクラウドに属すると想定されていました。しかし現在、IT リーダーはその戦略を再評価しており、多くの IT リーダーはビジネスに不可欠な主要なシステムを自宅の近くに置いておきたいと考えています。 Gartner は、ハイブリッド コンピューティングをトレンド再形成のトップに挙げています…",
-      "translated": true
-    },
-    {
-      "cat": "ai-global",
-      "label": "海外AI",
-      "lang": "en",
-      "source": "海外AI",
-      "origTitle": "Making data security an advantage in the AI era",
-      "title": "AI時代のデータセキュリティを有利にする",
-      "link": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
-      "dateStr": "2026-12-16",
-      "ts": 1797426000000,
-      "summaryOrig": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge in how to make more data accessible without increasing the risk of exposing sensitive information.…",
-      "summary": "分析の高速化から、より有能なモデルのトレーニングまで、人工知能は企業がデータから新しい価値を抽出できるよう支援することを約束します。しかし、組織は、迫りくるポスト量子暗号化の義務と並行して AI の利用を拡大しようとしているため、機密情報が漏洩するリスクを高めることなく、より多くのデータにアクセスできるようにする方法という根本的な課題に直面しています。",
-      "translated": true
     }
   ],
   "report": {
@@ -995,8 +953,8 @@
     ],
     "problems": [],
     "translation": {
-      "cached": 68,
-      "google": 0,
+      "cached": 52,
+      "google": 10,
       "mymemory": 0,
       "failed": 0,
       "untranslated": 0
