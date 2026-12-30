@@ -1,7 +1,21 @@
 {
-  "updatedAt": "2026-12-30T02:08:24.406Z",
+  "updatedAt": "2026-12-30T10:57:20.127Z",
   "count": 68,
   "articles": [
+    {
+      "cat": "ai-japan",
+      "label": "国内AI",
+      "lang": "ja",
+      "source": "国内AI",
+      "origTitle": "Googleが不正アクセスを受けて「Gemini 4 Hydrogen」と「Gemini 4 Carbon」のコードが流出",
+      "title": "Googleが不正アクセスを受けて「Gemini 4 Hydrogen」と「Gemini 4 Carbon」のコードが流出",
+      "link": "https://gigazine.net/news/20261230-google-gemini-attack/",
+      "dateStr": "2026-12-30",
+      "ts": 1798616100000,
+      "summaryOrig": "Googleが不正アクセスを受けてAIモデルの「Gemini 4 Hydrogen」と「Gemini 4 Carbon」のコードが流出したことが明らかになりました。 続きを読む...",
+      "summary": "Googleが不正アクセスを受けてAIモデルの「Gemini 4 Hydrogen」と「Gemini 4 Carbon」のコードが流出したことが明らかになりました。 続きを読む...",
+      "translated": true
+    },
     {
       "cat": "ai-japan",
       "label": "国内AI",
@@ -637,20 +651,6 @@
       "label": "国内AI",
       "lang": "ja",
       "source": "国内AI",
-      "origTitle": "消費者の74％が「AI生成コンテンツを過剰に使うブランド」を避けているが経営者の96％はAI生成コンテンツがブランドイメージに合致していると考えている",
-      "title": "消費者の74％が「AI生成コンテンツを過剰に使うブランド」を避けているが経営者の96％はAI生成コンテンツがブランドイメージに合致していると考えている",
-      "link": "https://gigazine.net/news/20261228-canva-ai-report/",
-      "dateStr": "2026-12-28",
-      "ts": 1798455600000,
-      "summaryOrig": "画像生成AIの普及に伴い、ウェブページや実店舗で一目で「AIで作った宣伝画像」と分かるPOPや看板を目にする機会が増えています。デザインツールを展開するCanvaと市場調査企業のThe Harris Pollが共同実施した調査ではAIによる低品質な宣伝画像がブランドイメージに悪影響を与えている実態が明らかになっています。 続きを読む...",
-      "summary": "画像生成AIの普及に伴い、ウェブページや実店舗で一目で「AIで作った宣伝画像」と分かるPOPや看板を目にする機会が増えています。デザインツールを展開するCanvaと市場調査企業のThe Harris Pollが共同実施した調査ではAIによる低品質な宣伝画像がブランドイメージに悪影響を与えている実態が明らかになっています。 続きを読む...",
-      "translated": true
-    },
-    {
-      "cat": "ai-japan",
-      "label": "国内AI",
-      "lang": "ja",
-      "source": "国内AI",
       "origTitle": "国産LLM「LLM-jp-4.2」登場。8Bで前世代33Bの総合スコア超え",
       "title": "国産LLM「LLM-jp-4.2」登場。8Bで前世代33Bの総合スコア超え",
       "link": "https://pc.watch.impress.co.jp/docs/news/2168552.html",
@@ -995,8 +995,8 @@
     ],
     "problems": [],
     "translation": {
-      "cached": 60,
-      "google": 8,
+      "cached": 68,
+      "google": 0,
       "mymemory": 0,
       "failed": 0,
       "untranslated": 0
