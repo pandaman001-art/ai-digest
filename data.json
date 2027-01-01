@@ -1,7 +1,49 @@
 {
-  "updatedAt": "2026-12-31T17:29:01.703Z",
-  "count": 64,
+  "updatedAt": "2027-01-01T02:03:59.656Z",
+  "count": 63,
   "articles": [
+    {
+      "cat": "ai-japan",
+      "label": "国内AI",
+      "lang": "ja",
+      "source": "国内AI",
+      "origTitle": "図解で分かる「AI変革」のギモン DXとの違い、情シス任せにしない推進体制――まとめてチェック",
+      "title": "図解で分かる「AI変革」のギモン DXとの違い、情シス任せにしない推進体制――まとめてチェック",
+      "link": "https://www.itmedia.co.jp/business/articles/2701/01/news005.html",
+      "dateStr": "2026-12-31",
+      "ts": 1798758000000,
+      "summaryOrig": "AI時代に叫ばれる「AI変革」は、DXとどう違うのでしょうか。情シスに頼らないAI推進体制をどう作ればよいのでしょうか。「AX」のギモンを解説します。",
+      "summary": "AI時代に叫ばれる「AI変革」は、DXとどう違うのでしょうか。情シスに頼らないAI推進体制をどう作ればよいのでしょうか。「AX」のギモンを解説します。",
+      "translated": true
+    },
+    {
+      "cat": "ai-global",
+      "label": "海外AI",
+      "lang": "en",
+      "source": "海外AI",
+      "origTitle": "AI is coming up with math that even experts find strange",
+      "title": "AIは、専門家でさえ奇妙だと思うような数学を生み出している",
+      "link": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "dateStr": "2026-12-31",
+      "ts": 1798745278000,
+      "summaryOrig": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+      "summary": "AIは今、奇妙な新しい種類の数学を含む、独自のアイデアを生み出しつつあるのかもしれません。",
+      "translated": true
+    },
+    {
+      "cat": "ai-global",
+      "label": "海外AI",
+      "lang": "en",
+      "source": "海外AI",
+      "origTitle": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "title": "AIの墓場：失敗に終わったプロジェクトやスタートアップの継続的なリスト",
+      "link": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "dateStr": "2026-12-31",
+      "ts": 1798741800000,
+      "summaryOrig": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+      "summary": "AppleのSiri AIの度重なる遅延から、OpenAIの「スーパーアプリ」の混乱したローンチまで、中止されたり期待外れに終わったりしたAIプロジェクトを見てみましょう。",
+      "translated": true
+    },
     {
       "cat": "ai-japan",
       "label": "国内AI",
@@ -413,20 +455,6 @@
       "label": "国内AI",
       "lang": "ja",
       "source": "国内AI",
-      "origTitle": "AIに任せた業務を誰が監視する？ 企業セキュリティの新たな問題",
-      "title": "AIに任せた業務を誰が監視する？ 企業セキュリティの新たな問題",
-      "link": "https://kn.itmedia.co.jp/kn/article/2612/30/2000004446/",
-      "dateStr": "2026-12-29",
-      "ts": 1798581600000,
-      "summaryOrig": "AIエージェントが支払いや設定変更まで実行するようになると、企業はその判断や操作をどう管理すればいいのか。",
-      "summary": "AIエージェントが支払いや設定変更まで実行するようになると、企業はその判断や操作をどう管理すればいいのか。",
-      "translated": true
-    },
-    {
-      "cat": "ai-japan",
-      "label": "国内AI",
-      "lang": "ja",
-      "source": "国内AI",
       "origTitle": "「Leanで証明済み」というラベルが重大な不備を隠蔽、AnthropicによるClaude執筆の暗号学ノート222件のレビュー内で誇張された主張の最悪な事例10件が明らかに",
       "title": "「Leanで証明済み」というラベルが重大な不備を隠蔽、AnthropicによるClaude執筆の暗号学ノート222件のレビュー内で誇張された主張の最悪な事例10件が明らかに",
       "link": "https://gigazine.net/news/20261230-anthropic-crypto-dump/",
@@ -605,20 +633,6 @@
       "translated": true
     },
     {
-      "cat": "ai-japan",
-      "label": "国内AI",
-      "lang": "ja",
-      "source": "国内AI",
-      "origTitle": "CodexでiPhoneアプリを作成可能に、自分でMacを用意せずiPhoneアプリを作成できる",
-      "title": "CodexでiPhoneアプリを作成可能に、自分でMacを用意せずiPhoneアプリを作成できる",
-      "link": "https://gigazine.net/news/20261229-codex-iphone-app/",
-      "dateStr": "2026-12-29",
-      "ts": 1798523280000,
-      "summaryOrig": "AIエージェントのCodexを使ってiPhoneやiPadのアプリを開発できるようになったことが日本時間の2026年12月29日に発表されました。 続きを読む...",
-      "summary": "AIエージェントのCodexを使ってiPhoneやiPadのアプリを開発できるようになったことが日本時間の2026年12月29日に発表されました。 続きを読む...",
-      "translated": true
-    },
-    {
       "cat": "ai-global",
       "label": "海外AI",
       "lang": "en",
@@ -777,34 +791,6 @@
       "label": "海外AI",
       "lang": "en",
       "source": "海外AI",
-      "origTitle": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-      "title": "Googleは、Geminiが暗号化を弱めるのを防ぐためのガードレールを追加していると述べています",
-      "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
-      "dateStr": "2026-12-27",
-      "ts": 1798399942000,
-      "summaryOrig": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
-      "summary": "テクノロジー企業にとって、安全性の名のもとにAIモデルの機能を制限することは、困難な決断となる可能性があります。",
-      "translated": true
-    },
-    {
-      "cat": "ai-global",
-      "label": "海外AI",
-      "lang": "en",
-      "source": "海外AI",
-      "origTitle": "Asia-Pacific ends 2026 on high cyber alert",
-      "title": "アジア太平洋地域は2026年末をサイバー警戒レベル高で迎える",
-      "link": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
-      "dateStr": "2026-12-27",
-      "ts": 1798390800000,
-      "summaryOrig": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
-      "summary": "アジアでは、AI支援による攻撃の疑いがあるものが中国の決済部門を襲い、一連のデータ侵害により同地域で数百万人の個人情報が危険にさらされたため、2026年の終わりはサイバー攻撃に対する警戒が高まったままとなりました。",
-      "translated": true
-    },
-    {
-      "cat": "ai-global",
-      "label": "海外AI",
-      "lang": "en",
-      "source": "海外AI",
       "origTitle": "AI is giving people an extreme case of future shock",
       "title": "AIは人々に極端な未来ショックをもたらしている",
       "link": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
@@ -929,7 +915,7 @@
       {
         "key": "gigazine",
         "label": "国内AI",
-        "count": 12
+        "count": 11
       },
       {
         "key": "pcwatch",
@@ -939,9 +925,9 @@
     ],
     "problems": [],
     "translation": {
-      "cached": 58,
+      "cached": 56,
       "google": 0,
-      "mymemory": 2,
+      "mymemory": 4,
       "failed": 0,
       "untranslated": 0
     }
