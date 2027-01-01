@@ -1,7 +1,21 @@
 {
-  "updatedAt": "2027-01-01T11:28:16.170Z",
-  "count": 64,
+  "updatedAt": "2027-01-01T17:41:14.715Z",
+  "count": 61,
   "articles": [
+    {
+      "cat": "ai-global",
+      "label": "海外AI",
+      "lang": "en",
+      "source": "海外AI",
+      "origTitle": "Meet the new tech laws of 2027",
+      "title": "2027年の新しいテクノロジー法をご紹介します",
+      "link": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+      "dateStr": "2027-01-01",
+      "ts": 1798808400000,
+      "summaryOrig": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic social media feeds for kids, demands for transparency for frontier AI model companies, and restrictions on how AI […]",
+      "summary": "現在、多くの州のAIおよびソーシャルメディアのユーザーは、オンラインにおけるメンタルヘルスの危険性、エネルギーコストの上昇、開示されていないAIディープフェイクなどを制限することを目的とした新しい規則の下で生活しています。これらの法律には、子ども向けのアルゴリズムに基づくソーシャルメディアフィードの禁止、最先端のAIモデル企業に対する透明性の要求、およびAIの利用方法に関する制限などが含まれます […]",
+      "translated": true
+    },
     {
       "cat": "ai-japan",
       "label": "国内AI",
@@ -563,20 +577,6 @@
       "translated": true
     },
     {
-      "cat": "ai-japan",
-      "label": "国内AI",
-      "lang": "ja",
-      "source": "国内AI",
-      "origTitle": "無料で複数のAIエージェントをローカルPCでチームとして動かせる「OpenBot」、さまざまなAIモデルと接続できセルフホストにも対応",
-      "title": "無料で複数のAIエージェントをローカルPCでチームとして動かせる「OpenBot」、さまざまなAIモデルと接続できセルフホストにも対応",
-      "link": "https://gigazine.net/news/20261229-openbot/",
-      "dateStr": "2026-12-29",
-      "ts": 1798552800000,
-      "summaryOrig": "複数のAIモデルやコーディングエージェントを使い分けているとチャット履歴や作業ファイルが分散し、1つの作業をまとめて進めにくくなります。そこで、ローカルPCでの動作に加え自前サーバーでのセルフホストにも対応し、Codex・Claude Code・Gemini・GrokなどさまざまなAIと接続して複数のエージェントをチームとして動かせる無料アプリが「OpenBot」です。 続きを読む...",
-      "summary": "複数のAIモデルやコーディングエージェントを使い分けているとチャット履歴や作業ファイルが分散し、1つの作業をまとめて進めにくくなります。そこで、ローカルPCでの動作に加え自前サーバーでのセルフホストにも対応し、Codex・Claude Code・Gemini・GrokなどさまざまなAIと接続して複数のエージェントをチームとして動かせる無料アプリが「OpenBot」です。 続きを読む...",
-      "translated": true
-    },
-    {
       "cat": "ai-global",
       "label": "海外AI",
       "lang": "en",
@@ -616,34 +616,6 @@
       "ts": 1798549200000,
       "summaryOrig": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountability and affordability, some of which was connected to fears about AI data centers raising energy rates and tech […]",
       "summary": "民主党は2026年の中間選挙でビッグテックとAI規制について大きな勝負を繰り広げた。 1月3日に彼らはその計画を実行に移すチャンスを得るだろう。選挙では説明責任と手頃な価格に関するメッセージが大半を占め、その一部は AI データセンターによるエネルギー料金とテクノロジーの値上げに対する懸念に関連していました […]",
-      "translated": true
-    },
-    {
-      "cat": "ai-japan",
-      "label": "国内AI",
-      "lang": "ja",
-      "source": "国内AI",
-      "origTitle": "「人間の従業員がいない店舗」での買い物が他人を助けたり寄付したりする意欲を低下させる可能性",
-      "title": "「人間の従業員がいない店舗」での買い物が他人を助けたり寄付したりする意欲を低下させる可能性",
-      "link": "https://gigazine.net/news/20261229-hidden-social-cost-cashierless-stores/",
-      "dateStr": "2026-12-29",
-      "ts": 1798549200000,
-      "summaryOrig": "近年では店舗運営にAIや自動化システムを活用するケースが増えており、ほぼ完全に人間の従業員が排除されている店舗も存在します。ところが、学術誌のJournal of Marketingに掲載された研究では、人間の従業員がいない店舗での買い物が、客に意外な影響をもたらす可能性があることが示されました。 続きを読む...",
-      "summary": "近年では店舗運営にAIや自動化システムを活用するケースが増えており、ほぼ完全に人間の従業員が排除されている店舗も存在します。ところが、学術誌のJournal of Marketingに掲載された研究では、人間の従業員がいない店舗での買い物が、客に意外な影響をもたらす可能性があることが示されました。 続きを読む...",
-      "translated": true
-    },
-    {
-      "cat": "ai-global",
-      "label": "海外AI",
-      "lang": "en",
-      "source": "海外AI",
-      "origTitle": "Anthropic removes Claude feature that silently scanned your devices",
-      "title": "Anthropic はデバイスをサイレントにスキャンしていた Claude 機能を削除します",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-      "dateStr": "2026-12-29",
-      "ts": 1798542689000,
-      "summaryOrig": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was uncovered by Chinese developer WildVariable, who found that it performed 153 native system queries about his PC and […]",
-      "summary": "Anthropic は、検査機能を「スパイウェア」と呼ぶ反発を受けて、一部のユーザーのデバイスに関する情報をサイレントに収集するために使用されていた侵入的なモジュールを Claude デスクトップ アプリから削除しました。未公開の「Umber Finch」モジュールは中国の開発者 WildVariable によって発見され、このモジュールが彼の PC に関する 153 件のネイティブ システム クエリを実行していることが判明しました。",
       "translated": true
     },
     {
@@ -883,20 +855,6 @@
       "summaryOrig": "Nine PBS couldn't access the data after its cloud service provider ghosted it.",
       "summary": "9 つの PBS は、クラウド サービス プロバイダーがデータをゴースト化したため、データにアクセスできなくなりました。",
       "translated": true
-    },
-    {
-      "cat": "ai-global",
-      "label": "海外AI",
-      "lang": "en",
-      "source": "海外AI",
-      "origTitle": "A new era of meaner, stealthier payment card skimming attacks is dawning",
-      "title": "より卑劣でステルスなペイメントカードスキミング攻撃の新時代が幕を開ける",
-      "link": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
-      "dateStr": "2026-12-18",
-      "ts": 1797614632000,
-      "summaryOrig": "A raft of reports document that more than 100 sites have been infected in recent weeks.",
-      "summary": "ここ数週間で 100 以上のサイトが感染したことが多数の報​​告で報告されています。",
-      "translated": true
     }
   ],
   "report": {
@@ -929,7 +887,7 @@
       {
         "key": "gigazine",
         "label": "国内AI",
-        "count": 12
+        "count": 10
       },
       {
         "key": "pcwatch",
@@ -939,9 +897,9 @@
     ],
     "problems": [],
     "translation": {
-      "cached": 60,
+      "cached": 56,
       "google": 0,
-      "mymemory": 0,
+      "mymemory": 2,
       "failed": 0,
       "untranslated": 0
     }
