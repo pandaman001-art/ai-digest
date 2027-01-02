@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-02T10:37:28.125Z",
-  "count": 60,
+  "updatedAt": "2027-01-02T16:32:37.320Z",
+  "count": 59,
   "articles": [
     {
       "cat": "ai-japan",
@@ -392,20 +392,6 @@
       "ts": 1798640927000,
       "summaryOrig": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the incident, though the extent of what was stolen from the Gemini 4 […]",
       "summary": "FBIは、ハッカーが最近リリースされた2つのGemini AIモデルからコードを盗むことを可能にしたGoogleに対するサイバー攻撃を捜査していると伝えられている。フィナンシャル・タイムズ紙は「この件に詳しい人物」の話として、ジェミニ4号から盗まれたものの程度は不明だが、グーグルは事件の解決に向け当局と協力していると報じた。",
-      "translated": true
-    },
-    {
-      "cat": "ai-japan",
-      "label": "国内AI",
-      "lang": "ja",
-      "source": "国内AI",
-      "origTitle": "無料でGemini NotebookLM風のノート環境を好きなAIモデルでローカルに構築できるオープンソースツール「Open Notebook」",
-      "title": "無料でGemini NotebookLM風のノート環境を好きなAIモデルでローカルに構築できるオープンソースツール「Open Notebook」",
-      "link": "https://gigazine.net/news/20261230-open-notebook/",
-      "dateStr": "2026-12-30",
-      "ts": 1798639200000,
-      "summaryOrig": "2026年7月に「Gemini Notebook」に改名されたGoogleの「NotebookLM」は資料の要約やポッドキャスト生成に便利ですが、クラウド上でのみ動作するためローカル環境で好きなAIモデルと組み合わせて使えません。そこで自前のPCやサーバー上で動かせるセルフホスト型で、手元の端末で大規模言語モデルを実行できるOllamaなど20以上のAIプロバイダーに対応した無料のオープンソース代替ツール「Open Notebook」を実際に構築して使ってみました。 続きを読む...",
-      "summary": "2026年7月に「Gemini Notebook」に改名されたGoogleの「NotebookLM」は資料の要約やポッドキャスト生成に便利ですが、クラウド上でのみ動作するためローカル環境で好きなAIモデルと組み合わせて使えません。そこで自前のPCやサーバー上で動かせるセルフホスト型で、手元の端末で大規模言語モデルを実行できるOllamaなど20以上のAIプロバイダーに対応した無料のオープンソース代替ツール「Open Notebook」を実際に構築して使ってみました。 続きを読む...",
       "translated": true
     },
     {
@@ -873,7 +859,7 @@
       {
         "key": "gigazine",
         "label": "国内AI",
-        "count": 10
+        "count": 9
       },
       {
         "key": "pcwatch",
