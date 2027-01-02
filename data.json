@@ -1,7 +1,63 @@
 {
-  "updatedAt": "2027-01-02T02:10:16.626Z",
-  "count": 58,
+  "updatedAt": "2027-01-02T10:37:28.125Z",
+  "count": 60,
   "articles": [
+    {
+      "cat": "ai-japan",
+      "label": "国内AI",
+      "lang": "ja",
+      "source": "国内AI",
+      "origTitle": "Claudeのチャットタイトルや位置情報が外部企業に2年以上にわたって誤送信されていたことが判明",
+      "title": "Claudeのチャットタイトルや位置情報が外部企業に2年以上にわたって誤送信されていたことが判明",
+      "link": "https://gigazine.net/news/20270102-anthropic-data-erroneously-shared/",
+      "dateStr": "2027-01-02",
+      "ts": 1798884420000,
+      "summaryOrig": "AnthropicがClaudeの「チャットタイトル」「ページアドレス」「位置情報」を外部企業のSiftに誤送信していたことを明らかにしました。 続きを読む...",
+      "summary": "AnthropicがClaudeの「チャットタイトル」「ページアドレス」「位置情報」を外部企業のSiftに誤送信していたことを明らかにしました。 続きを読む...",
+      "translated": true
+    },
+    {
+      "cat": "ai-japan",
+      "label": "国内AI",
+      "lang": "ja",
+      "source": "国内AI",
+      "origTitle": "あなたの子どもはオープンソースAIのハッカーですか？",
+      "title": "あなたの子どもはオープンソースAIのハッカーですか？",
+      "link": "https://gigazine.net/news/20270102-opensource-ai-hacker/",
+      "dateStr": "2027-01-02",
+      "ts": 1798884000000,
+      "summaryOrig": "AIを取り巻く現代の問題を風刺した、「子どもがオープンソースAIハッカーになる兆候」をまとめた「Is your son an open source AI hacker？(あなたの息子はオープンソースAIのハッカーですか？)」というサイトが話題を集めています。 続きを読む...",
+      "summary": "AIを取り巻く現代の問題を風刺した、「子どもがオープンソースAIハッカーになる兆候」をまとめた「Is your son an open source AI hacker？(あなたの息子はオープンソースAIのハッカーですか？)」というサイトが話題を集めています。 続きを読む...",
+      "translated": true
+    },
+    {
+      "cat": "ai-japan",
+      "label": "国内AI",
+      "lang": "ja",
+      "source": "国内AI",
+      "origTitle": "動画を入力するだけで3Dモデルを作れるAIシステム「SceneAnything」をNVIDIAが発表、Blenderで編集可能で人間や景色や動くものにも対応",
+      "title": "動画を入力するだけで3Dモデルを作れるAIシステム「SceneAnything」をNVIDIAが発表、Blenderで編集可能で人間や景色や動くものにも対応",
+      "link": "https://gigazine.net/news/20270102-nvidia-3d-sceneanything/",
+      "dateStr": "2027-01-02",
+      "ts": 1798880880000,
+      "summaryOrig": "NVIDIAが3Dシーン作成用のAIシステム「SceneAnything」を発表しました。動画を入力することで風景や人物などをBlenderで操作可能な3Dモデルに変換することが可能です。 続きを読む...",
+      "summary": "NVIDIAが3Dシーン作成用のAIシステム「SceneAnything」を発表しました。動画を入力することで風景や人物などをBlenderで操作可能な3Dモデルに変換することが可能です。 続きを読む...",
+      "translated": true
+    },
+    {
+      "cat": "ai-japan",
+      "label": "国内AI",
+      "lang": "ja",
+      "source": "国内AI",
+      "origTitle": "AIボイスレコーダーのPlaudに不正アクセス、録音データ・文字起こし・AI要約が流出か",
+      "title": "AIボイスレコーダーのPlaudに不正アクセス、録音データ・文字起こし・AI要約が流出か",
+      "link": "https://gigazine.net/news/20270102-plaud-hacker-accessed-private-recordings-conversations/",
+      "dateStr": "2027-01-02",
+      "ts": 1798873920000,
+      "summaryOrig": "AIボイスレコーダーの「Plaud」が、不正アクセスにより一部録音データが流出した可能性があると発表しました。 続きを読む...",
+      "summary": "AIボイスレコーダーの「Plaud」が、不正アクセスにより一部録音データが流出した可能性があると発表しました。 続きを読む...",
+      "translated": true
+    },
     {
       "cat": "ai-japan",
       "label": "国内AI",
@@ -392,34 +448,6 @@
       "ts": 1798628448000,
       "summaryOrig": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automatically removed from the Camera app on Pixel 10 and Pixel 11 devices on January 31st, […]",
       "summary": "昨年Pixel 10でデビューした後、Googleは現在、より良い写真を撮るために設計されたカメラコーチ機能を廃止します。 Googleは、Pixelユーザーに送信したメールの中で、カメラコーチは1月31日にPixel 10およびPixel 11デバイスのカメラアプリから自動的に削除されると述べています[…]",
-      "translated": true
-    },
-    {
-      "cat": "ai-japan",
-      "label": "国内AI",
-      "lang": "ja",
-      "source": "国内AI",
-      "origTitle": "Googleが不正アクセスを受けて「Gemini 4 Hydrogen」と「Gemini 4 Carbon」のコードが流出",
-      "title": "Googleが不正アクセスを受けて「Gemini 4 Hydrogen」と「Gemini 4 Carbon」のコードが流出",
-      "link": "https://gigazine.net/news/20261230-google-gemini-attack/",
-      "dateStr": "2026-12-30",
-      "ts": 1798616100000,
-      "summaryOrig": "Googleが不正アクセスを受けてAIモデルの「Gemini 4 Hydrogen」と「Gemini 4 Carbon」のコードが流出したことが明らかになりました。 続きを読む...",
-      "summary": "Googleが不正アクセスを受けてAIモデルの「Gemini 4 Hydrogen」と「Gemini 4 Carbon」のコードが流出したことが明らかになりました。 続きを読む...",
-      "translated": true
-    },
-    {
-      "cat": "ai-japan",
-      "label": "国内AI",
-      "lang": "ja",
-      "source": "国内AI",
-      "origTitle": "一部のオープンウェイトAIのダウンロードに氏名や電話番号の登録を義務付ける「TRACE法案」に反対の声",
-      "title": "一部のオープンウェイトAIのダウンロードに氏名や電話番号の登録を義務付ける「TRACE法案」に反対の声",
-      "link": "https://gigazine.net/news/20261230-trace-act-open-ai-models/",
-      "dateStr": "2026-12-30",
-      "ts": 1798592400000,
-      "summaryOrig": "中国企業などが開発した一部のAIモデルをダウンロードする際に個人情報の登録を義務付ける「TRACE法案」がアメリカ議会下院に提出されました。AIモデルの自由な利用や改良を支援する団体「OSAI Defense」は、匿名での研究が難しくなる上、アメリカの開発者が作った改良版にまで規制が及ぶとして反対を呼びかけています。 続きを読む...",
-      "summary": "中国企業などが開発した一部のAIモデルをダウンロードする際に個人情報の登録を義務付ける「TRACE法案」がアメリカ議会下院に提出されました。AIモデルの自由な利用や改良を支援する団体「OSAI Defense」は、匿名での研究が難しくなる上、アメリカの開発者が作った改良版にまで規制が及ぶとして反対を呼びかけています。 続きを読む...",
       "translated": true
     },
     {
@@ -845,7 +873,7 @@
       {
         "key": "gigazine",
         "label": "国内AI",
-        "count": 8
+        "count": 10
       },
       {
         "key": "pcwatch",
@@ -855,9 +883,9 @@
     ],
     "problems": [],
     "translation": {
-      "cached": 50,
+      "cached": 56,
       "google": 0,
-      "mymemory": 6,
+      "mymemory": 0,
       "failed": 0,
       "untranslated": 0
     }
