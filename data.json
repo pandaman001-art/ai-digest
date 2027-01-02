@@ -1,7 +1,77 @@
 {
-  "updatedAt": "2027-01-01T17:41:14.715Z",
-  "count": 61,
+  "updatedAt": "2027-01-02T02:10:16.626Z",
+  "count": 58,
   "articles": [
+    {
+      "cat": "ai-japan",
+      "label": "国内AI",
+      "lang": "ja",
+      "source": "国内AI",
+      "origTitle": "膨らむ“AIコスト“にご用心 「4つの問い」で分かるAI投資の判断軸とは",
+      "title": "膨らむ“AIコスト“にご用心 「4つの問い」で分かるAI投資の判断軸とは",
+      "link": "https://www.itmedia.co.jp/business/articles/2701/02/news002.html",
+      "dateStr": "2027-01-01",
+      "ts": 1798844400000,
+      "summaryOrig": "ビジネスを支えるAIへの投資をどう判断すればよいのか。実は、AI投資は「4つの問い」で整理できる。AIの価値や成果をつぶさない、投資の鍵とは。",
+      "summary": "ビジネスを支えるAIへの投資をどう判断すればよいのか。実は、AI投資は「4つの問い」で整理できる。AIの価値や成果をつぶさない、投資の鍵とは。",
+      "translated": true
+    },
+    {
+      "cat": "ai-global",
+      "label": "海外AI",
+      "lang": "en",
+      "source": "海外AI",
+      "origTitle": "Plaud says a hacker may have accessed your private recordings and conversations",
+      "title": "Plaudによると、ハッカーがあなたの非公開の録音や会話にアクセスした可能性があるとのことです",
+      "link": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "dateStr": "2027-01-01",
+      "ts": 1798837711000,
+      "summaryOrig": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data. Plaud is one of the most popular brands of standalone […]",
+      "summary": "Plaud AIボイスレコーダーで誰かに録音されたことはありますか？ハッカーが、あなたが発言した内容の完全な録音、文字起こし、および/またはAIによる要約を入手している可能性があります。Plaudは先頃、ハッカーが実際にデータにアクセスしたデータ侵害を発表しました。Plaudは、スタンドアロンの […] の中で最も人気のあるブランドの1つです。",
+      "translated": true
+    },
+    {
+      "cat": "ai-japan",
+      "label": "国内AI",
+      "lang": "ja",
+      "source": "国内AI",
+      "origTitle": "2027年を“AI実装元年”にできるか否かの分かれ道とは",
+      "title": "2027年を“AI実装元年”にできるか否かの分かれ道とは",
+      "link": "https://atmarkit.itmedia.co.jp/ait/articles/2701/02/news005.html",
+      "dateStr": "2027-01-01",
+      "ts": 1798833600000,
+      "summaryOrig": "生成AIやAIエージェントが急速に浸透する一方、実務上のさまざまな課題が噴出した2026年。テクノロジーに対する期待と懸念が交錯する中、2027年は何を目指すべきなのでしょうか。",
+      "summary": "生成AIやAIエージェントが急速に浸透する一方、実務上のさまざまな課題が噴出した2026年。テクノロジーに対する期待と懸念が交錯する中、2027年は何を目指すべきなのでしょうか。",
+      "translated": true
+    },
+    {
+      "cat": "ai-global",
+      "label": "海外AI",
+      "lang": "en",
+      "source": "海外AI",
+      "origTitle": "How to regain control of your feed if you’re sticking with social media",
+      "title": "ソーシャルメディアを使い続ける場合、フィードのコントロールを取り戻す方法",
+      "link": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+      "dateStr": "2027-01-01",
+      "ts": 1798826400000,
+      "summaryOrig": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
+      "summary": "ソーシャルメディアをやめるのは、言うは易く行うは難しです。しかし、フィードにうんざりしているものの、ソーシャルメディアを完全にやめる覚悟ができていない場合は、フィードを取り戻し、再び自分に役立つようにするための措置を講じることができます。",
+      "translated": true
+    },
+    {
+      "cat": "ai-global",
+      "label": "海外AI",
+      "lang": "en",
+      "source": "海外AI",
+      "origTitle": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+      "title": "Anthropic社は、チャットおよび位置情報データを「意図せず」第三者に送信したと述べています",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "dateStr": "2027-01-01",
+      "ts": 1798822607000,
+      "summaryOrig": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and we shouldn't have sent it,\" as reported earlier by Axios and Business Insider. Sift's website says it […]",
+      "summary": "Anthropicは、Claudeのチャットタイトルと位置データを、サードパーティの不正防止プラットフォームであるSiftに2年以上「意図せず」送信していたと述べました。金曜日のアップデートで、Anthropicは「Siftはこれらすべてのデータを必要としておらず、当社はそれらを送信すべきではなかった」と述べました。これはAxiosとBusiness Insiderが先に報じたものです。Siftのウェブサイトによると、[…]",
+      "translated": true
+    },
     {
       "cat": "ai-global",
       "label": "海外AI",
@@ -437,34 +507,6 @@
       "translated": true
     },
     {
-      "cat": "ai-japan",
-      "label": "国内AI",
-      "lang": "ja",
-      "source": "国内AI",
-      "origTitle": "結局、「M365 Copilot」は元が取れるのか？ 2026年によく読まれた「大企業のAI活用」記事10本【年間ランキング】",
-      "title": "結局、「M365 Copilot」は元が取れるのか？ 2026年によく読まれた「大企業のAI活用」記事10本【年間ランキング】",
-      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/29/news010.html",
-      "dateStr": "2026-12-29",
-      "ts": 1798585200000,
-      "summaryOrig": "生成AIの費用対効果をどのように説明し、AIエージェントに何を任せるのか――。「ITmedia エンタープライズ」で2026年によく読まれた大企業のAI活用の記事トップ10から、AIを前提として業務プロセスや組織の在り方を見直す企業の動きを振り返ります。",
-      "summary": "生成AIの費用対効果をどのように説明し、AIエージェントに何を任せるのか――。「ITmedia エンタープライズ」で2026年によく読まれた大企業のAI活用の記事トップ10から、AIを前提として業務プロセスや組織の在り方を見直す企業の動きを振り返ります。",
-      "translated": true
-    },
-    {
-      "cat": "ai-japan",
-      "label": "国内AI",
-      "lang": "ja",
-      "source": "国内AI",
-      "origTitle": "AIに写真を見せるだけで患者の死亡リスクを予測できるとの研究結果",
-      "title": "AIに写真を見せるだけで患者の死亡リスクを予測できるとの研究結果",
-      "link": "https://gigazine.net/news/20261230-ai-predict-risk-of-death/",
-      "dateStr": "2026-12-29",
-      "ts": 1798585200000,
-      "summaryOrig": "ベテランの医師は患者を見ただけで直感から重症かどうか判断できることがあるそうです。新たに、直感ではなく機械学習で患者の重症度を評価する手法が考案されました。 続きを読む...",
-      "summary": "ベテランの医師は患者を見ただけで直感から重症かどうか判断できることがあるそうです。新たに、直感ではなく機械学習で患者の重症度を評価する手法が考案されました。 続きを読む...",
-      "translated": true
-    },
-    {
       "cat": "ai-global",
       "label": "海外AI",
       "lang": "en",
@@ -476,34 +518,6 @@
       "ts": 1798584281000,
       "summaryOrig": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times. In a recording obtained by the paper, he said, \"We're such retards. Humans are so […]",
       "summary": "Meta社のAI責任者である29歳のAlexandr Wang氏は、今年のプライベートイベントでスタートアップ創業者の部屋で、同氏や他の企業が開発しているAIは、ある時点で「明らかに」自社の能力を上回るだろうと語った、とニューヨーク・タイムズ紙が報じた。同紙が入手した録音の中で、彼はこう語った、「私たちはとても遅れている。人間はとても遅れている […]",
-      "translated": true
-    },
-    {
-      "cat": "ai-japan",
-      "label": "国内AI",
-      "lang": "ja",
-      "source": "国内AI",
-      "origTitle": "Googleにサイバー攻撃 主力AIモデル「Gemini 4」2種のコードが流出",
-      "title": "Googleにサイバー攻撃 主力AIモデル「Gemini 4」2種のコードが流出",
-      "link": "https://www.itmedia.co.jp/news/article/2612/30/2000004477/",
-      "dateStr": "2026-12-29",
-      "ts": 1798583371000,
-      "summaryOrig": "Googleは、サイバー攻撃で主力AIモデル「Gemini 4 Hydrogen」と「Gemini 4 Carbon」のコードが流出したと発表した。攻撃者は12月24?25日に従業員の認証情報に関わる脆弱性を悪用し、独立したテスト環境に侵入した。モデルの重みの有無は不明だが、顧客データや一般サービスへの影響はないとしている。",
-      "summary": "Googleは、サイバー攻撃で主力AIモデル「Gemini 4 Hydrogen」と「Gemini 4 Carbon」のコードが流出したと発表した。攻撃者は12月24?25日に従業員の認証情報に関わる脆弱性を悪用し、独立したテスト環境に侵入した。モデルの重みの有無は不明だが、顧客データや一般サービスへの影響はないとしている。",
-      "translated": true
-    },
-    {
-      "cat": "ai-japan",
-      "label": "国内AI",
-      "lang": "ja",
-      "source": "国内AI",
-      "origTitle": "「Leanで証明済み」というラベルが重大な不備を隠蔽、AnthropicによるClaude執筆の暗号学ノート222件のレビュー内で誇張された主張の最悪な事例10件が明らかに",
-      "title": "「Leanで証明済み」というラベルが重大な不備を隠蔽、AnthropicによるClaude執筆の暗号学ノート222件のレビュー内で誇張された主張の最悪な事例10件が明らかに",
-      "link": "https://gigazine.net/news/20261230-anthropic-crypto-dump/",
-      "dateStr": "2026-12-29",
-      "ts": 1798581600000,
-      "summaryOrig": "2026年12月、AnthropicはClaudeによって作成された222件の暗号および数学に関する研究ノートを公開しました。公開されたノートの多くはLean 4による形式証明を伴っており、内容は「Goldreichのone-way functionからの公開鍵暗号」や「NISTのML-DSA標準に対するマシンコードセキュリティ証明」など多岐に渡ります。しかしながらSymbolic Softwareによる詳細な調査の結果、使われた形式証明の多くが実世界のセキュリティ保証とはかけ離れた「Verification Facade(証明の対象となるモデルと実際のコードが食い違い「形式検証済み」というラベルだけが先行してしまう状態)」や「Verification Theatre(検証や確認を行っているように見える仕組みがあるにもかかわらず実質的な安全性や正確性の担保になっていない状態)」と呼べる状態",
-      "summary": "2026年12月、AnthropicはClaudeによって作成された222件の暗号および数学に関する研究ノートを公開しました。公開されたノートの多くはLean 4による形式証明を伴っており、内容は「Goldreichのone-way functionからの公開鍵暗号」や「NISTのML-DSA標準に対するマシンコードセキュリティ証明」など多岐に渡ります。しかしながらSymbolic Softwareによる詳細な調査の結果、使われた形式証明の多くが実世界のセキュリティ保証とはかけ離れた「Verification Facade(証明の対象となるモデルと実際のコードが食い違い「形式検証済み」というラベルだけが先行してしまう状態)」や「Verification Theatre(検証や確認を行っているように見える仕組みがあるにもかかわらず実質的な安全性や正確性の担保になっていない状態)」と呼べる状態",
       "translated": true
     },
     {
@@ -588,34 +602,6 @@
       "ts": 1798552634000,
       "summaryOrig": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notification sent to PlayStation owners (including Verge editor Tom Warren) as of December 26th, Sony's updated privacy policy allows it […]",
       "summary": "ソニーは先週ユーザーに変更を通知したばかりであるにもかかわらず、過去数か月間、PlayStation アカウントから自動的に収集した個人データを AI システムのトレーニングに使用していた可能性があります。 12月26日の時点でPlayStation所有者（Verge編集者のトム・ウォーレンを含む）に送られた通知によると、ソニーの最新のプライバシーポリシーではそれが許可されている […]",
-      "translated": true
-    },
-    {
-      "cat": "ai-global",
-      "label": "海外AI",
-      "lang": "en",
-      "source": "海外AI",
-      "origTitle": "Claude’s office suite is a logical step toward workplace slopification",
-      "title": "クロードのオフィススイートは職場のだらしない化への当然の一歩である",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
-      "dateStr": "2026-12-29",
-      "ts": 1798549200000,
-      "summaryOrig": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery nagged at me as I tried using Claude's office suite over the […]",
-      "summary": "クロードのバージョンの Google ドキュメントは完全に理にかなっています。仕事でクロードと多くの時間を過ごしているなら、そして私もそうしている人を知っていますが、チャットボットと並行して共有可能なドキュメントを作成できる便利な場所を設けてみてはいかがでしょうか?しかし、クロードのオフィススイートを使用しようとしたとき、何か滑りやすいものが私を悩ませました […]",
-      "translated": true
-    },
-    {
-      "cat": "ai-global",
-      "label": "海外AI",
-      "lang": "en",
-      "source": "海外AI",
-      "origTitle": "A guide to Congress’ big plans for Big Tech",
-      "title": "ビッグテックに関する議会の大きな計画に関するガイド",
-      "link": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
-      "dateStr": "2026-12-29",
-      "ts": 1798549200000,
-      "summaryOrig": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountability and affordability, some of which was connected to fears about AI data centers raising energy rates and tech […]",
-      "summary": "民主党は2026年の中間選挙でビッグテックとAI規制について大きな勝負を繰り広げた。 1月3日に彼らはその計画を実行に移すチャンスを得るだろう。選挙では説明責任と手頃な価格に関するメッセージが大半を占め、その一部は AI データセンターによるエネルギー料金とテクノロジーの値上げに対する懸念に関連していました […]",
       "translated": true
     },
     {
@@ -714,20 +700,6 @@
       "ts": 1798436972000,
       "summaryOrig": "日本語に強い国産の大規模言語モデル(LLM)で、従来モデルから推論能力やエージェント機能を高めた「LLM-jp-4.2」シリーズが登場した。国立情報学研究所の大規模言語モデル研究開発センター(LLMC)が12月25日に発表したもの。第1弾となるパラメータ数8B(約86億)の「llm-jp-4.2-8b-thinking」は、Hugging Faceにてオープンウェイト(モデルの重み)で公開されており、Apache License 2.0の下、無償で利用できる。",
       "summary": "日本語に強い国産の大規模言語モデル(LLM)で、従来モデルから推論能力やエージェント機能を高めた「LLM-jp-4.2」シリーズが登場した。国立情報学研究所の大規模言語モデル研究開発センター(LLMC)が12月25日に発表したもの。第1弾となるパラメータ数8B(約86億)の「llm-jp-4.2-8b-thinking」は、Hugging Faceにてオープンウェイト(モデルの重み)で公開されており、Apache License 2.0の下、無償で利用できる。",
-      "translated": true
-    },
-    {
-      "cat": "ai-global",
-      "label": "海外AI",
-      "lang": "en",
-      "source": "海外AI",
-      "origTitle": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
-      "title": "トランプ氏、共和党議員に対し半導体輸出法案が台湾への攻撃を「不可避」にすると警告",
-      "link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
-      "dateStr": "2026-12-27",
-      "ts": 1798409700000,
-      "summaryOrig": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
-      "summary": "ドナルド・トランプ大統領に代わって送信されたメッセージが、半導体チップの輸出規制の強化が「文字通り、第三次世界大戦につながる可能性がある」と議会の共和党議員に警告したと報じられています。",
       "translated": true
     },
     {
@@ -841,20 +813,6 @@
       "summaryOrig": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generated them by instructing Claude to examine available genomic data and find things that…",
       "summary": "この記事は、AIに関する週刊ニュースレター「The Algorithm」に最初に掲載されました。このような記事をいち早く受信トレイで受け取るには、こちらからご登録ください。先週の木曜日、Anthropicは、サメの遺伝子から自己免疫疾患に至るまで、あらゆる分野に関する250を超える科学的推測（未証明の仮説）を発表しました。同社は、Claudeに利用可能なゲノムデータを調査し、次のような事柄を見つけるよう指示することで、これらの推測を生成しました。",
       "translated": true
-    },
-    {
-      "cat": "ai-global",
-      "label": "海外AI",
-      "lang": "en",
-      "source": "海外AI",
-      "origTitle": "PBS station learned “important lessons” after losing access to 50TB of data",
-      "title": "PBS 局は 50TB のデータへのアクセスを失った後に「重要な教訓」を学んだ",
-      "link": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
-      "dateStr": "2026-12-18",
-      "ts": 1797634508000,
-      "summaryOrig": "Nine PBS couldn't access the data after its cloud service provider ghosted it.",
-      "summary": "9 つの PBS は、クラウド サービス プロバイダーがデータをゴースト化したため、データにアクセスできなくなりました。",
-      "translated": true
     }
   ],
   "report": {
@@ -887,7 +845,7 @@
       {
         "key": "gigazine",
         "label": "国内AI",
-        "count": 10
+        "count": 8
       },
       {
         "key": "pcwatch",
@@ -897,9 +855,9 @@
     ],
     "problems": [],
     "translation": {
-      "cached": 56,
+      "cached": 50,
       "google": 0,
-      "mymemory": 2,
+      "mymemory": 6,
       "failed": 0,
       "untranslated": 0
     }
